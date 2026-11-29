@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>The reciprocal-distance weight on a cube with a pendant root</title>
+<style>
+@page {size: Letter;margin: .85in .9in}
+body {max-width: 44em; margin: 3em auto; padding: 0 1em; color: #171c21; font: 17px/1.5 Georgia,serif}
+h1 {font-size: 1.75em;line-height:1.15;margin:0 0 .4em} h2 {font-size: 1.13em;margin:1.3em 0 .25em}
+p {margin:.55em 0} .eq {text-align:center;margin: .8em 0; font-size:1.05em} a {color:#124c70}
+@media print {body {max-width: none;margin:0;padding:0;font-size:11.2pt} h2 {break-after:avoid} .eq{break-inside:avoid} .references{font-size:.92em}}
+</style></head><body>
+<h1>The reciprocal-distance weight on a cube with a pendant root</h1>
+<p>Research note · bgross0, with Codex · 29 November 2026</p>
+<h2>Theorem</h2>
+<p>Attach a new leaf <i>r</i> to a vertex of the <i>m</i>-dimensional hypercube. Give <i>r</i> weight zero and every cube vertex <i>v</i> weight 1/dist(<i>v</i>, <i>r</i>). In every configuration from which no pebble can reach <i>r</i>, the total weight is at most that of one pebble at every cube vertex. This holds for all <i>m</i> ≥ 0, and in particular proves Conjecture 2 of Yang, Yerger and Zhou, whose parameter is <i>n</i> = <i>m</i> + 1.</p>
+<p>A move consumes two pebbles at one vertex and deposits one at a neighbor. By symmetry, identify the attachment vertex with the empty subset of [<i>m</i>]. The cube vertices are its subsets <i>S</i>, adjacent when they differ in one coordinate. Their distances from <i>r</i> are |<i>S</i>| + 1. An unsolvable configuration has zero pebbles at <i>r</i> and cannot deliver two pebbles to the empty subset by cube moves. Write <i>D</i>(<i>S</i>) for its pile sizes and <i>W</i><sub>m</sub>(<i>D</i>) for the sum of <i>D</i>(<i>S</i>)/(|<i>S</i>| + 1).</p>
+<h2>The rounding bound</h2>
+<p>Put <i>C</i>(<i>D</i>) = ∑<sub>S</sub> ⌈<i>D</i>(<i>S</i>)/2⌉. If <i>p</i> is the total number of pebbles and <i>q</i> counts odd piles, then 2<i>C</i>(<i>D</i>) = <i>p</i> + <i>q</i>. Chung’s Theorem 2(ii) on the <i>m</i>-cube gives two pebbles at any specified vertex whenever <i>p</i> + <i>q</i> &gt; 2<sup>m+1</sup>. Hence every unsolvable configuration satisfies <i>C</i>(<i>D</i>) ≤ 2<sup>m</sup>. It also satisfies <i>D</i>(∅) ≤ 1.</p>
+<h2>The facet identity</h2>
+<p>For coordinate <i>i</i>, move all available pairs across that coordinate toward the facet missing <i>i</i>. Its distribution at each <i>S</i> not containing <i>i</i> becomes</p>
+<p class="eq"><i>D</i><sub>i</sub>(<i>S</i>) = <i>D</i>(<i>S</i>) + ⌊<i>D</i>(<i>S</i> ∪ {<i>i</i>})/2⌋.</p>
+<p>Ignore the zero or one pebbles left at each vertex of the opposite facet. The retained facet together with <i>r</i> is a smaller instance. If its folded distribution could reach <i>r</i>, concatenating the moves would solve the original configuration.</p>
+<p>For <i>m</i> ≥ 1 and <i>D</i>(∅) ≤ 1, the folds satisfy</p>
+<p class="eq">(<i>m</i> + 1)<i>W</i><sub>m</sub>(<i>D</i>) = ∑<sub>i</sub> <i>W</i><sub>m−1</sub>(<i>D</i><sub>i</sub>) + <i>C</i>(<i>D</i>).</p>
+<p>To verify the identity, fix a nonempty vertex <i>S</i> of size <i>k</i> and a pile of <i>x</i> pebbles there. In <i>m</i> − <i>k</i> folds its contribution is <i>x</i>/(<i>k</i> + 1). In the remaining <i>k</i> folds it contributes ⌊<i>x</i>/2⌋/<i>k</i>. Adding its rounding term gives</p>
+<p class="eq">(<i>m</i> − <i>k</i>)<i>x</i>/(<i>k</i> + 1) + ⌊<i>x</i>/2⌋ + ⌈<i>x</i>/2⌉ = (<i>m</i> + 1)<i>x</i>/(<i>k</i> + 1).</p>
+<p>At the empty vertex the <i>m</i> contributions are all <i>x</i>, and ⌈<i>x</i>/2⌉ = <i>x</i> because <i>x</i> is zero or one. Summing proves the identity.</p>
+<h2>Induction</h2>
+<p>Write <b>1</b> for the all-ones distribution on the cube. In dimension zero, an unsolvable pile has at most one pebble. Suppose the result holds in dimension <i>m</i> − 1. Every folded distribution is unsolvable, so each folded weight is at most <i>W</i><sub>m−1</sub>(<b>1</b>). The rounding bound gives</p>
+<p class="eq">(<i>m</i> + 1)<i>W</i><sub>m</sub>(<i>D</i>) ≤ <i>m W</i><sub>m−1</sub>(<b>1</b>) + 2<sup>m</sup> = (<i>m</i> + 1)<i>W</i><sub>m</sub>(<b>1</b>).</p>
+<p>The equality follows by applying the same identity to <b>1</b>. Each fold of <b>1</b> is again all ones, and each of the 2<sup>m</sup> original vertices contributes one to its rounding term. Dividing by <i>m</i> + 1 proves the claim. Every vertex other than <i>r</i> has positive weight, as required by the definition of validity. ∎</p>
+<p>The bound is sharp. With one pebble at every cube vertex and none at the leaf, no move is legal. The induction also gives the value <i>W</i><sub>m</sub>(<b>1</b>) = (2<sup>m+1</sup> − 1)/(<i>m</i> + 1).</p>
+<h2>References</h2>
+<p class="references">M. Yang, C. Yerger and R. Zhou, “Lollipop and cubic weight functions for graph pebbling,” <i>Journal of Combinatorial Optimization</i> 49 (2025), article 16, Conjecture 2. <a href="https://doi.org/10.1007/s10878-024-01248-1">Publisher’s version</a>.</p>
+<p class="references">F. R. K. Chung, “Pebbling in hypercubes,” <i>SIAM Journal on Discrete Mathematics</i> 2 (1989), 467–472, Theorem 2(ii). <a href="https://pesc.coppe.ufrj.br/~celina/cursos/cps845/Chung1989.pdf">Paper</a>.</p>
+</body></html>

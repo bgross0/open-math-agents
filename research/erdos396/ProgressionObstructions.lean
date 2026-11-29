@@ -6,7 +6,11 @@ import Mathlib.NumberTheory.Padics.PadicVal.Basic
 import Mathlib.Tactic
 
 /-! A lower bound on the number of failures of a single prime test for Erdős 396
-in every residue class. Digits and offsets are numbered from zero. -/
+in every residue class. Digits and offsets are numbered from zero.
+
+This strengthens the existence construction in Left to Solve note 259859
+by counting obstructions at any fixed offset and prescribed positive valuation.
+Checked with Lean 4.33.1 and Mathlib at 0df444a360eaa60ab8c11dca51a86af692955474. -/
 namespace Erdos396.ProgressionObstructions
 
 open Nat

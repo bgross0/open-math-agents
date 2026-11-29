@@ -34,7 +34,7 @@ private theorem cube_adj {I s : Finset ℕ} {i : ℕ} (hi : i∈I) (hs : i∈s) 
   rw [same,eqn] at contain
   exact notMem_erase i (s∩I) contain
 
-private theorem leaf_adj (I : Finset ℕ) : (pendant I).Adj (label I ∅) none :=
+theorem leaf_adj (I : Finset ℕ) : (pendant I).Adj (label I ∅) none :=
   ⟨by simp [label],Or.inl (by simp [toward,label])⟩
 
 private theorem counts_step {V : Type} [DecidableEq V] {G : SimpleGraph V}
@@ -51,7 +51,7 @@ private theorem counts_step {V : Type} [DecidableEq V] {G : SimpleGraph V}
 def placed (I : Finset ℕ) (A : Pile) : PebbleDistribution (Vertex I) :=
   fun v=>(A.map (label I)).count v
 
-private theorem actual_path {I : Finset ℕ} {A B : Pile} (p : Steps I A B) :
+theorem actual_path {I : Finset ℕ} {A B : Pile} (p : Steps I A B) :
     IsReachable (pendant I) (placed I A) (placed I B) := by
   induction p with
   | refl => exact .refl _ _
@@ -63,7 +63,7 @@ private theorem actual_path {I : Finset ℕ} {A B : Pile} (p : Steps I A B) :
       unfold placed
       simpa only [Multiset.map_cons] using counts_step (cube_adj hi mem) (R.map (label I))
 
-private theorem placed_pile (I : Finset ℕ) (P : PebbleDistribution (Vertex I)) (empty : P none=0) :
+theorem placed_pile (I : Finset ℕ) (P : PebbleDistribution (Vertex I)) (empty : P none=0) :
     placed I (pile I (fun s=>P (label I s)))=P := by
   funext v
   unfold placed pile
@@ -110,11 +110,11 @@ theorem reciprocal_weight_valid (I : Finset ℕ) (P : PebbleDistribution (Vertex
   exact unsolved ⟨_,⟨.step p move⟩,by simp⟩
 
 
-private def height {I : Finset ℕ} : Vertex I → ℕ
+def height {I : Finset ℕ} : Vertex I → ℕ
   | none => 0
   | some s => s.val.card+1
 
-private theorem toward_height {I : Finset ℕ} {x y : Vertex I} (h : toward I x y) :
+theorem toward_height {I : Finset ℕ} {x y : Vertex I} (h : toward I x y) :
     height x=height y+1 := by
   cases x with
   | none => cases y <;> cases h

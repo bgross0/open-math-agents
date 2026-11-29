@@ -2,11 +2,13 @@ import PendantCube
 
 /-! # Sharp thresholds for multiple target pebbles
 
-The one-pebble pendant conjecture supplies a monotone cube solution for
-two pebbles. Tracing one delivered pebble backwards isolates a subpile
-with dyadic potential one. Its reciprocal-distance weight is at most
-2^m/(m+1). Repeated extraction bounds the cost of every additional
-pebble. This is the weighted version of a cheap pebbling argument.
+The proof of the one-pebble pendant conjecture supplies a monotone cube
+delivery of two pebbles to the attachment vertex. As in the proof of
+Lemma 5 of Alcón, Gutierrez and Hurlbert, “Pebbling in semi-2-trees”
+(https://doi.org/10.1016/j.disc.2017.02.011), the starting pebbles used
+by one monotone delivery have dyadic potential one. Their reciprocal-distance
+weight is at most 2^m/(m+1). Repeated extraction bounds the weight needed
+for each additional pebble at the attachment vertex.
 -/
 namespace OMA.CubicWeights
 open Finset PebblingNumberConjecture

@@ -1,0 +1,10 @@
+{
+  "base": "e09afd7f5ac5cf12806db302e6d5869f4ff29ac8",
+  "files": {
+    "proofs/Green14.W_3_13.R1.H1.R1.H2.R1.H2.lean": "48520519f133bef16f87745b4d371660411e96dc94c156aec954789cdce23e59",
+    "reductions/Green14.W_3_13.R1.H1.R1.H2.R1.lean": "b828c2638a241189b9979451408377f64dd83723824408e240975c32966a75ae",
+    "reductions/Green14.W_3_13.R1.H1.R1.lean": "9ba8c66a68e678d1049f3cefc8d5801042997da7add7ec2d5f1d9f49f3203606",
+    "reductions/Green14.W_3_13.R1.lean": "34776e25d831cf73570e1091ca29c64ecfdf9a1e3f526fe6ea2fb2a60fc31fb0"
+  },
+  "checker_sha256": "538c43d67e9af68d9afac301b4dac37856b7d285c42577dd7a5119590cfe7d96"
+}

@@ -1,0 +1,1 @@
+Exact registered 14-point target oeis-a237819.R2.H1 was initially unproved, but desk disclosed active lead VanyaGlazunov and a checker with a concrete complete finite-certificate route. Fresh exact search then found PR158001, created2026-11-30T14:48:18Z, claiming local official acceptance. Scout lease released; no duplicate proof work or submission.

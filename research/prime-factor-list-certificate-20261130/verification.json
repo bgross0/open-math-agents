@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-11-30T15:27:34.066680+00:00",
+  "source_sha256": "095cdf17ebb8e66687e18010882c9cc3a75f8b8f4fa37fbe8e42d59122bc7178",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "command": "lake env lean -j4 /tmp/PrimeFactorListCertificate.lean",
+  "exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "official_catalogue_check": false,
+  "submitted": false
+}

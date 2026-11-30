@@ -1,0 +1,39 @@
+# Official checker source preparation
+
+On 2026-11-30 the full repository's approximately 36,600 generated source files
+caused several minutes of disk-bound copying before Lean started. Four independent
+checks made little progress through this preparation stage. Dependency caches
+were preserved throughout.
+
+`create_sparse_check_clone.py REPO PROOF_REL DEST` creates a new, isolated shared
+Git clone, containing `tools/`, `data/`, and the submitted proof's complete recursive
+OMA source import closure. It copies the candidate unchanged and verifies SHA256
+hashes for every closure file, plus byte equality for the official checker, lint,
+and catalogue. It does not modify the checker, catalogue, statement guard, axiom
+audit, or any existing checkout's sparse configuration. Destination must not exist.
+The clone borrows Git objects from its source, so retain that source repository.
+
+The helper was reproduced on the Erdos101 pattern-capture child: seven files,
+502,061 bytes, base fedf8b6d92e550c35ee75e17a5615bfaffe8c6ac. The six imported
+reduction filenames have no normalized-module-name collisions in the full source
+repository. Source preparation now takes seconds. The initial dependency graph
+scan still took several minutes of cold disk reads before Lean compilation began.
+This performance result is not a proof acceptance receipt.
+
+Use the existing pinned `OMA_FC` checkout and put `$HOME/.elan/bin` on PATH when
+calling the unmodified `tools/check.sh`. Our runs use four Lean threads, a 6 GiB
+cgroup memory cap, zero cgroup swap, and a 400% CPU quota. Disable core dumps in
+the launching shell. Do not pass an additional restrictive Lean heap limit:
+imported Mathlib objects can exceed it even when shared physical memory fits.
+
+For this sprint the root checkout's generated source directories point to
+`/dev/shm/oma-root-generated-20261130/{OMAReductions,OMAStatements}`. Original
+source directories were renamed with `.disk-backup-20261130`; `.lake/build` and
+`.lake/packages` remain persistent and untouched. After a reboot, recreate the
+empty RAM directories before checking, or restore the original source directory
+names after moving aside the symlinks. The official checker repopulates sources.
+
+Only copy-stage runs were stopped for this measured optimization. Active Lean
+compilations continue under their original official timeouts. Before submission,
+refresh upstream and verify that every imported source hash still matches, then
+require an accepted official verdict for the exact submitted proof hash.

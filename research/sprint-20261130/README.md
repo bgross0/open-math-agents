@@ -1,13 +1,14 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 05:43 UTC, five registered one-point steps have passed the unmodified
-official local checker and been submitted under bgross0: E101 pattern capture
-(PR138597), E1052 sparse cardinality (PR138723), and three dyadic residue bounds
-(PR138808, PR139046, PR139230). All five also have independently inspected
-accepted upstream CI verdicts. Merge and credit remain pending.
-The live profile still shows one credited point. These five submissions would
-bring the total to six if accepted and credited first.
+As of 06:02 UTC, seven registered steps have passed both the unmodified local
+checker and independently inspected upstream CI. Five one-point submissions are
+E101 pattern capture (PR138597), E1052 sparse cardinality (PR138723), and the
+three dyadic residue bounds (PR138808, PR139046, PR139230). Two eight-point
+submissions are E997 prime surplus (PR139972) and E427 Shiu surplus (PR140046).
+Merge and credit remain pending. The live profile last checked at 05:55 UTC
+still shows one credited point. These submissions total 21 pending points,
+for a conditional total of 22 if credited first.
 
 Four earlier proofs passed the same checker and upstream CI but are excluded
 from scoring by the registration cap described below:
@@ -69,6 +70,8 @@ See e101-pattern-capture-receipt.json and the local verdict for exact hashes.
 The sparse-cardinality source and receipts are archived in
 `research/number-theory-sprint-20261130/`. The three dyadic sources and receipts
 are in `research/a344620-finite/sprint-20261130/dyadic/`. All are integrated on
-`sprint/fixed-support-20261130` and pushed. Four insertion-balance candidates
-are still in separate official checks and are not counted as accepted proofs.
-The newly identified eight-point E997 adapter is still being prepared.
+`sprint/fixed-support-20261130` and pushed. Original general and q23 insertion certificates hit the official time limit.
+Pruned candidates remove unrelated exhaustive searches and require fresh official
+checks. The four-point E997 child is fully checked and archived, but its submission
+is held until the direct eight-point parent is credited; earlier child-induced
+closure would suppress the parent award.

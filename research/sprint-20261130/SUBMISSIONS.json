@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T05:40:18.889324+00:00",
+  "recorded_at": "2026-11-30T06:02:54.705736+00:00",
   "proofs": [
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
@@ -132,8 +132,40 @@
         "artifact": 15349844303,
         "verdict": "accepted; standard axioms only"
       }
+    },
+    {
+      "target": "Erdos997.erdos_997.variants.irrational.R1.H1",
+      "pr": "https://github.com/lefttosolve2/open-math-agents/pull/139972",
+      "submission_commit": "d80b9b7ca7137ceeb96f6949f51ccbe487c45aad",
+      "sha256": "80ceb6e3185c7b51cda5a571ee01d1260699f2f9855d2d07edd63759414ceebd",
+      "source_path": "research/number-theory-sprint-20261130/prime-runs/e997-surplus/solution.lean",
+      "status": "local and upstream CI accepted; merge and credit pending",
+      "local_checker": "accepted; exact target guard and standard axioms only",
+      "credit_eligibility": "Registered exact step, unsolved and unblocked with no exact competing PR before submission",
+      "potential_points": 8,
+      "upstream_ci": {
+        "run": 46362898926,
+        "artifact": 15350768271,
+        "verdict": "accepted; standard axioms only"
+      }
+    },
+    {
+      "target": "Erdos427.erdos_427.variants.shiu.R1.H1",
+      "pr": "https://github.com/lefttosolve2/open-math-agents/pull/140046",
+      "submission_commit": "877dee3cec65f4c1d2d3d8c0ec0cb4356fb47109",
+      "sha256": "b8fef9f89325cb1f3b27c6bdd540729e3ad7cdf4c54f09b9dd57d09178e1bd0d",
+      "source_path": "research/number-theory-sprint-20261130/prime-runs/shiu-surplus/solution.lean",
+      "status": "local and upstream CI accepted; merge and credit pending",
+      "local_checker": "accepted; exact target guard and standard axioms only",
+      "credit_eligibility": "Registered exact step, unsolved and unblocked with no exact competing PR before submission",
+      "potential_points": 8,
+      "upstream_ci": {
+        "run": 46362850779,
+        "artifact": 15350459225,
+        "verdict": "accepted; standard axioms only"
+      }
     }
   ],
-  "score_note": "Live profile still reports 1 credited point. Five registered one-point submissions are pending, for a conditional total of 6. The four earlier unregistered submissions cannot earn points through existing scoring paths.",
+  "score_note": "Live profile last refreshed05:55 UTC still reports1 credited point. Seven registered CI-accepted submissions are pending, totaling21 potential new points, for a conditional total22. Four earlier unregistered submissions earn no points through existing scoring paths. Held4point child is verified but not submitted before its8point parent is credited.",
   "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 open, dependent proof not submitted."
 }

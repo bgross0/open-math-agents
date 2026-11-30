@@ -9,3 +9,5 @@ The exact child assumptions force every residual prime above 52. Starting with t
 The original certificate is attributed to @i-kacba, commit a1a7080a8b. Shared singleton-prefix invariant proof supplied by the root agent. All data remains checked by Lean; no native_decide or new axioms are introduced.
 
 The source is below the 512 KiB submission cap. The checked tail smoke uses a section hypothesis only to isolate the interface; the submitted source proves that hypothesis using the complete retained branch certificates.
+
+Submitted as [PR #157144](https://github.com/lefttosolve2/open-math-agents/pull/157144), exact commit `43998703d1c325b5b339b35eb48436d4403b8d71`. Local acceptance is complete; upstream CI, merge, and the expected 1-point award remain pending.

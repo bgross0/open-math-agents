@@ -1,0 +1,43 @@
+Running as unit: oma-root-pair31-front.scope; invocation ID: 7bad5dce133248bd887ce54b72610612
+RootPair31Front.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+type checking took 1.08s
+cumulative profiling times:
+	attribute application 0.0135ms
+	elaboration 9ms
+	fix level params 0.0231ms
+	instantiate metavars 0.0549ms
+	linting 17.8ms
+	module linting 0.00131ms
+	overlappingInstancesLinter 0.839ms
+	parsing 0.577ms
+	process pre-definitions 0.295ms
+	share common exprs 0.105ms
+	tactic execution 0.661ms
+	tacticAnalysis 2.72ms
+	type checking 1.08s
+	typeclass inference 3.24ms
+	Command being timed: "timeout 180 /home/zlab/.elan/bin/lake env lean -j4 RootPair31Front.lean"
+	User time (seconds): 7.33
+	System time (seconds): 3.48
+	Percent of CPU this job got: 90%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7248412
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 852
+	Minor (reclaiming a frame) page faults: 188314
+	Voluntary context switches: 2488
+	Involuntary context switches: 286
+	Swaps: 0
+	File system inputs: 155544
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

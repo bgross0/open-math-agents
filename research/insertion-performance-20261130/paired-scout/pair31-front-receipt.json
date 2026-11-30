@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-11-30T14:22:01.977067+00:00",
+  "scope": "Restricted numerical transition only, not the exact catalogue statement",
+  "source_sha256": "3c23091ce75cbebb5af72681aacc3e4901fafabb8d278253a6dadce4986c778c",
+  "imported_prefix_source_sha256": "28c01c42076e55a402d1cb263e1b35e83043b24cec56a927c4972a7ac3f323fb",
+  "imported_prefix_olean_sha256": "7ae7cc08e6fc03dbdc034fa7402e71f36d6f857ae5b86204f267e46dcf0b76b8",
+  "exit_code": 0,
+  "wall_seconds": 11.89,
+  "user_seconds": 7.33,
+  "system_seconds": 3.48,
+  "kernel_typechecking_seconds": 1.08,
+  "initial_state": [
+    1536,
+    1457,
+    [
+      47,
+      31
+    ],
+    106,
+    1
+  ],
+  "frontier_original_branches": [
+    892,
+    893
+  ],
+  "remaining_branch_closure_count": 890,
+  "resource_caps": {
+    "memory_gib": 6,
+    "swap": 0,
+    "cpu_cores": 4,
+    "timeout_seconds": 180
+  }
+}

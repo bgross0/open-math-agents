@@ -1,0 +1,32 @@
+[
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R3.H3.R2.H1",
+    "pr": 104983,
+    "exact": true
+  },
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R2.H3.R2.H3",
+    "pr": 114000,
+    "exact": true
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R3.H2.R3.H3.R2.H2.R3.H2",
+    "pr": 158037,
+    "exact": true
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R1.H3.R3.H2",
+    "pr": 154468,
+    "exact": true
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R3.H2.R1.H2.R2.H3.R3.H2",
+    "pr": 155771,
+    "exact": true
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R3.H2.R1.H2.R3.H3.R3.H2",
+    "pr": 151535,
+    "exact": true
+  }
+]

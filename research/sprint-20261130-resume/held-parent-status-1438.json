@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-11-30T14:38:37.488662+00:00",
+  "a344620_parent": {
+    "number": 119934,
+    "state": "open",
+    "merged": false,
+    "merged_at": null
+  },
+  "e997_parent": {
+    "id": "Erdos997.erdos_997.variants.irrational.R1.H1",
+    "solved": false,
+    "solution": null,
+    "blocked": false,
+    "refuted": false,
+    "points": 8
+  },
+  "pintz_parent": {
+    "id": "Erdos5.erdos_5.variants.pintz.R2.H1",
+    "solved": false,
+    "solution": null,
+    "blocked": false,
+    "refuted": false,
+    "points": 8
+  }
+}

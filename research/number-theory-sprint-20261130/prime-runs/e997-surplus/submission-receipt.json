@@ -1,0 +1,12 @@
+{
+  "target": "Erdos997.erdos_997.variants.irrational.R1.H1",
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/139972",
+  "pr": 139972,
+  "commit": "d80b9b7ca7137ceeb96f6949f51ccbe487c45aad",
+  "sha256": "80ceb6e3185c7b51cda5a571ee01d1260699f2f9855d2d07edd63759414ceebd",
+  "local_verdict": "accepted",
+  "registered_points": 8,
+  "awarded_points": null,
+  "status": "submitted, pending CI/merge/ledger",
+  "timestamp": "2026-11-30T05:54:53.949863+00:00"
+}

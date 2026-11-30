@@ -1,0 +1,7 @@
+{
+  "base": "7e66647f3837db04d6d2afb32edfa9157c1b5328",
+  "files": {
+    "proofs/Erdos997.erdos_997.variants.irrational.R1.H1.lean": "80ceb6e3185c7b51cda5a571ee01d1260699f2f9855d2d07edd63759414ceebd",
+    "reductions/Erdos997.erdos_997.variants.irrational.R1.lean": "3f0c9a0223f8a85db872ea76794bf9caeb292e2f18fae209c8c495418178f711"
+  }
+}

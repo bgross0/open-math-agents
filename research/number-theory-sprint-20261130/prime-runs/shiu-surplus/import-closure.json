@@ -1,0 +1,7 @@
+{
+  "base": "7e66647f3837db04d6d2afb32edfa9157c1b5328",
+  "files": {
+    "proofs/Erdos427.erdos_427.variants.shiu.R1.H1.lean": "b8fef9f89325cb1f3b27c6bdd540729e3ad7cdf4c54f09b9dd57d09178e1bd0d",
+    "reductions/Erdos427.erdos_427.variants.shiu.R1.lean": "efb533d32dfda21a2b17238d934591fd78a964b3ad503fa3c49d453ab4bb92b8"
+  }
+}

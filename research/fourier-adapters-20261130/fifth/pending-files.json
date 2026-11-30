@@ -1,0 +1,44 @@
+{
+  "136779": [
+    {
+      "sha": "64de2d64392831e238cd96146048951dd08b186c",
+      "filename": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H1.R2.H3.lean",
+      "status": "added",
+      "additions": 28,
+      "deletions": 0,
+      "changes": 28,
+      "blob_url": "https://github.com/lefttosolve2/open-math-agents/blob/b6d056da93d9767c87931af110fba68f699994fb/proofs%2FErdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H1.R2.H3.lean",
+      "raw_url": "https://github.com/lefttosolve2/open-math-agents/raw/b6d056da93d9767c87931af110fba68f699994fb/proofs%2FErdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H1.R2.H3.lean",
+      "contents_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/contents/proofs%2FErdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H1.R2.H3.lean?ref=b6d056da93d9767c87931af110fba68f699994fb",
+      "patch": "@@ -0,0 +1,28 @@\n+import OMAReductions.R_Erdos142_erdos_142_variants_lower_R1_H2_R3_H1_R1_H1_R2_H2_R3_H1_R2_H2_R1_H1_R2\n+\n+theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R3_H1_R1_H1_R2_H2_R3_H1_R2_H2_R1_H1_R2.H3 := by\n+  intro k N s hk hs h\n+  have hk1 : 1 \u2264 2 * k := by omega\n+  have hR : (2 * (k : \u211d)) * (s : \u211d) \u2264 (2 * (k : \u211d) - 1) * (N : \u211d) := by\n+    have h' := (Nat.cast_le (\u03b1 := \u211d)).mpr h\n+    push_cast [Nat.cast_sub hk1] at h'\n+    linarith\n+  have hs' : (0 : \u211d) < (s : \u211d) := by exact_mod_cast hs\n+  have hk' : (4 : \u211d) \u2264 (k : \u211d) := by exact_mod_cast hk\n+  have hk2 : (0 : \u211d) < 2 * (k : \u211d) := by linarith\n+  have hsNR : (s : \u211d) < (N : \u211d) := by\n+    by_contra hc\n+    push_neg at hc\n+    have hm : (2 * (k : \u211d) - 1) * (N : \u211d) \u2264 (2 * (k : \u211d) - 1) * (s : \u211d) :=\n+      mul_le_mul_of_nonneg_left hc (by linarith)\n+    nlinarith\n+  have hsN : s < N := by exact_mod_cast hsNR\n+  have hN : (0 : \u211d) < (N : \u211d) := by linarith\n+  refine \u27e8hsN, ?_, ?_\u27e9\n+  \u00b7 have e : (s : \u211d) / (N : \u211d) \u2264 (2 * (k : \u211d) - 1) / (2 * (k : \u211d)) := by\n+      rw [div_le_div_iff\u2080 hN hk2]\n+      linarith\n+    have e2 : (2 * (k : \u211d) - 1) / (2 * (k : \u211d)) = 1 - 1 / (2 * (k : \u211d)) := by\n+      rw [sub_div, div_self (ne_of_gt hk2)]\n+    linarith\n+  \u00b7 exact Real.log_pos ((one_lt_div hs').mpr hsNR)"
+    }
+  ],
+  "135922": [
+    {
+      "sha": "d0d049a81af45ddc6544553d6f619a459bb9d01a",
+      "filename": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H2.R2.H3.lean",
+      "status": "added",
+      "additions": 30,
+      "deletions": 0,
+      "changes": 30,
+      "blob_url": "https://github.com/lefttosolve2/open-math-agents/blob/cc8230aabe6f7f36d8deeb75ae2249332ea5b923/proofs%2FErdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H2.R2.H3.lean",
+      "raw_url": "https://github.com/lefttosolve2/open-math-agents/raw/cc8230aabe6f7f36d8deeb75ae2249332ea5b923/proofs%2FErdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H2.R2.H3.lean",
+      "contents_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/contents/proofs%2FErdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H2.R2.H3.lean?ref=cc8230aabe6f7f36d8deeb75ae2249332ea5b923",
+      "patch": "@@ -0,0 +1,30 @@\n+import OMAReductions.R_Erdos142_erdos_142_variants_lower_R1_H2_R3_H1_R1_H1_R2_H2_R3_H1_R2_H2_R1_H2_R2\n+\n+theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R3_H1_R1_H1_R2_H2_R3_H1_R2_H2_R1_H2_R2.H3 := by\n+  intro k N s hk hs h\n+  have hkR : (4 : \u211d) \u2264 (k : \u211d) := by exact_mod_cast hk\n+  have hsR : (0 : \u211d) < (s : \u211d) := by exact_mod_cast hs\n+  have hcast : (((2 * k - 1 : \u2115)) : \u211d) = 2 * (k : \u211d) - 1 := by\n+    rw [Nat.cast_sub (by omega : 1 \u2264 2 * k)]\n+    push_cast <;> ring\n+  have h' : (((2 * k * s : \u2115)) : \u211d) \u2264 (((2 * k - 1) * N : \u2115) : \u211d) := by\n+    exact_mod_cast h\n+  have hR : 2 * (k : \u211d) * (s : \u211d) \u2264 (2 * (k : \u211d) - 1) * (N : \u211d) := by\n+    first\n+    | (rw [\u2190 hcast]; exact_mod_cast h)\n+    | (simp only [Nat.cast_mul, hcast] at h'\n+       push_cast at h'\n+       linarith)\n+  have hsN : s < N := by\n+    by_contra hc\n+    push_neg at hc\n+    have hcR : (N : \u211d) \u2264 (s : \u211d) := by exact_mod_cast hc\n+    nlinarith [mul_le_mul_of_nonneg_left hcR (by linarith : (0 : \u211d) \u2264 2 * (k : \u211d) - 1)]\n+  have hNR : (s : \u211d) < (N : \u211d) := by exact_mod_cast hsN\n+  have hN : (0 : \u211d) < (N : \u211d) := by linarith\n+  refine \u27e8hsN, ?_, ?_\u27e9\n+  \u00b7 rw [one_sub_div hN.ne', div_le_div_iff\u2080 (by positivity) hN]\n+    nlinarith\n+  \u00b7 apply Real.log_pos\n+    rw [one_lt_div hsR]\n+    exact hNR"
+    }
+  ],
+  "135778": [
+    {
+      "sha": "48020e56844420df94fcfd86f159ec67df8f5882",
+      "filename": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H2.R3.H3.lean",
+      "status": "added",
+      "additions": 17,
+      "deletions": 0,
+      "changes": 17,
+      "blob_url": "https://github.com/lefttosolve2/open-math-agents/blob/bb9a4daac70fc1afa23759c97df7b14a50854bd4/proofs%2FErdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H2.R3.H3.lean",
+      "raw_url": "https://github.com/lefttosolve2/open-math-agents/raw/bb9a4daac70fc1afa23759c97df7b14a50854bd4/proofs%2FErdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H2.R3.H3.lean",
+      "contents_url": "https://api.github.com/repos/lefttosolve2/open-math-agents/contents/proofs%2FErdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H1.R2.H2.R1.H2.R3.H3.lean?ref=bb9a4daac70fc1afa23759c97df7b14a50854bd4",
+      "patch": "@@ -0,0 +1,17 @@\n+import OMAReductions.R_Erdos142_erdos_142_variants_lower_R1_H2_R3_H1_R1_H1_R2_H2_R3_H1_R2_H2_R1_H2_R3\n+\n+theorem OMA.solution : OMA.R_Erdos142_erdos_142_variants_lower_R1_H2_R3_H1_R1_H1_R2_H2_R3_H1_R2_H2_R1_H2_R3.H3 := by\n+  intro A a d N' hd\n+  have hinj : Function.Injective (fun i : \u2115 => a + i * d) := by\n+    intro x y h\n+    have h' : a + x * d = a + y * d := h\n+    exact Nat.eq_of_mul_eq_mul_right hd (Nat.add_left_cancel h')\n+  rw [\u2190 Finset.card_image_of_injective ((Finset.range N').filter (fun i => a + i * d \u2208 A)) hinj]\n+  congr 1\n+  ext x\n+  simp only [Finset.mem_image, Finset.mem_filter, Finset.mem_inter, Finset.mem_range]\n+  constructor\n+  \u00b7 rintro \u27e8i, \u27e8hi, hA\u27e9, rfl\u27e9\n+    exact \u27e8\u27e8i, hi, rfl\u27e9, hA\u27e9\n+  \u00b7 rintro \u27e8\u27e8i, hi, rfl\u27e9, hA\u27e9\n+    exact \u27e8i, \u27e8hi, hA\u27e9, rfl\u27e9"
+    }
+  ]
+}

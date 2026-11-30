@@ -1,0 +1,13 @@
+{
+  "base": "e09afd7f5ac5cf12806db302e6d5869f4ff29ac8",
+  "files": {
+    "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H2.R2.H1.R1.H3.lean": "0d5936cb5d49e44e83ca57f8073fe9fd828de7e6ac3ee435989667fa4225ed50",
+    "reductions/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H2.R2.H1.R1.lean": "b4b9801e4be8b19f10379ecc66b1148b20a33ff582fc6aeda1b37a5b7bd0a772",
+    "reductions/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H2.R2.lean": "d703bc73d501c2ac61253b7ca0160bfc880882412f242233d6b45dbe3f498644",
+    "reductions/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.lean": "c850820985a836c03eb27d46f59276210a177259a947fdc0e74c284539d40e02",
+    "reductions/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.lean": "4b5ea1f35133011280fe1e3f6980f2e45426466afaff15b367b94c857bda73cc",
+    "reductions/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.lean": "b34e3d3c56b18f51b3187a82f337309ba1b8dd2c829a8be8dc9b6c1d363e2045",
+    "reductions/Erdos142.erdos_142.variants.lower.R1.H2.R3.lean": "f557e4b9a5a764825e3908c8572cc465998b28d152e8a6996801c542c1b72374",
+    "reductions/Erdos142.erdos_142.variants.lower.R1.lean": "97ec4744e078f0ae454fcbaadcbd8920068e0a310980d30825c938e37affcb89"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "run": 46364348950,
+  "head_sha": "9694478fd3ddee9dfb1b37a52eebf13f4aaa1a4d",
+  "artifact_id": 15352265533,
+  "artifact_sha256": "77da2c5796154b0a148133bb4be9e055415cf31eab76ee6dd37911f7838375b0",
+  "pr": 140533,
+  "source_sha256": "483bc3ed519ff531a2fac17f9fb0143620772dd3d48eb3fe73dff8c86d0a1626",
+  "verdict": "accepted",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

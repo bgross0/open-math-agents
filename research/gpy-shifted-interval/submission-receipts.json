@@ -1,0 +1,45 @@
+{
+  "H3": {
+    "target": "Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H3.R1.H1",
+    "sha256": "f7f410f7a14674ef82551c77f3b003bff3f4f61e8c49cb4cdadec9306206bc81",
+    "commit": "f75819bafe47a7b485b82e0a9baa0c744553eb4c",
+    "pr": "https://github.com/lefttosolve2/open-math-agents/pull/141421",
+    "registered_points": 2,
+    "local_official_verdict": "accepted",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "upstream_status_as_of_UTC": "2026-11-30 06:42",
+    "upstream_status": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46367914271/job/141677813173",
+        "name": "check",
+        "startedAt": "2026-11-30T06:39:43Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "check-proof"
+      }
+    ],
+    "credited": false
+  },
+  "H2": {
+    "target": "Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H2.R1.H1",
+    "sha256": "bb211d4bebdaff015cd0e201f2b6eaa8f5940396e7ebfa13e0acf8d7c477b928",
+    "commit": "e7e33f83d605c6507ba6af4aab1db5ddb3752f04",
+    "pr": "https://github.com/lefttosolve2/open-math-agents/pull/141477",
+    "registered_points": 2,
+    "local_official_verdict": "accepted",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "upstream_status_as_of_UTC": "2026-11-30 06:42",
+    "upstream_status": [],
+    "credited": false
+  }
+}

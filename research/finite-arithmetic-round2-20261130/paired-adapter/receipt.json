@@ -1,0 +1,37 @@
+{
+  "verdict": "kernel accepted conditional adapter",
+  "exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "adapter_sha256": "971d775fbcc74d71695df062d333bd0fd37301f5a08fa84c4f57d0d173b5f45b",
+  "prefix_source_sha256": "28c01c42076e55a402d1cb263e1b35e83043b24cec56a927c4972a7ac3f323fb",
+  "prefix_olean_sha256": "7ae7cc08e6fc03dbdc034fa7402e71f36d6f857ae5b86204f267e46dcf0b76b8",
+  "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.H2",
+  "assumed_refuted_states": [
+    [
+      1152,
+      1081,
+      [
+        47,
+        23
+      ],
+      562,
+      2
+    ],
+    [
+      1536,
+      1457,
+      [
+        47,
+        31
+      ],
+      106,
+      1
+    ]
+  ],
+  "full_certificate_checked": false,
+  "submitted": false
+}

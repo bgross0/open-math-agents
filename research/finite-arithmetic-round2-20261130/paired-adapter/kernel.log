@@ -1,0 +1,10 @@
+FinitePairedAdapter.lean:4:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+FinitePairedAdapter.lean:81:20: warning: Variable name `big` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _big
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'FinitePairedAdapter.adapter' depends on axioms: [propext, Classical.choice, Quot.sound]

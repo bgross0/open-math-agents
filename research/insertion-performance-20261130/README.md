@@ -9,3 +9,11 @@ These are small kernel-checked research components, not accepted catalogue solut
 Read-only diagnosis found that `decide +kernel` creates a separately checked auxiliary lemma per call (`Lean/Elab/Tactic/Decide.lean`), and Lean additionally extracts nested proofs from `def` declarations (`Lean/Elab/PreDefinition/Basic.lean`, `Lean/Meta/AbstractNestedProofs.lean`). Merely grouping existing branch definitions into local lets therefore does not guarantee a shared kernel reduction cache. No custom metaprogram or unsupported axiom was added to either helper.
 
 NT owns expensive benchmarking and full certificate integration. First50 baseline/direct-frontier/cache timings were reported by NT; finite's operation counts favor balanced leaf lookup over sorting, but no runtime speedup is claimed by this component receipt.
+
+The Fermat prefilter checks divisibility by 3, 5, and 7 before modular
+exponentiation, preserving the original predicate exactly. Its generic lemma
+and integration fixture both compile with only propext and Quot.sound.
+`apply_fermat_prefilter.py INPUT OUTPUT` applies the checked source change; it
+adds 2,344 bytes to the archived q31 candidate. Full certificate acceptance and
+runtime improvement remain unverified. Original evaluator definitions and
+proofs in the fixture retain attribution to @i-kacba.

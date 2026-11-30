@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-11-30T13:21:52.545250+00:00",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "verification": "Both standalone generic and exact-definition integration fixtures compiled with lake env lean, exit0; axiom audits only propext and Quot.sound.",
+  "limitation": "Not a full certificate acceptance; runtime improvement unmeasured.",
+  "files": {
+    "FermatPrefilter.lean": {
+      "bytes": 1457,
+      "sha256": "90bc0c08c15dd96e4ee65bd62f1ce9845cdc814408bb42aba5bfe5789bfe9bb1"
+    },
+    "FermatPrefilterIntegration.lean": {
+      "bytes": 8658,
+      "sha256": "9c53d6ae606d9319e22bc544bee1be5fee5cd4fcc98d3393567fce5bc112728c"
+    },
+    "apply_fermat_prefilter.py": {
+      "bytes": 1599,
+      "sha256": "d5e661cb35358075f4f87f8d80c0b5f55102bdbc414a0b8e50c72dd2d7e241ea"
+    }
+  }
+}

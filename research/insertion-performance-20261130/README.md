@@ -1,0 +1,11 @@
+# Insertion certificate performance helpers
+
+These are small kernel-checked research components, not accepted catalogue solutions.
+
+`LeafTree.lean` supplies a balanced-search-compatible tree, literal Boolean validity checker, and exact equivalence to the certificate's existing `FastSharp.leafAtF` definition. Validity requires every left-subtree key to be at most the node key, recursively; no stronger hypothesis is silently assumed. `lookup_eq` has only `propext` and `Quot.sound` as axioms. A concrete three-node lookup evaluates with `decide +kernel`. Copy its namespace into the certificate, excluding the import, example and axiom-print command; the local `leafAtF` is definitionally equal to the original.
+
+`StableSort.lean` proves stable merge-sort equality for arbitrary natural-number keys, then specializes to exact replicas of the original `FastSharp.insCand`/`sortCands` bodies. Ties retain their original order. Its axioms are the standard three. This is a logical interface only: direct kernel evaluation of the imported library `List.mergeSort` got stuck even on a three-element input. The final tie test rewrites through the checked equality and evaluates insertion sort. Do not represent this as a benchmark-ready computational replacement.
+
+Read-only diagnosis found that `decide +kernel` creates a separately checked auxiliary lemma per call (`Lean/Elab/Tactic/Decide.lean`), and Lean additionally extracts nested proofs from `def` declarations (`Lean/Elab/PreDefinition/Basic.lean`, `Lean/Meta/AbstractNestedProofs.lean`). Merely grouping existing branch definitions into local lets therefore does not guarantee a shared kernel reduction cache. No custom metaprogram or unsupported axiom was added to either helper.
+
+NT owns expensive benchmarking and full certificate integration. First50 baseline/direct-frontier/cache timings were reported by NT; finite's operation counts favor balanced leaf lookup over sorting, but no runtime speedup is claimed by this component receipt.

@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-11-30T13:18:46.665173+00:00",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "verification": "lake env lean, isolated formal-conjectures-short; both exit0",
+  "files": {
+    "StableSort.lean": {
+      "sha256": "cbfa63c9dc14d827d0c1c90ae7922e930d11f0ff09a15c0e24a6c947b861a581",
+      "bytes": 3657
+    },
+    "LeafTree.lean": {
+      "sha256": "03b3ef686fc67267f120ba31adf402b0651ffdc09173f1c05c4435fe71ee6b5b",
+      "bytes": 2978
+    }
+  }
+}

@@ -9,3 +9,5 @@ All scratch sources preserve the original mathematical implementation and attrib
 Reproduce in the pinned private formal-conjectures environment: compile the prefix with `lake env lean -o .lake/build/lib/lean/NumberPrefixProfile.olean NumberPrefixProfile.lean`, then run each benchmark using `lake env lean FILE.lean` in a scope with MemoryMax=6G, MemorySwapMax=0, CPUQuota=400%, TasksMax=1024, and a 180 second external timeout. Batch logs can remain empty until Lean terminates.
 
 Python-generated cache data and exact replay are archived separately by the finite arithmetic agent in commit aab2efed8162e6c15d860d0924a6ddb249cc1489. Python replay is candidate evidence only; every used cache value requires the kernel correctness check included in these experiments.
+
+A proved balanced lookup over the six leaf tables (55,42,36,26,20,7 entries) passes exact equality and all50 branch checks, but takes122.21 seconds versus117.85 baseline. The comparison-count reduction did not translate into a speedup. It is archived as a verified generic algorithmic lemma, not selected for the complete certificate. Generic lemma authored by the short-lemmas agent in commit988f21c5ce.

@@ -1,9 +1,9 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 14:10 UTC, thirteen registered exact steps have passed the unmodified local checker and been submitted. Eleven also have independently inspected upstream CI acceptance. These are E101 pattern capture (1 point), E1052 sparse cardinality (1), three dyadic residue bounds (3 total), E997 prime surplus (8), E427 Shiu surplus (8), E5 Pintz Bombieri-Vinogradov (8), two GPY shifted-interval bounds (4 total), and Merikoski zero-limit (8). The newly submitted q23 and q47 insertion bounds add one point each, with upstream CI pending.
+As of 14:14 UTC, fourteen registered exact steps have passed the unmodified local checker and been submitted. Eleven also have independently inspected upstream CI acceptance. These are E101 pattern capture (1 point), E1052 sparse cardinality (1), three dyadic residue bounds (3 total), E997 prime surplus (8), E427 Shiu surplus (8), E5 Pintz Bombieri-Vinogradov (8), two GPY shifted-interval bounds (4 total), and Merikoski zero-limit (8). The newly submitted q23, q31 and q47 insertion bounds add one point each, with upstream CI pending.
 
-The submissions total 43 pending points. The live profile checked at 14:07 UTC still shows one credited point, giving a conditional total of 44 if all submissions are credited first. Six further verified points are held for direct-parent credit; the conditional total including these is 50. q31 is still running its official check and is not counted. See `SUBMISSIONS.json` for exact sources, PRs and verification receipts.
+The submissions total 44 pending points. The live profile checked at 14:07 UTC still shows one credited point, giving a conditional total of 45 if all submissions are credited first. Six further verified points are held for direct-parent credit; the conditional total including these is 51. See `SUBMISSIONS.json` for exact sources, PRs and verification receipts.
 
 The exact A374613 corollary also passed the kernel, but it is excluded from
 submission and scoring because it was already settled in the literature.

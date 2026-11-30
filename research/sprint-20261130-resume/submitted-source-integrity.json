@@ -1,0 +1,104 @@
+{
+  "checked_at": "2026-11-30T14:14:44.700998+00:00",
+  "scope": "Local archive integrity only; not a new Lean build or remote CI check. All files match the immutable source hashes in the submission ledger.",
+  "proofs": [
+    {
+      "target": "Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2.R1.H2",
+      "source": "proofs/Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2.R1.H2.lean",
+      "bytes": 405770,
+      "sha256": "2a7498f0287f339440c5a487d5573814c93f14e92be7abe6314cd7abe4145a2c",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3.H1.R3.H4",
+      "source": "research/number-theory-sprint-20261130/SparseCardH4.lean",
+      "bytes": 60813,
+      "sha256": "025c1e6afc48d84e45ba98120fd291dfb9ecfd82940a11ea5a58fa7bc54e5cd6",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H1",
+      "source": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H1.lean",
+      "bytes": 404004,
+      "sha256": "05f32645f9c53683ae7953670d684c547fae63e0cef8d58022b1b10bd6f1d395",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H2",
+      "source": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H2.lean",
+      "bytes": 404013,
+      "sha256": "c9356c1312a83a3dd370ea1cf155299b0d499977596c62e98cb95bd1d25f0b99",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H3",
+      "source": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H3.lean",
+      "bytes": 404022,
+      "sha256": "88e1325f0f6609ebd81bf699fc24925ebbc7bb85ced5415e1554d147faa7c1c6",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos997.erdos_997.variants.irrational.R1.H1",
+      "source": "research/number-theory-sprint-20261130/prime-runs/e997-surplus/solution.lean",
+      "bytes": 521947,
+      "sha256": "80ceb6e3185c7b51cda5a571ee01d1260699f2f9855d2d07edd63759414ceebd",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos427.erdos_427.variants.shiu.R1.H1",
+      "source": "research/number-theory-sprint-20261130/prime-runs/shiu-surplus/solution.lean",
+      "bytes": 522330,
+      "sha256": "b8fef9f89325cb1f3b27c6bdd540729e3ad7cdf4c54f09b9dd57d09178e1bd0d",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos5.erdos_5.variants.pintz.R2.H1",
+      "source": "proofs/Erdos5.erdos_5.variants.pintz.R2.H1.lean",
+      "bytes": 313585,
+      "sha256": "483bc3ed519ff531a2fac17f9fb0143620772dd3d48eb3fe73dff8c86d0a1626",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H2.R1.H1",
+      "source": "research/gpy-shifted-interval/H2/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H2.R1.H1.lean",
+      "bytes": 389985,
+      "sha256": "bb211d4bebdaff015cd0e201f2b6eaa8f5940396e7ebfa13e0acf8d7c477b928",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H3.R1.H1",
+      "source": "research/gpy-shifted-interval/H3/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H3.R1.H1.lean",
+      "bytes": 389985,
+      "sha256": "f7f410f7a14674ef82551c77f3b003bff3f4f61e8c49cb4cdadec9306206bc81",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos5.erdos_5.variants.merikoski.R1.H1",
+      "source": "research/number-theory-round2-20261130/merikoski-zero/solution.lean",
+      "bytes": 514656,
+      "sha256": "11240c7f77ab08ea96930d43d0a35b4690cc707295af098b9a354da6f8ca6c28",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1.R1.H3",
+      "source": "research/finite-arithmetic-round2-20261130/q47-restricted/solution.lean",
+      "bytes": 312725,
+      "sha256": "6f10e66cd6668a3f2323488366280d52c989cbe76a58987d0f8ef400ffe7cab9",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1.R1.H1",
+      "source": "research/insertion-q23-restricted-20261130/solution.lean",
+      "bytes": 313223,
+      "sha256": "7a84dd0914cd2b35e1531eaf11ac3dae80dac22163e6c00c8935b6db57d11e9f",
+      "ledger_sha256_matches": true
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1.R1.H2",
+      "source": "research/number-theory-round2-20261130/insertion-specialization/q31-candidate.lean",
+      "bytes": 367192,
+      "sha256": "7d2d47126d00316b16c405a5458a64ad8d042fa25e909741d8d2e7078940cba8",
+      "ledger_sha256_matches": true
+    }
+  ]
+}

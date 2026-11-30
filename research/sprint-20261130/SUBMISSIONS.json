@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T14:10:31.906985+00:00",
+  "recorded_at": "2026-11-30T14:14:44.700998+00:00",
   "proofs": [
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
@@ -70,7 +70,8 @@
         "run": 46358226786,
         "artifact": 15349342345,
         "verdict": "accepted; standard axioms only"
-      }
+      },
+      "source_path": "proofs/Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2.R1.H2.lean"
     },
     {
       "target": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3.H1.R3.H4",
@@ -101,7 +102,8 @@
       "status": "local checker accepted; merge and credit pending",
       "local_checker": "accepted; exact target guard and standard axioms only",
       "credit_eligibility": "Registered exact step, unsolved and unblocked without exact competing PR immediately before submission",
-      "potential_points": 1
+      "potential_points": 1,
+      "source_path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H1.lean"
     },
     {
       "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H2",
@@ -116,7 +118,8 @@
       "status": "local and upstream CI accepted; merge and credit pending",
       "local_checker": "accepted; exact target guard and standard axioms only",
       "credit_eligibility": "Registered exact step, unsolved and unblocked without exact competing PR immediately before submission",
-      "potential_points": 1
+      "potential_points": 1,
+      "source_path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H2.lean"
     },
     {
       "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H3",
@@ -131,7 +134,8 @@
         "run": 46360457328,
         "artifact": 15349844303,
         "verdict": "accepted; standard axioms only"
-      }
+      },
+      "source_path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H3.lean"
     },
     {
       "target": "Erdos997.erdos_997.variants.irrational.R1.H1",
@@ -259,8 +263,19 @@
       "local_checker": "accepted; exact target guard and standard axioms only",
       "credit_eligibility": "Registered exact one-point step; fresh lease and exact API and pending-PR checks before submission",
       "potential_points": 1
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1.R1.H2",
+      "pr": "https://github.com/lefttosolve2/open-math-agents/pull/157144",
+      "submission_commit": "43998703d1c325b5b339b35eb48436d4403b8d71",
+      "sha256": "7d2d47126d00316b16c405a5458a64ad8d042fa25e909741d8d2e7078940cba8",
+      "source_path": "research/number-theory-round2-20261130/insertion-specialization/q31-candidate.lean",
+      "status": "local official checker accepted; upstream CI, merge and credit pending",
+      "local_checker": "accepted; exact target guard and standard axioms only",
+      "credit_eligibility": "Registered exact one-point step; fresh lease and exact API and pending-PR checks before submission",
+      "potential_points": 1
     }
   ],
-  "score_note": "Profile refreshed at 14:07 UTC shows 1 credited point. Thirteen registered submissions total 43 potential new points: 41 have local and upstream CI acceptance; q23 and q47 have local acceptance with upstream CI pending. Conditional total 44. Six further verified points remain held until direct-parent credit. Four unregistered submissions and the literature-excluded A374613 corollary contribute 0.",
+  "score_note": "Profile refreshed at 14:07 UTC shows 1 credited point. Fourteen registered submissions total 44 potential new points: 41 have local and upstream CI acceptance; q23, q31 and q47 have local acceptance with upstream CI pending. Conditional total 45. Six further verified points remain held until direct-parent credit, yielding 51 only if all qualify and are credited first. Four unregistered submissions and the literature-excluded A374613 corollary contribute 0.",
   "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 remains open at 14:08 UTC, dependent proof not submitted."
 }

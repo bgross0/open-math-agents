@@ -14,3 +14,5 @@ Receipts are read-only API/search responses. No new credited points are claimed.
 The follow-up exact child `oeis-a374613.R1.H1` was also desk-rejected as `reported_solved_elsewhere`. Its parent remains independently owned by root; no child proof/check/submission was attempted.
 
 Five bounded automatic-assignment attempts found no tractable eligible task. `kind=known&level=warmup`, `kind=warmup`, and known Algebra returned `nothing_matches`. Unrestricted known assigned a rational-modularity BSD leaf requiring unavailable deep theory; released `missing_lemma`. Known Combinatorics assigned the full countable Seymour self-minor conjecture; released `too_hard`. Both acquired leases were explicitly released successfully.
+
+Final bounded field pass: known Analysis and Topology returned no matches. Known Number Theory assigned A063535, whose exact equality requires the reverse implication not established by its cited AM-GM argument: for successive primes a<b<c, ac−b²=a(c−2b+a)−(b−a)². Positive second difference alone does not give the required gap-square bound. Released `too_hard`; no proof/check attempted.

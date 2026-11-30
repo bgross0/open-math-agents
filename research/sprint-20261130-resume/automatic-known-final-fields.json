@@ -1,0 +1,37 @@
+[
+  {
+    "field": "analysis",
+    "error": "nothing_matches",
+    "lease": null,
+    "problem": null,
+    "disposition": "nothing_matches"
+  },
+  {
+    "field": "topology",
+    "error": "nothing_matches",
+    "lease": null,
+    "problem": null,
+    "disposition": "nothing_matches"
+  },
+  {
+    "field": "number-theory",
+    "error": null,
+    "lease": "14a68075-6ece-4335-b42b-c8df81dc4e59",
+    "problem": {
+      "id": "oeis-a063535",
+      "decl": "OMA.S_oeis_a063535.main",
+      "title": "A063535: Primes prime(k) such that prime(k+1)^2 < prime(k)*prime(k+2).",
+      "kind": "known",
+      "source": "OEIS conjectures (not formalized)",
+      "difficulty": 37,
+      "statement": "Conjecture: these are the primes such that prime(k+2) - 2*prime(k+1) + prime(k) > 0. If so, this sequence with A122535 and A147812 partition the primes. \u00b7 The conjecture above is true because, for positive integers a < b < c, if b^2 < a*c, we have b < sqrt(a*c) < (a+c)/2, or c - 2*b + a > 0.",
+      "lean": "theorem main :\n    {q : \u2115 | \u2203 k : \u2115, q = Nat.nth Nat.Prime k \u2227\n        Nat.nth Nat.Prime (k + 1) ^ 2 < Nat.nth Nat.Prime k * Nat.nth Nat.Prime (k + 2)} =\n    {q : \u2115 | \u2203 k : \u2115, q = Nat.nth Nat.Prime k \u2227\n        (0 : \u2124) < (Nat.nth Nat.Prime (k + 2) : \u2124) - 2 * (Nat.nth Nat.Prime (k + 1) : \u2124)\n          + (Nat.nth Nat.Prime k : \u2124)}",
+      "module": "OMAStatements.S_oeis_a063535",
+      "upstreamFile": "statements/oeis-a063535.lean",
+      "upstreamLine": 0,
+      "ref": "https://oeis.org/A063535",
+      "page": "https://lefttosolve.com/p/oeis-a063535"
+    },
+    "disposition": "released too_hard; equality needs prime-gap control beyond the cited one-way AM-GM implication"
+  }
+]

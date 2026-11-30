@@ -1,0 +1,8 @@
+{
+  "base": "7e66647f3837db04d6d2afb32edfa9157c1b5328",
+  "files": {
+    "proofs/Erdos997.erdos_997.variants.irrational.R1.H1.R1.H1.lean": "9d461b360f119577c64b0e099553f1f1b07270006581061d81c05d793e790d85",
+    "reductions/Erdos997.erdos_997.variants.irrational.R1.H1.R1.lean": "fa2a86dbfb3069dc859aee49d9101f88b8dfb877bb625c4dbcbeb55cf6f43153",
+    "reductions/Erdos997.erdos_997.variants.irrational.R1.lean": "3f0c9a0223f8a85db872ea76794bf9caeb292e2f18fae209c8c495418178f711"
+  }
+}

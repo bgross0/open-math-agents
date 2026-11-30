@@ -1,0 +1,78 @@
+.olean serialization took 2.92s
+NumberPrefixRadix4.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+tactic execution of Mathlib.Tactic.nlinarith took 1.07s
+linting took 566ms
+type checking took 5.96s
+tactic execution of Mathlib.Tactic.nlinarith took 1.05s
+linting took 554ms
+type checking took 5.07s
+tactic execution of Mathlib.Tactic.nlinarith took 1.34s
+type checking took 12.5s
+type checking took 5.48s
+NumberPrefixRadix4.lean:3152:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+type checking took 1.86s
+tactic execution of Mathlib.Tactic.nlinarith took 1.81s
+linting took 774ms
+NumberPrefixRadix4.lean:4003:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+type checking took 10.7s
+type checking took 3.09s
+type checking took 3.31s
+type checking took 89.2s
+'FastSharp.powModF_eq' depends on axioms: [propext, Quot.sound]
+elaboration took 89.2s
+cumulative profiling times:
+	.olean serialization 2.92s
+	attribute application 8.45ms
+	compilation (IR) 44.5ms
+	compilation (LCNF base) 588ms
+	compilation (LCNF impure) 281ms
+	compilation (LCNF mono) 525ms
+	congr simp thm 434ms
+	dsimp 15ms
+	elaboration 94s
+	fix level params 40.8ms
+	instantiate metavars 336ms
+	interpretation 1.02ms
+	let-to-have transformation 21ms
+	linting 13.5s
+	module linting 0.00156ms
+	norm_num 2.76s
+	overlappingInstancesLinter 210ms
+	parsing 659ms
+	process pre-definitions 651ms
+	ring 1.05s
+	share common exprs 717ms
+	simp 10.6s
+	tactic execution 31.5s
+	tacticAnalysis 2.19s
+	type checking 147s
+	typeclass inference 25.8s
+	Command being timed: "timeout 240 lake env lean -j4 NumberPrefixRadix4.lean -o .lake/build/lib/lean/NumberPrefixRadix4.olean"
+	User time (seconds): 181.82
+	System time (seconds): 21.63
+	Percent of CPU this job got: 131%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:34.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 11236636
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 21
+	Minor (reclaiming a frame) page faults: 648093
+	Voluntary context switches: 230906
+	Involuntary context switches: 1116
+	Swaps: 0
+	File system inputs: 1872
+	File system outputs: 34040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,71 @@
+NumberPairRadix4.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+type checking took 2.63s
+type checking took 2.1s
+type checking took 2.87s
+type checking took 1.94s
+type checking took 1.54s
+type checking took 1.13s
+type checking took 3.05s
+type checking took 3.09s
+type checking took 2.62s
+type checking took 2.68s
+type checking took 3.33s
+type checking took 2.33s
+type checking took 3.28s
+type checking took 4.5s
+type checking took 3.69s
+type checking took 4.88s
+type checking took 4.87s
+type checking took 4.03s
+type checking took 2.04s
+type checking took 3.12s
+type checking took 3s
+type checking took 3.93s
+type checking took 4.74s
+type checking took 1.41s
+type checking took 3.11s
+type checking took 1.8s
+type checking took 2.44s
+type checking took 2.78s
+type checking took 3.15s
+type checking took 2.19s
+cumulative profiling times:
+	attribute application 0.391ms
+	elaboration 160ms
+	fix level params 0.552ms
+	instantiate metavars 1.06ms
+	linting 203ms
+	module linting 0.00159ms
+	overlappingInstancesLinter 8.87ms
+	parsing 12.5ms
+	process pre-definitions 5.01ms
+	share common exprs 2.48ms
+	tactic execution 16.1ms
+	tacticAnalysis 37ms
+	type checking 88.3s
+	typeclass inference 79.4ms
+	Command being timed: "timeout 180 lake env lean -j4 NumberPairRadix4.lean"
+	User time (seconds): 94.24
+	System time (seconds): 3.82
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:38.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7562488
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 268975
+	Voluntary context switches: 469
+	Involuntary context switches: 163
+	Swaps: 0
+	File system inputs: 40
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

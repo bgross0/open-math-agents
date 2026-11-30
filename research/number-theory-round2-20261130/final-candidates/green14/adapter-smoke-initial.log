@@ -1,0 +1,80 @@
+/tmp/NumberGreenSmoke.lean:120:59: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [erase, Nat.testBit_xor, ha t ht, Nat.shiftLeft_eq, show 5 * p ≠ 5 * t by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/NumberGreenSmoke.lean:144:8: warning: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+/tmp/NumberGreenSmoke.lean:664:19: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_lt_two_pow hv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/NumberGreenSmoke.lean:665:10: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/NumberGreenSmoke.lean:989:70: warning: This simp argument is unused:
+  q
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/NumberGreenSmoke.lean:1113:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ↑⟨x, ⋯⟩
+in the target expression
+  c x = true
+
+case a
+closed : Closed seed158
+c : ℕ → Bool
+hf : ∀ (x y z : ℕ), x < 158 → y < 158 → z < 158 → c x = true → c y = true → c z = true → x + z = 2 * y → x = z
+hh : ∀ (a d : ℕ), 0 < d → a + 12 * d < 158 → ∃ i, c (a + ↑i * d) = true
+hc : c 78 = true
+h80 : c 80 = false
+red : ℕ → Prop := fun x => x < 158 ∧ c x = true
+bound : ∀ (x : ℕ), red x → x ≤ 157
+center : red 78
+nt : NoTriple red
+meets : WindowMeets 158 red
+marked : seed158.1.1 = mark 78
+mask : ∀ (i : Fin 158), ↑i ≠ 80 → seed158.1.2.testBit (5 * ↑i) = true
+x : ℕ
+hx : red x
+e : ↑⟨x, ⋯⟩ = 80
+h : c x = true
+⊢ False
+'_private._stdin.0.OMA.GreenShort.coloring_false' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Command exited with non-zero status 1
+	Command being timed: "lake env lean /tmp/NumberGreenSmoke.lean"
+	User time (seconds): 41.36
+	System time (seconds): 3.99
+	Percent of CPU this job got: 149%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7604476
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 18
+	Minor (reclaiming a frame) page faults: 365268
+	Voluntary context switches: 15466
+	Involuntary context switches: 945
+	Swaps: 0
+	File system inputs: 3144
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

@@ -1,0 +1,55 @@
+/tmp/FiniteGreenSmokeFixed.lean:120:59: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [erase, Nat.testBit_xor, ha t ht, Nat.shiftLeft_eq, show 5 * p ≠ 5 * t by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/FiniteGreenSmokeFixed.lean:144:8: warning: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+/tmp/FiniteGreenSmokeFixed.lean:664:19: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.testBit_lt_two_pow hv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/FiniteGreenSmokeFixed.lean:665:10: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/FiniteGreenSmokeFixed.lean:989:70: warning: This simp argument is unused:
+  q
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'_private._stdin.0.OMA.GreenShort.coloring_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Command being timed: "lake env lean /tmp/FiniteGreenSmokeFixed.lean"
+	User time (seconds): 52.10
+	System time (seconds): 4.89
+	Percent of CPU this job got: 158%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7585836
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 360728
+	Voluntary context switches: 15455
+	Involuntary context switches: 1331
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

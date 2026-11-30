@@ -1,7 +1,7 @@
 {
   "source_sha256": "3be9e39b04808448ba39a13abf468c8138d7278fc217ed9d9e28093b37efbea8",
   "checked_at": "2026-11-30T06:23:27.668443+00:00",
-  "command": "lake env lean research/sprint-20261130/GPYCutoff.lean",
+  "command": "/home/zlab/.elan/bin/lake env lean /home/zlab/GitHub/oma-fixed-support/research/sprint-20261130/GPYCutoff.lean",
   "result": "exit 0; auxiliary lemma kernel accepted",
   "axioms": [
     "propext",
@@ -11,5 +11,6 @@
   "scope": "Uniform asymptotic modulus cutoff only; not a catalogue solution.",
   "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
   "lean": "4.33.1",
-  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474"
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "working_directory": "/home/zlab/.local/share/oma/formal-conjectures-9097e2f90e66"
 }

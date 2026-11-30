@@ -1,0 +1,16 @@
+{
+  "base": "fedf8b6d92e550c35ee75e17a5615bfaffe8c6ac",
+  "source": "/home/zlab/GitHub/oma-short-check",
+  "files": {
+    "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1.lean": "30bc8144a06a9539cc4b07ee8f4e70ddd0702d1af26d1113555a94b1614efcac",
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.lean": "19ea79b1badcc0df351e0f9c35bfc4c25cecf3e26ebf250ffac05b0f2f04698a",
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.lean": "04168fd00a9dea7ff0de5918e20d0f1ac421a5ef97d739c67b3084c03a211d52",
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.lean": "7aca32cc2c7d338f01ce2407255d71d309a8e3959ab3d0dddc500f3b5c8f9b1b",
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.lean": "783bf83661c55c912db60ccdee0854368e8dbe144cf82dd21fe1fe3d3a80f937",
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.lean": "17a5e828a42f69ba4e5207ca66ab3128c6398b4a930fe0acc64d0d74f4983ed4",
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.lean": "db938a8f01a743c26d9bce37f2dcc9348366e2a905f53cf64882f02231c98716",
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean": "6e641f7ea1c14b4936014ba3273024c044e5ba56d3abe0eff90f729e6b4518ef",
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.lean": "7c7d824d3e16d1aabfba8378f1c9ad49c91321e5cdfcf2f92221226ff99aac9a",
+    "reductions/Erdos1052.erdos_1052.R1.lean": "d32512613466869404a92c13482c3df7e30637e52f843218c38d5f8631c901d0"
+  }
+}

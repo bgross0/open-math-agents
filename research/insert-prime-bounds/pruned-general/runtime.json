@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-11-30T06:35:01.714855+00:00",
+  "source_sha256": "30bc8144a06a9539cc4b07ee8f4e70ddd0702d1af26d1113555a94b1614efcac",
+  "checker_exit": 1,
+  "reason": "timeout: over 30 minutes",
+  "memory_peak_observed_bytes": 3718627328,
+  "memory_limit_gib": 10,
+  "swap_limit_bytes": 0,
+  "cpu_quota_percent": 400,
+  "final_proof_started_utc": "2026-11-30T06:04:23Z",
+  "proof_timeout_seconds": 1800,
+  "scope": "oma-pruned-general-check.scope",
+  "checker_wall_seconds": 2073.888,
+  "checker_cpu_seconds": 1904.976
+}

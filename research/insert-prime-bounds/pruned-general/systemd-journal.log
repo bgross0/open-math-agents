@@ -1,0 +1,2 @@
+Nov 29 23:59:52 zlab systemd[3578]: Started oma-pruned-general-check.scope - [systemd-run] /usr/bin/env PATH=/home/zlab/.elan/bin:/usr/local/bin:/usr/bin:/bin OMA_FC=/home/zlab/.local/share/oma/formal-conjectures-9097e2f90e66 LEAN_NUM_THREADS=4 tools/check.sh proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1.lean .oma/pruned-general-verdict.json.
+Nov 30 00:34:26 zlab systemd[3578]: oma-pruned-general-check.scope: Consumed 31min 44.976s CPU time over 34min 33.888s wall clock time, 3.4G memory peak.

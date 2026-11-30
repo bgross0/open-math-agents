@@ -1,0 +1,14 @@
+{
+  "original_sha256": "002c79d41a8bf20c658359dc604f3bd59ceda5ec55fefc5c92a66b9a93f1a01f",
+  "pruned_sha256": "30bc8144a06a9539cc4b07ee8f4e70ddd0702d1af26d1113555a94b1614efcac",
+  "original_bytes": 503301,
+  "pruned_bytes": 501901,
+  "removed_lines": 43,
+  "removed_blocks": [
+    "TernaryRoots",
+    "TernaryCert",
+    "BalanceProfile.H1_of_remaining",
+    "anonymous Finite 3 2 example"
+  ],
+  "status": "Pruned candidate; official checker acceptance pending"
+}

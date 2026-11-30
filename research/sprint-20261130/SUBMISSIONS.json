@@ -34,7 +34,11 @@
       "status": "submitted, not confirmed merged",
       "local_checker": "accepted; standard axioms only",
       "submission_commit": "6c251c31443a71089df000a02afd18b5d749a056",
-      "sha256": "6dd5f3274ec4a68f61e8f00dd1add4e5991c986e8de1bd0175ebf73cbb9a40b3"
+      "sha256": "6dd5f3274ec4a68f61e8f00dd1add4e5991c986e8de1bd0175ebf73cbb9a40b3",
+      "upstream_ci": {
+        "run": 46353490706,
+        "verdict": "accepted; standard axioms only"
+      }
     }
   ],
   "score_note": "Expected step points derive from parent splits; they are not credited points. Profile last verified at 1 point.",

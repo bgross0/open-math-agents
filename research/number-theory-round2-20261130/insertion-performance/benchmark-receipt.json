@@ -1,0 +1,66 @@
+{
+  "source_sha256": "8de907e5b8eb668e9dd1226a293fa9e51719464d9162107412090a227d31a95d",
+  "source_bytes": 501507,
+  "date_utc": "2026-11-30",
+  "lean": "4.33.1",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "resources": {
+    "MemoryMax": "6G",
+    "MemorySwapMax": 0,
+    "CPUQuota": "400%",
+    "TasksMax": 1024
+  },
+  "benchmarks": {
+    "individual50": {
+      "accepted": true,
+      "wall_seconds": 117.85,
+      "kernel_seconds": 107
+    },
+    "direct_literal_frontier50": {
+      "accepted": true,
+      "wall_seconds": 117.03,
+      "kernel_seconds": 106
+    },
+    "hot190_mass_cache50": {
+      "accepted": false,
+      "wall_seconds": 119.66,
+      "kernel_seconds": 109,
+      "reason": "Numerical checks completed; equality wrapper missing final rfl. Wrapper fixed in archived source but not rechecked as full file."
+    },
+    "single_batch50": {
+      "accepted": false,
+      "systemd_result": "oom-kill",
+      "MemoryPeak": 6442455040,
+      "CPUUsageNSec": 92549757000,
+      "scope": "run-p3933301-i41677824.scope",
+      "exit_code": 143
+    },
+    "batch5": {
+      "accepted": true,
+      "wall_seconds": 125.2,
+      "user_seconds": 120.72,
+      "system_seconds": 4.46,
+      "kernel_seconds": 115,
+      "charged_peak_observed_bytes": 1997381632
+    },
+    "batch10": {
+      "accepted": true,
+      "wall_seconds": 129.58,
+      "user_seconds": 114.46,
+      "system_seconds": 10.5,
+      "kernel_seconds": 119,
+      "charged_peak_observed_bytes": 3094061056
+    }
+  },
+  "archived_source_hashes": {
+    "NumberBranchBatch.lean": "7ebbae75ad42bf84bc618821529a0cf94b5def4451d82a578da2f9471d7d9adf",
+    "NumberBranchDirect.lean": "9a31266c166a0588431992174f6b0d75bd757ee0867b25224d06be9d33f6188c",
+    "NumberBranchBatch5.lean": "1d1cceee6f3dada2e7723ec1ecfbeaccddf5b735ab98f053a814f96713f08c03",
+    "NumberMassCacheCore.lean": "8c85b539cbcbb423ab363bbe92b723a86b3ffe28b5f0c2c76558a1abd70c2222",
+    "NumberPrefixProfile.lean": "28c01c42076e55a402d1cb263e1b35e83043b24cec56a927c4972a7ac3f323fb",
+    "NumberBranchBatch10.lean": "2f10c884a3a8ebd1bf81c5e8ba2a2061939f72e36c97d4eb31d0ea5a109c2220",
+    "NumberBranchBaseline.lean": "52c2d1e45baaed38f7272b3c9eaa8babab7ab9c674f2ef9df013fe23a9e002cf",
+    "NumberBranchCached.lean": "fb30603ad7e22186694fdb84bb96d50da2570f08013f00447ed980dc40b93d66"
+  }
+}

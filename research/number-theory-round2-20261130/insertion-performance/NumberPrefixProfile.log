@@ -1,0 +1,53 @@
+tactic execution of Mathlib.Tactic.nlinarith took 1.04s
+linting took 595ms
+type checking took 5.62s
+tactic execution of Mathlib.Tactic.nlinarith took 990ms
+type checking took 4.7s
+linting took 759ms
+tactic execution of Mathlib.Tactic.nlinarith took 1.27s
+linting took 1.39s
+type checking took 11.7s
+linting took 594ms
+tactic execution of Mathlib.Tactic.FieldSimp.fieldSimp took 623ms
+type checking took 3.12s
+tactic execution of Mathlib.Tactic.Tauto.tauto took 911ms
+/tmp/NumberPrefixProfile.lean:3152:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+tactic execution of Lean.Parser.Tactic.rcases took 1.11s
+type checking took 1.79s
+tactic execution of Mathlib.Tactic.nlinarith took 1.94s
+linting took 905ms
+/tmp/NumberPrefixProfile.lean:4003:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+type checking took 10.2s
+type checking took 2.43s
+type checking took 2.43s
+type checking took 26.6s
+cumulative profiling times:
+	attribute application 8.68ms
+	compilation (IR) 45.8ms
+	compilation (LCNF base) 645ms
+	compilation (LCNF impure) 324ms
+	compilation (LCNF mono) 590ms
+	congr simp thm 575ms
+	dsimp 14.3ms
+	elaboration 7.8s
+	fix level params 158ms
+	instantiate metavars 402ms
+	interpretation 1.11ms
+	let-to-have transformation 96.6ms
+	linting 23.9s
+	module linting 0.00133ms
+	norm_num 4.64s
+	overlappingInstancesLinter 380ms
+	parsing 1.11s
+	process pre-definitions 773ms
+	ring 1.69s
+	share common exprs 1.06s
+	simp 16.3s
+	tactic execution 52.3s
+	tacticAnalysis 3.64s
+	type checking 80.6s
+	typeclass inference 45s

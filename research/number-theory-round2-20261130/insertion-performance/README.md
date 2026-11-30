@@ -1,0 +1,11 @@
+# Insertion certificate performance investigation
+
+No complete insertion proof has passed the official checker; no insertion submission or award is claimed. The original and prior pruned candidate exceeded the official 30 minute limit. These are isolated kernel benchmarks, not complete catalogue proofs.
+
+The support prefix and both literal tables compile. The first 50 individual branches take 117.85 seconds; removing proof packaging and using literal frontiers takes 117.03 seconds. Thus numerical evaluation dominates. A kernel-validated 190-entry path-mass cache covers approximately 35% of distinct per-branch queries but did not improve the slice (119.66 seconds; an unrelated equality wrapper still needed its final `rfl`). A single conjunction of all 50 checks was OOM-killed at the fixed 6 GiB cap after 92.55 CPU seconds. Batches of 5 pass in125.20 seconds and batches of10 pass in129.58 seconds, both slower than individual checks. Batching is therefore rejected as an optimization. Charged memory observed at1.997GiB and3.094GiB respectively; RSS includes shared library mappings and is not the cgroup charge.
+
+All scratch sources preserve the original mathematical implementation and attribution. `NumberPrefixProfile.lean` is the original pruned source truncated at the boundary before `section -- SevenFast`, with profiling enabled. Other benchmark files import this exact support prefix. They are not admissible one-file submissions in their current research form. No `sorry`, native evaluator, or new axiom is used.
+
+Reproduce in the pinned private formal-conjectures environment: compile the prefix with `lake env lean -o .lake/build/lib/lean/NumberPrefixProfile.olean NumberPrefixProfile.lean`, then run each benchmark using `lake env lean FILE.lean` in a scope with MemoryMax=6G, MemorySwapMax=0, CPUQuota=400%, TasksMax=1024, and a 180 second external timeout. Batch logs can remain empty until Lean terminates.
+
+Python-generated cache data and exact replay are archived separately by the finite arithmetic agent in commit aab2efed8162e6c15d860d0924a6ddb249cc1489. Python replay is candidate evidence only; every used cache value requires the kernel correctness check included in these experiments.

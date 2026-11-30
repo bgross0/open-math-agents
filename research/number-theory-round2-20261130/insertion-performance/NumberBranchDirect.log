@@ -1,0 +1,74 @@
+NumberBranchDirect.lean:4:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+type checking took 1.67s
+type checking took 2.62s
+type checking took 2.51s
+type checking took 1.79s
+type checking took 3.2s
+type checking took 2.24s
+type checking took 3.98s
+type checking took 2.66s
+type checking took 1.82s
+type checking took 1.23s
+type checking took 2.03s
+type checking took 2.48s
+type checking took 1.69s
+type checking took 1.64s
+type checking took 2.07s
+type checking took 2.54s
+type checking took 2.18s
+type checking took 1.14s
+type checking took 1.25s
+type checking took 1.34s
+type checking took 2.75s
+type checking took 2.49s
+type checking took 1.21s
+type checking took 1.55s
+type checking took 1.12s
+type checking took 1.57s
+type checking took 1.13s
+type checking took 1.85s
+type checking took 3.04s
+type checking took 2.22s
+type checking took 2.32s
+type checking took 2.4s
+type checking took 2.14s
+type checking took 3s
+type checking took 2.63s
+type checking took 1.76s
+type checking took 2.07s
+type checking took 2.37s
+type checking took 2.34s
+type checking took 2.49s
+type checking took 2.36s
+type checking took 1.71s
+type checking took 1.87s
+type checking took 2.54s
+type checking took 3.02s
+type checking took 1.37s
+type checking took 2.55s
+type checking took 2.39s
+type checking took 2.05s
+type checking took 1.74s
+cumulative profiling times:
+	attribute application 2.24ms
+	compilation (IR) 5.18ms
+	compilation (LCNF base) 44.5ms
+	compilation (LCNF impure) 25.8ms
+	compilation (LCNF mono) 38.7ms
+	elaboration 568ms
+	fix level params 1.96ms
+	instantiate metavars 2.14ms
+	let-to-have transformation 0.556ms
+	linting 1.03s
+	module linting 0.00142ms
+	overlappingInstancesLinter 41.1ms
+	parsing 58.2ms
+	process pre-definitions 89.4ms
+	share common exprs 8.18ms
+	tactic execution 28.2ms
+	tacticAnalysis 146ms
+	type checking 106s
+	typeclass inference 167ms
+elapsed=117.03

@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-11-30T13:29:15.666356+00:00",
+  "prime_inclusion_lemma": "PrimeTrial.filter_of_prime compiled exit0; only propext and Quot.sound",
+  "integration_prefix": "failed: oom-kill at6GiB; no table validation or full-proof acceptance",
+  "cpu_seconds": 199.887412,
+  "charged_memory_peak_bytes": 6442450944,
+  "prefix_sha256": "5f21fdd44f970c1b1001b4be2619b65c7c52bfae0c03fa75c7bffab94dae03d3",
+  "prefix_bytes": 309295,
+  "generator": "apply_stronger_trial_filter.py",
+  "input": "../number-theory-round2-20261130/insertion-performance/NumberPrefixProfile.lean",
+  "recommendation": "Rejected for this sprint; do not submit or treat as checked certificate."
+}

@@ -17,3 +17,9 @@ and integration fixture both compile with only propext and Quot.sound.
 adds 2,344 bytes to the archived q31 candidate. Full certificate acceptance and
 runtime improvement remain unverified. Original evaluator definitions and
 proofs in the fixture retain attribution to @i-kacba.
+
+The stronger trial-filter experiment changes both reference and fast filters
+to test divisors through 47. Its prime-inclusion lemma compiles, but the full
+support prefix was killed at the 6 GiB memory limit before table validation.
+It is rejected for this sprint, and is not an accepted certificate. The source
+generator and failure receipt preserve the experiment without claiming a proof.

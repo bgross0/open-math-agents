@@ -1,0 +1,25 @@
+{
+  "id": "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R2.H2.R2.H3",
+  "status": "official local checker accepted; submitted; remote CI/merge/credit pending",
+  "source_sha256": "07f9d955b53e0c6f175a0f0bbe18076aad6ed0f2dd6dc9b4dd55cf245d69fe73",
+  "bytes": 42671,
+  "proof_commit": "63fa20c00e3a54a333b5f768d85c16a7f63d40e6",
+  "pr": 158234,
+  "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/158234",
+  "upstream_base": "e09afd7f5ac5cf12806db302e6d5869f4ff29ac8",
+  "source_author": "parker-spec",
+  "source_pr": 89670,
+  "source_commit": "0e873f92b0f1e5b69dc282fcb8ea7c7a7c8c070a",
+  "checker_sha256": "538c43d67e9af68d9afac301b4dac37856b7d285c42577dd7a5119590cfe7d96",
+  "wall_seconds": 125.607,
+  "cpu_seconds": 174.759,
+  "memory_peak": "1.2 GiB rounded systemd journal",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "points_registered": 1,
+  "points_credited": false,
+  "lease": "released submitted"
+}

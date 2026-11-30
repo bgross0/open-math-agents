@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-11-30T13:47:52.168073+00:00",
+  "accepted_prefix_olean_sha256": "7ae7cc08e6fc03dbdc034fa7402e71f36d6f857ae5b86204f267e46dcf0b76b8",
+  "results": [
+    {
+      "source": "RootPairedStarts.lean",
+      "result": "oom-kill",
+      "memory_limit": "6GiB",
+      "cpu_seconds": 102.328,
+      "wall_seconds": 116.806,
+      "scope": "Combined empty-frontier experiment; neither individual statement is claimed accepted.",
+      "source_sha256": "e98b5986bbf7fa919cbed9dbacaffc5e6f270dbc2eb8ae2863d02bd5b775d58f"
+    },
+    {
+      "source": "RootPaired23Front.lean",
+      "result": "success",
+      "exit_code": 0,
+      "kernel_seconds": 1.37,
+      "wall_seconds": 10.647,
+      "cpu_seconds": 10.342,
+      "memory_peak": "938.2M",
+      "scope": "Numerical recurrence only, with existing branch0 state as frontier.",
+      "source_sha256": "3b3dc99ea6104d4c4442b480cc16d0548056a5f902e3453fae83342bfcb12f33"
+    },
+    {
+      "source": "RootPair107.lean",
+      "result": "success",
+      "source_sha256": "929c05621d1e187564b472dc713f65a09089c3b930b0ea59488d24f1c174bd20",
+      "exit_code": 0,
+      "kernel_seconds": 2.33,
+      "wall_seconds": 21.159,
+      "cpu_seconds": 19.737,
+      "memory_peak": "883.7M",
+      "scope": "Numerical recurrence only; no exact catalogue bridge proved."
+    }
+  ],
+  "score": 0,
+  "disposition": "Do not submit: relevant small descendant target has empty created_at and is unregistered. Registered paired general case still requires the large 127 subtree."
+}

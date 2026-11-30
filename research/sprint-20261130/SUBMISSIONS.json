@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T14:30:50.230815+00:00",
+  "recorded_at": "2026-11-30T14:44:58.706689+00:00",
   "proofs": [
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
@@ -289,9 +289,15 @@
       "credit_eligibility": "Registered exact one-point step; fresh lease and exact API and pending-PR checks before submission",
       "potential_points": 1,
       "initial_submission_commit": "43998703d1c325b5b339b35eb48436d4403b8d71",
-      "source_preserving_refresh": "One audited rebase after15minutes without a visible Actions run; proof/import/checker hashes unchanged. Cached desk queue evidence arrived after push began, so a missing event was not established; no further refresh planned."
+      "source_preserving_refresh": "One audited rebase after 15 minutes without a visible Actions run; proof/import/checker hashes unchanged. Cached desk queue evidence arrived after push began, so a missing event was not established; no further refresh planned.",
+      "upstream_ci_pending": {
+        "run": 46440838939,
+        "head": "2a4cdf4a9696710939bbeab979ed208a0bcabd1a",
+        "status": "Compile and audit axioms in progress",
+        "checked_at": "2026-11-30T14:44:58.706689+00:00"
+      }
     }
   ],
-  "score_note": "Profile refreshed at 14:07 UTC shows 1 credited point. Fourteen registered submissions total 44 potential new points: 42 have local and upstream CI acceptance; q31 and q47 have local acceptance with upstream CI pending. Conditional total 45. Six further verified points remain held until direct-parent credit, yielding 51 only if all qualify and are credited first. Four unregistered submissions and the literature-excluded A374613 corollary contribute 0.",
-  "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 remains open at 14:08 UTC, dependent proof not submitted."
+  "score_note": "Profile refreshed at 14:44 UTC shows 1 credited point. Fourteen registered submissions total 44 potential new points: 42 have local and upstream CI acceptance; q31 and q47 have local acceptance; q31 is compiling upstream and q47 awaits upstream checking. Conditional total 45. Six further verified points remain held until direct-parent credit, yielding 51 only if all qualify and are credited first. Four unregistered submissions and the literature-excluded A374613 corollary contribute 0.",
+  "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 remains open at 14:38 UTC, dependent proof not submitted."
 }

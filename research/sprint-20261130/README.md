@@ -1,9 +1,9 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 14:14 UTC, fourteen registered exact steps have passed the unmodified local checker and been submitted. Eleven also have independently inspected upstream CI acceptance. These are E101 pattern capture (1 point), E1052 sparse cardinality (1), three dyadic residue bounds (3 total), E997 prime surplus (8), E427 Shiu surplus (8), E5 Pintz Bombieri-Vinogradov (8), two GPY shifted-interval bounds (4 total), and Merikoski zero-limit (8). The newly submitted q23, q31 and q47 insertion bounds add one point each, with upstream CI pending.
+As of 14:44 UTC, fourteen registered exact steps have passed the unmodified local checker and been submitted. Twelve also have independently inspected upstream CI acceptance. These are E101 pattern capture (1 point), E1052 sparse cardinality (1), three dyadic residue bounds (3 total), E997 prime surplus (8), E427 Shiu surplus (8), E5 Pintz Bombieri-Vinogradov (8), two GPY shifted-interval bounds (4 total), and Merikoski zero-limit (8). The newly submitted q23, q31 and q47 insertion bounds add one point each. q23 also passed upstream CI; q31 is compiling upstream, and q47 awaits an upstream verdict.
 
-The submissions total 44 pending points. The live profile checked at 14:07 UTC still shows one credited point, giving a conditional total of 45 if all submissions are credited first. Six further verified points are held for direct-parent credit; the conditional total including these is 51. See `SUBMISSIONS.json` for exact sources, PRs and verification receipts.
+The submissions total 44 pending points. The live profile checked at 14:44 UTC still shows one credited point, giving a conditional total of 45 if all submissions are credited first. Six further verified points are held for direct-parent credit; the conditional total including these is 51. See `SUBMISSIONS.json` for exact sources, PRs and verification receipts.
 
 The exact A374613 corollary also passed the kernel, but it is excluded from
 submission and scoring because it was already settled in the literature.
@@ -33,7 +33,7 @@ under ~/.local/share/oma and were preserved.
 A344620 research is on research/a344620-kernel-20261129 and is now also integrated
 on this cumulative branch. The exact finite-proof source hashes and all three
 verification receipts match the earlier checked versions. Its parent PR119934
-remains pending at 06:49 UTC; the finite H1 candidate has not been submitted.
+remains pending at 14:38 UTC; the finite H1 candidate has not been submitted.
 
 ## Scoring correction
 
@@ -55,7 +55,7 @@ is only a search aid: identical unqualified symbols can denote different definit
 
 The proposed Erdős 142 counterexample target is not a submission route: reduction-step
 disproofs are currently disabled by the official tooling. Its hypothetical 11 points are
-withdrawn from forecasts. The A344620 parent remains unmerged as of 06:49 UTC.
+withdrawn from forecasts. The A344620 parent remains unmerged as of 14:38 UTC.
 
 ## Registered pattern-capture child
 
@@ -74,10 +74,7 @@ See e101-pattern-capture-receipt.json and the local verdict for exact hashes.
 The sparse-cardinality source and receipts are archived in
 `research/number-theory-sprint-20261130/`. The three dyadic sources and receipts
 are in `research/a344620-finite/sprint-20261130/dyadic/`. All are integrated on
-`sprint/fixed-support-20261130` and pushed. All four original insertion certificates
-hit the official time limit. All four pruned candidates also hit that
-limit. No insertion-certificate acceptance or
-points are claimed. The four-point E997 child is fully checked and archived, but its submission
+`sprint/fixed-support-20261130` and pushed. The original general insertion certificates and the first pruned candidates hit the official time limit. Later prefix-specialized certificates for q23, q31 and q47 passed the full official checker and were submitted, as recorded above. The paired insertion case remains incomplete and contributes no forecast points. The four-point E997 child is fully checked and archived, but its submission
 is held until the direct eight-point parent is credited; earlier child-induced
 closure would suppress the parent award.
 

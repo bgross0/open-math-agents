@@ -1,0 +1,44 @@
+{
+  "base": "6da9518a0ec58be3fd9203e2ec227fe91d24b7d0",
+  "target": "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R3.H1.R1.H2.R2.H3",
+  "source": "proofs/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R3.H1.R1.H2.R2.H3.lean",
+  "bytes": 42718,
+  "sha256": "f5b5cd6c43b3147714528ffd0b290cf0379f9479ab95feec2f1a99ec8dbe6386",
+  "imports": [
+    {
+      "module": "OMAReductions.R_Erdos142_erdos_142_variants_lower_R2",
+      "path": "reductions/Erdos142.erdos_142.variants.lower.R2.lean",
+      "sha256": "a8fd875ebccaca875caa693d957f1c50aaa6d47af5cb17136e51867496d1cf81"
+    },
+    {
+      "module": "OMAReductions.R_Erdos142_erdos_142_variants_lower_R2_H1_R1",
+      "path": "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.lean",
+      "sha256": "b8d4c38570a60900e2110e4277bc5714cc9dcbd00151281870cfcc40eadff3a5"
+    },
+    {
+      "module": "OMAReductions.R_Erdos142_erdos_142_variants_lower_R2_H1_R1_H2_R2",
+      "path": "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.lean",
+      "sha256": "3b96acd52213a23dfe0c64a457738237ff593b2b79fbb4c6b970a225b51407a6"
+    },
+    {
+      "module": "OMAReductions.R_Erdos142_erdos_142_variants_lower_R2_H1_R1_H2_R2_H1_R2",
+      "path": "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.lean",
+      "sha256": "2d90adb5d1c2fb1c3108076f271458ba333bcb622930cd223a52504892854cc6"
+    },
+    {
+      "module": "OMAReductions.R_Erdos142_erdos_142_variants_lower_R2_H1_R1_H2_R2_H1_R2_H2_R3",
+      "path": "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R3.lean",
+      "sha256": "f2761854af192f76b88c1995111387113b8ce2075033fcdc10135cdeced3471b"
+    },
+    {
+      "module": "OMAReductions.R_Erdos142_erdos_142_variants_lower_R2_H1_R1_H2_R2_H1_R2_H2_R3_H1_R1",
+      "path": "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R3.H1.R1.lean",
+      "sha256": "4ae589a68415a5fccbe25bb9e30d497bfb9a9865fe9b127e529476c62b2e6847"
+    },
+    {
+      "module": "OMAReductions.R_Erdos142_erdos_142_variants_lower_R2_H1_R1_H2_R2_H1_R2_H2_R3_H1_R1_H2_R2",
+      "path": "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R3.H1.R1.H2.R2.lean",
+      "sha256": "8414bf6facd036b1c50c384174b87c2c7a86884d97858ff6d37c2e2ff3b9cefa"
+    }
+  ]
+}

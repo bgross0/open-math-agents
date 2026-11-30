@@ -1,17 +1,27 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 06:49 UTC, ten registered steps have passed the unmodified local checker
+As of 12:55 UTC, ten registered steps have passed the unmodified local checker
 and independently inspected upstream CI. Five one-point submissions are
 E101 pattern capture (PR138597), E1052 sparse cardinality (PR138723), and the
 three dyadic residue bounds (PR138808, PR139046, PR139230). Three eight-point
 submissions are E997 prime surplus (PR139972), E427 Shiu surplus (PR140046), and
 E5 Pintz Bombieri-Vinogradov (PR140533). Two two-point GPY shifted-interval
 distribution proofs are PR141421 and PR141477. Merge and credit remain pending.
-The live profile last checked at 06:49 UTC still shows one credited point.
-These submissions total 33 pending points, for a conditional total of 34 if
-credited first. Another six verified points are held for parent-credit sequencing;
-the total would be 40 if those are subsequently submitted and credited too.
+The resumed run adds the eight-point Merikoski zero-limit step, PR154416. Its
+exact source passed the current unmodified official checker; upstream checks
+had not started at the latest inspection. All eleven submissions total 41
+pending points. The live profile checked at 12:49 UTC still shows one credited
+point, giving a conditional total of 42 if all submissions are credited first.
+Another six verified points are held for parent-credit sequencing; the total
+would be 48 if those are subsequently submitted and credited too.
+
+The exact A374613 corollary also passed the kernel, but it is excluded from
+submission and scoring because it was already settled in the literature.
+Its source and explicit eligibility limitation are archived in
+`research/a374613-known-corollary/`. The resumed scans and desk exclusions are
+recorded in `research/sprint-20261130-resume/`; negative numerical searches are
+archived in `research/finite-arithmetic-round2-20261130/` and are not proofs.
 
 Four earlier proofs passed the same checker and upstream CI but are excluded
 from scoring by the registration cap described below:

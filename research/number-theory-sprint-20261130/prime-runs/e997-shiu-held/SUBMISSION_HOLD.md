@@ -7,3 +7,5 @@ gets zero when firsts already contains that parent. This child closes its
 parent via R1.H1.R1, whose other child is already solved.
 Checking, axiom auditing, archiving and pushing research evidence are allowed.
 Await root authorization to release this submission hold after ledger receipt.
+
+Live check at 2026-11-30 06:47 UTC: direct parent PR139972 remains OPEN with successful CI and mergedAt=null; the exact catalogue API has solution=null. The four-point child remains accepted locally but unsubmitted. Source and standard-axiom verdict are unchanged.

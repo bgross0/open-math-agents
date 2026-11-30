@@ -1,0 +1,262 @@
+{
+  "0": {
+    "lists": 1823,
+    "insertion": 0,
+    "merge": 0
+  },
+  "1": {
+    "lists": 7179,
+    "insertion": 0,
+    "merge": 0
+  },
+  "2": {
+    "lists": 15644,
+    "insertion": 15644,
+    "merge": 15644
+  },
+  "3": {
+    "lists": 22484,
+    "insertion": 60389,
+    "merge": 60389
+  },
+  "4": {
+    "lists": 24787,
+    "insertion": 123549,
+    "merge": 116665
+  },
+  "5": {
+    "lists": 22699,
+    "insertion": 178488,
+    "merge": 164617
+  },
+  "6": {
+    "lists": 18487,
+    "insertion": 209092,
+    "merge": 184448
+  },
+  "7": {
+    "lists": 14233,
+    "insertion": 217284,
+    "merge": 184491
+  },
+  "8": {
+    "lists": 10838,
+    "insertion": 213132,
+    "merge": 172581
+  },
+  "9": {
+    "lists": 8057,
+    "insertion": 197793,
+    "merge": 156837
+  },
+  "10": {
+    "lists": 6499,
+    "insertion": 194431,
+    "merge": 149396
+  },
+  "11": {
+    "lists": 4958,
+    "insertion": 178122,
+    "merge": 131951
+  },
+  "12": {
+    "lists": 3962,
+    "insertion": 167988,
+    "merge": 120467
+  },
+  "13": {
+    "lists": 3111,
+    "insertion": 153830,
+    "merge": 106599
+  },
+  "14": {
+    "lists": 2632,
+    "insertion": 149677,
+    "merge": 100689
+  },
+  "15": {
+    "lists": 2018,
+    "insertion": 130835,
+    "merge": 85193
+  },
+  "16": {
+    "lists": 1658,
+    "insertion": 121426,
+    "merge": 76505
+  },
+  "17": {
+    "lists": 1363,
+    "insertion": 111709,
+    "merge": 69247
+  },
+  "18": {
+    "lists": 1077,
+    "insertion": 97963,
+    "merge": 59407
+  },
+  "19": {
+    "lists": 895,
+    "insertion": 90134,
+    "merge": 53385
+  },
+  "20": {
+    "lists": 759,
+    "insertion": 84153,
+    "merge": 48713
+  },
+  "21": {
+    "lists": 568,
+    "insertion": 68684,
+    "merge": 39100
+  },
+  "22": {
+    "lists": 451,
+    "insertion": 59768,
+    "merge": 33288
+  },
+  "23": {
+    "lists": 321,
+    "insertion": 46043,
+    "merge": 25073
+  },
+  "24": {
+    "lists": 302,
+    "insertion": 46831,
+    "merge": 25059
+  },
+  "25": {
+    "lists": 229,
+    "insertion": 38474,
+    "merge": 20157
+  },
+  "26": {
+    "lists": 157,
+    "insertion": 28529,
+    "merge": 14617
+  },
+  "27": {
+    "lists": 163,
+    "insertion": 31330,
+    "merge": 15912
+  },
+  "28": {
+    "lists": 140,
+    "insertion": 28786,
+    "merge": 14380
+  },
+  "29": {
+    "lists": 104,
+    "insertion": 22755,
+    "merge": 11154
+  },
+  "30": {
+    "lists": 67,
+    "insertion": 15593,
+    "merge": 7525
+  },
+  "31": {
+    "lists": 51,
+    "insertion": 12486,
+    "merge": 6008
+  },
+  "32": {
+    "lists": 58,
+    "insertion": 15133,
+    "merge": 7106
+  },
+  "33": {
+    "lists": 33,
+    "insertion": 9191,
+    "merge": 4220
+  },
+  "34": {
+    "lists": 28,
+    "insertion": 8382,
+    "merge": 3700
+  },
+  "35": {
+    "lists": 25,
+    "insertion": 7803,
+    "merge": 3477
+  },
+  "36": {
+    "lists": 25,
+    "insertion": 8360,
+    "merge": 3588
+  },
+  "37": {
+    "lists": 18,
+    "insertion": 6285,
+    "merge": 2683
+  },
+  "38": {
+    "lists": 11,
+    "insertion": 4175,
+    "merge": 1715
+  },
+  "39": {
+    "lists": 11,
+    "insertion": 4265,
+    "merge": 1759
+  },
+  "40": {
+    "lists": 7,
+    "insertion": 2919,
+    "merge": 1176
+  },
+  "41": {
+    "lists": 2,
+    "insertion": 703,
+    "merge": 342
+  },
+  "42": {
+    "lists": 6,
+    "insertion": 2890,
+    "merge": 1071
+  },
+  "43": {
+    "lists": 5,
+    "insertion": 2282,
+    "merge": 912
+  },
+  "44": {
+    "lists": 5,
+    "insertion": 2394,
+    "merge": 942
+  },
+  "45": {
+    "lists": 5,
+    "insertion": 2505,
+    "merge": 982
+  },
+  "46": {
+    "lists": 2,
+    "insertion": 998,
+    "merge": 399
+  },
+  "47": {
+    "lists": 2,
+    "insertion": 1136,
+    "merge": 408
+  },
+  "48": {
+    "lists": 2,
+    "insertion": 1261,
+    "merge": 415
+  },
+  "50": {
+    "lists": 1,
+    "insertion": 636,
+    "merge": 224
+  },
+  "51": {
+    "lists": 1,
+    "insertion": 642,
+    "merge": 221
+  },
+  "52": {
+    "lists": 1,
+    "insertion": 659,
+    "merge": 235
+  }
+}

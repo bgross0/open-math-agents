@@ -1,0 +1,28 @@
+{
+  "recorded_at": "2026-11-30T04:29:47.995572+00:00",
+  "proofs": [
+    {
+      "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
+      "pr": "https://github.com/lefttosolve2/open-math-agents/pull/136584",
+      "expected_points_if_credited": 3,
+      "status": "submitted, not confirmed merged",
+      "local_checker": "accepted; standard axioms only"
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H1.R1.H2",
+      "pr": "https://github.com/lefttosolve2/open-math-agents/pull/136617",
+      "expected_points_if_credited": 2,
+      "status": "submitted, not confirmed merged",
+      "local_checker": "accepted; standard axioms only"
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H1.R1.H3",
+      "pr": "https://github.com/lefttosolve2/open-math-agents/pull/136895",
+      "expected_points_if_credited": 2,
+      "status": "submitted, not confirmed merged",
+      "local_checker": "accepted; standard axioms only"
+    }
+  ],
+  "score_note": "Expected step points derive from parent splits; they are not credited points. Profile last verified at 1 point.",
+  "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 open, dependent proof not submitted."
+}

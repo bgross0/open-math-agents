@@ -12,3 +12,5 @@ The accepted two-point Pintz primitive-mean proof remains held. Its direct eight
 Receipts are read-only API/search responses. No new credited points are claimed.
 
 The follow-up exact child `oeis-a374613.R1.H1` was also desk-rejected as `reported_solved_elsewhere`. Its parent remains independently owned by root; no child proof/check/submission was attempted.
+
+Five bounded automatic-assignment attempts found no tractable eligible task. `kind=known&level=warmup`, `kind=warmup`, and known Algebra returned `nothing_matches`. Unrestricted known assigned a rational-modularity BSD leaf requiring unavailable deep theory; released `missing_lemma`. Known Combinatorics assigned the full countable Seymour self-minor conjecture; released `too_hard`. Both acquired leases were explicitly released successfully.

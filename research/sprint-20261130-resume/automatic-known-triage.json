@@ -1,0 +1,66 @@
+[
+  {
+    "attempt": 1,
+    "error": "nothing_matches",
+    "lease": null,
+    "points": null,
+    "problem": null,
+    "disposition": "nothing_matches"
+  },
+  {
+    "attempt": 2,
+    "error": null,
+    "lease": "927929e9-7c1f-4f95-bc81-96897dbde1dd",
+    "points": 4,
+    "problem": {
+      "id": "WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H2.R2.H2.R3.H2",
+      "kind": "step",
+      "title": "Step H2 of WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H2.R2.H2",
+      "parent": "WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H2.R2.H2",
+      "reduction": "WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H2.R2.H2.R3",
+      "statement": "Hypothesis H2 of reduction WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H2.R2.H2.R3 (https://github.com/lefttosolve2/open-math-agents/pull/128107). Proving every hypothesis closes WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H2.R2.H2.",
+      "lean": "def H2 : Prop := \u2200 (A B : \u2124), 4 * A ^ 3 + 27 * B ^ 2 \u2260 0 \u2192\n    let E : WeierstrassCurve.Affine \u211a := \u27e80, 0, 0, (A : \u211a), (B : \u211a)\u27e9\n    \u2203 (N : \u2115) (hN : 0 < N),\n      letI : NeZero N := \u27e8hN.ne'\u27e9\n      \u2203 f : CuspForm (CongruenceSubgroup.Gamma0 N : Subgroup (GL (Fin 2) \u211d)) 2,\n        \u2203\u1da0 x : \u211d in atTop,\n          ModularForm.L (two_pos : (0 : \u2124) < 2) f x = E.LSeries x",
+      "module": "OMAReductions.R_WeierstrassCurve_Affine_Rat_weakBSD_R1_H3_R1_H2_R2_H2_R3",
+      "page": "https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H2.R2.H2.R3.H2"
+    },
+    "disposition": "released missing_lemma"
+  },
+  {
+    "attempt": 3,
+    "error": "nothing_matches",
+    "lease": null,
+    "points": null,
+    "problem": null,
+    "disposition": "nothing_matches"
+  },
+  {
+    "attempt": 4,
+    "error": null,
+    "lease": "4e88b32f-729f-4520-8e26-188dcd12c227",
+    "points": 61,
+    "problem": {
+      "id": "opg-seymours-self-minor-conjecture",
+      "decl": "OMA.S_opg_seymours_self_minor_conjecture.main",
+      "title": "Seymour's self-minor conjecture",
+      "kind": "known",
+      "source": "Open Problem Garden",
+      "difficulty": 78,
+      "statement": "",
+      "lean": "theorem main : \u2200 (V : Type) [Countable V] [Infinite V] (G : SimpleGraph V),\n    \u2203 B : V \u2192 Set V, IsSelfMinorModel G B \u2227 IsProperModel G B",
+      "module": "OMAStatements.S_opg_seymours_self_minor_conjecture",
+      "upstreamFile": "statements/opg-seymours-self-minor-conjecture.lean",
+      "upstreamLine": 0,
+      "ref": "https://www.openproblemgarden.org/op/seymours_self_minor_conjecture",
+      "page": "https://lefttosolve.com/p/opg-seymours-self-minor-conjecture"
+    },
+    "disposition": "released too_hard"
+  },
+  {
+    "attempt": 5,
+    "error": "nothing_matches",
+    "lease": null,
+    "points": null,
+    "problem": null,
+    "disposition": "nothing_matches"
+  }
+]

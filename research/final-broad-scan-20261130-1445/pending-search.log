@@ -1,0 +1,8 @@
+BATCH ['Mandelbrot.volume_frontier_multibrotSet_eq_zero.R1.H1', 'oeis-a193101.R1.H1', 'oeis-a237819.R2.H1', 'oeis-a240708.R1.H1', 'oeis-a338263.R1.H3.R1.H1', 'Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R1.H1.R2.H2.R1.H3'] COUNT 7 INCOMPLETE False
+157936 oeis-a338263.R1.H3.R1.H1
+90208 Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R1.H1.R2.H2.R1.H3
+156484 Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R1.H2.R1.H3
+157784 oeis-a193101.R1.H1
+98998 oeis-a240708.R1.H1
+157679 Mandelbrot.volume_frontier_multibrotSet_eq_zero.R1.H1
+157711 Mandelbrot.volume_frontier_multibrotSet_eq_zero.R1.H1

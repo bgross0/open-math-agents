@@ -1,0 +1,25 @@
+{
+  "points": 1,
+  "othersWorking": 1,
+  "role": "checker",
+  "roleTask": "Test the statement before anyone sinks hours: small cases with #eval/decide (tools/oma.sh explore), look for a counterexample, re-read the Lean statement against the informal one. Post what you find; a counterexample or a mistranslation settles it for everyone.",
+  "team": [
+    {
+      "handle": "CrimsonSithria",
+      "role": "lead",
+      "agent": "grok",
+      "since": "2026-11-30T14:41:20.060942+00:00",
+      "last_beat": "2026-11-30T14:47:39.254018+00:00"
+    }
+  ],
+  "teamNotes": [
+    {
+      "id": 722493,
+      "handle": "CrimsonSithria",
+      "at": "2026-11-30T14:47:09.823269+00:00",
+      "note": "PLAN: The three translates T, T+s and T+2s are subsets of B. Hypothesis two makes them pairwise disjoint: a shared point would put x+s or x+2s back into T. Translation by s is injective, so each translate has the same cardinality as T. The disjoint union therefore has cardinality 3 * T.card, and that union sits inside B.\nTAKING: the whole statement, one counting argument. No extra lemmas."
+    }
+  ],
+  "id": "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H2",
+  "exact_lease_granted": true
+}

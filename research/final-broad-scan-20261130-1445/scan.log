@@ -1,0 +1,339 @@
+candidates 19 fresh open steps 41
+1 alpha Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R1.H1.R2.H2.R1.H3 SOURCE Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R2.H2.R1.H3 BODY ∀ (p : ℕ) [NeZero p] (f : ZMod p → ℝ), (∀ x, |f x| ≤ 1) →
+    ∃ ξ : ZMod p → ZMod p,
+      (∑ x : ZMod p, ∑ h₁ : ZMod p, ∑ h₂ : ZMod p, ∑ h₃ : ZMod p,
+        f x * f (x + h₁) * f (x + h₂) * f (x + h₁ + h₂) *
+        f (x + h₃) * f (x + h₁ + h₃) * f (x + h₂ + h₃) * f (x + h₁ + h₂ + h₃)) ≤
+      (p : ℝ) * ∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2 ∧
+      (∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2) ^ 4 ≤
+      (p : ℝ) ^ 9 *
+        ((((Finset.univ : Finset (ZMod p × ZMod p × ZMod p × ZMod p)).filter
+          (fun r => r.1 + r.2.1 = r.2.2.1 + r.2.2.2 ∧
+            ξ r.1 + ξ r.2.1 = ξ r.2.2.1 + ξ r.2.2.2)).card : ℕ) : ℝ)
+1 alpha Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R2.H2.R2.H3 SOURCE Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R2.H2.R1.H3 BODY ∀ (p : ℕ) [NeZero p] (f : ZMod p → ℝ), (∀ x, |f x| ≤ 1) →
+    ∃ ξ : ZMod p → ZMod p,
+      (∑ x : ZMod p, ∑ h₁ : ZMod p, ∑ h₂ : ZMod p, ∑ h₃ : ZMod p,
+        f x * f (x + h₁) * f (x + h₂) * f (x + h₁ + h₂) *
+        f (x + h₃) * f (x + h₁ + h₃) * f (x + h₂ + h₃) * f (x + h₁ + h₂ + h₃)) ≤
+      (p : ℝ) * ∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2 ∧
+      (∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2) ^ 4 ≤
+      (p : ℝ) ^ 9 *
+        ((((Finset.univ : Finset (ZMod p × ZMod p × ZMod p × ZMod p)).filter
+          (fun r => r.1 + r.2.1 = r.2.2.1 + r.2.2.2 ∧
+            ξ r.1 + ξ r.2.1 = ξ r.2.2.1 + ξ r.2.2.2)).card : ℕ) : ℝ)
+1 alpha Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H2.R3.H1.R1.H2.R2.H3 SOURCE Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R2.H2.R1.H3 BODY ∀ (p : ℕ) [NeZero p] (f : ZMod p → ℝ), (∀ x, |f x| ≤ 1) →
+    ∃ ξ : ZMod p → ZMod p,
+      (∑ x : ZMod p, ∑ h₁ : ZMod p, ∑ h₂ : ZMod p, ∑ h₃ : ZMod p,
+        f x * f (x + h₁) * f (x + h₂) * f (x + h₁ + h₂) *
+        f (x + h₃) * f (x + h₁ + h₃) * f (x + h₂ + h₃) * f (x + h₁ + h₂ + h₃)) ≤
+      (p : ℝ) * ∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2 ∧
+      (∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2) ^ 4 ≤
+      (p : ℝ) ^ 9 *
+        ((((Finset.univ : Finset (ZMod p × ZMod p × ZMod p × ZMod p)).filter
+          (fun r => r.1 + r.2.1 = r.2.2.1 + r.2.2.2 ∧
+            ξ r.1 + ξ r.2.1 = ξ r.2.2.1 + ξ r.2.2.2)).card : ℕ) : ℝ)
+1 alpha Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R3.H2.R1.H1.R1.H3 SOURCE Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R2.H2.R1.H3 BODY ∀ (p : ℕ) [NeZero p] (f : ZMod p → ℝ), (∀ x, |f x| ≤ 1) →
+    ∃ ξ : ZMod p → ZMod p,
+      (∑ x : ZMod p, ∑ h₁ : ZMod p, ∑ h₂ : ZMod p, ∑ h₃ : ZMod p,
+        f x * f (x + h₁) * f (x + h₂) * f (x + h₁ + h₂) *
+        f (x + h₃) * f (x + h₁ + h₃) * f (x + h₂ + h₃) * f (x + h₁ + h₂ + h₃)) ≤
+      (p : ℝ) * ∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2 ∧
+      (∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2) ^ 4 ≤
+      (p : ℝ) ^ 9 *
+        ((((Finset.univ : Finset (ZMod p × ZMod p × ZMod p × ZMod p)).filter
+          (fun r => r.1 + r.2.1 = r.2.2.1 + r.2.2.2 ∧
+            ξ r.1 + ξ r.2.1 = ξ r.2.2.1 + ξ r.2.2.2)).card : ℕ) : ℝ)
+1 alpha Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H2.R1.H1.R2.H3 SOURCE Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R2.H2.R1.H3 BODY ∀ (p : ℕ) [NeZero p] (f : ZMod p → ℝ), (∀ x, |f x| ≤ 1) →
+    ∃ ξ : ZMod p → ZMod p,
+      (∑ x : ZMod p, ∑ h₁ : ZMod p, ∑ h₂ : ZMod p, ∑ h₃ : ZMod p,
+        f x * f (x + h₁) * f (x + h₂) * f (x + h₁ + h₂) *
+        f (x + h₃) * f (x + h₁ + h₃) * f (x + h₂ + h₃) * f (x + h₁ + h₂ + h₃)) ≤
+      (p : ℝ) * ∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2 ∧
+      (∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2) ^ 4 ≤
+      (p : ℝ) ^ 9 *
+        ((((Finset.univ : Finset (ZMod p × ZMod p × ZMod p × ZMod p)).filter
+          (fun r => r.1 + r.2.1 = r.2.2.1 + r.2.2.2 ∧
+            ξ r.1 + ξ r.2.1 = ξ r.2.2.1 + ξ r.2.2.2)).card : ℕ) : ℝ)
+1 alpha Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H2.R2.H1.R1.H3 SOURCE Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R2.H2.R1.H3 BODY ∀ (p : ℕ) [NeZero p] (f : ZMod p → ℝ), (∀ x, |f x| ≤ 1) →
+    ∃ ξ : ZMod p → ZMod p,
+      (∑ x : ZMod p, ∑ h₁ : ZMod p, ∑ h₂ : ZMod p, ∑ h₃ : ZMod p,
+        f x * f (x + h₁) * f (x + h₂) * f (x + h₁ + h₂) *
+        f (x + h₃) * f (x + h₁ + h₃) * f (x + h₂ + h₃) * f (x + h₁ + h₂ + h₃)) ≤
+      (p : ℝ) * ∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2 ∧
+      (∑ h : ZMod p,
+        ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+          Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2) ^ 4 ≤
+      (p : ℝ) ^ 9 *
+        ((((Finset.univ : Finset (ZMod p × ZMod p × ZMod p × ZMod p)).filter
+          (fun r => r.1 + r.2.1 = r.2.2.1 + r.2.2.2 ∧
+            ξ r.1 + ξ r.2.1 = ξ r.2.2.1 + ξ r.2.2.2)).card : ℕ) : ℝ)
+1 alpha Erdos142.erdos_142.variants.lower.R4.H1.R6.H2.R1.H1.R1.H2.R2.H1 SOURCE Erdos142.erdos_142.variants.lower.R2.H1.R3.H2.R1.H1.R2.H3.R2.H1 BODY ∀ C c A : ℝ, 0 < c → 0 < A → ∀ᶠ N : ℕ in atTop,
+    C * (N : ℝ) * Real.exp (-c * Real.log (Real.log (N : ℝ)) ^ A) ≤
+      (N : ℝ) * Real.exp (-(c / 2) * Real.log (Real.log (N : ℝ)) ^ A)
+1 alpha Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R2.H2.R2.H3.R3.H1 SOURCE Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R3.H1 BODY ∀ k p : ℕ, 2 ≤ k → 0 < p → ∀ E : Finset (ZMod p), (¬ ∃ a d : ZMod p, d ≠ 0 ∧ ∀ i : ℕ, i < k → a + (i : ZMod p) * d ∈ E) → E.card ≤ Erdos142.r k p
+1 alpha Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R3.H1.R2.H2.R3.H1 SOURCE Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R3.H1 BODY ∀ k p : ℕ, 2 ≤ k → 0 < p → ∀ E : Finset (ZMod p), (¬ ∃ a d : ZMod p, d ≠ 0 ∧ ∀ i : ℕ, i < k → a + (i : ZMod p) * d ∈ E) → E.card ≤ Erdos142.r k p
+1 alpha Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R2.H2.R2.H2.R3.H1 SOURCE Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R3.H1 BODY ∀ k p : ℕ, 2 ≤ k → 0 < p → ∀ E : Finset (ZMod p), (¬ ∃ a d : ZMod p, d ≠ 0 ∧ ∀ i : ℕ, i < k → a + (i : ZMod p) * d ∈ E) → E.card ≤ Erdos142.r k p
+1 alpha Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H1.R2.H2.R2.H1 SOURCE Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R3.H1 BODY ∀ k p : ℕ, 2 ≤ k → 0 < p → ∀ E : Finset (ZMod p),
+    (¬ ∃ a d : ZMod p, d ≠ 0 ∧ ∀ i : ℕ, i < k → a + (i : ZMod p) * d ∈ E) →
+    E.card ≤ Erdos142.r k p
+1 alpha Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R3.H1.R1.H1.R3.H1 SOURCE Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R3.H1 BODY ∀ k p : ℕ, 2 ≤ k → 0 < p → ∀ E : Finset (ZMod p), (¬ ∃ a d : ZMod p, d ≠ 0 ∧ ∀ i : ℕ, i < k → a + (i : ZMod p) * d ∈ E) → E.card ≤ Erdos142.r k p
+1 alpha Erdos142.erdos_142.variants.lower.R1.H2.R1.H1.R2.H1.R1.H1.R3.H1 SOURCE Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R3.H1 BODY ∀ k p : ℕ, 2 ≤ k → 0 < p → ∀ E : Finset (ZMod p), (¬ ∃ a d : ZMod p, d ≠ 0 ∧ ∀ i : ℕ, i < k → a + (i : ZMod p) * d ∈ E) → E.card ≤ Erdos142.r k p
+4 ancestor Erdos787.erdos_787.variants.beker.R1.H2.R1.H1 SOURCE Erdos787.erdos_787.variants.beker.R1.H2 BODY ∀ s₀ : ℝ, 0 < s₀ → s₀ ≤ 1 → ∃ c₁ C₁ : ℝ, 0 < c₁ ∧ c₁ ≤ 1 ∧ 1 ≤ C₁ ∧
+  ∀ (N : ℕ) [NeZero N], Odd N → ∀ (k : ℕ), 2 ≤ k →
+  let B (Γ : Finset (ZMod N)) (ρ : ℝ) := univ.filter fun x => ∀ γ ∈ Γ,
+    min (((γ * x).val : ℝ) / N) (1 - ((γ * x).val : ℝ) / N) ≤ ρ
+  let reg (Γ : Finset (ZMod N)) (ρ : ℝ) := Γ.Nonempty ∧ 0 < ρ ∧ ρ ≤ 1 ∧
+    ∀ ε : ℝ, |ε| ≤ (100 * (Γ.card : ℝ))⁻¹ →
+      (1 - 100 * (Γ.card : ℝ) * |ε|) * (B Γ ρ).card ≤ (B Γ ((1 + ε) * ρ)).card ∧
+      ((B Γ ((1 + ε) * ρ)).card : ℝ) ≤ (1 + 100 * (Γ.card : ℝ) * |ε|) * (B Γ ρ).card
+  let μ (X Y : Finset (ZMod N)) : ℝ := (X.card : ℝ) / Y.card
+  ∀ (Γ : Finset (ZMod N)) (ρ : ℝ), reg Γ ρ → ∀ A ⊆ B Γ ρ, A.Nonempty →
+  let α := μ A (B Γ ρ)
+  let d := Γ.card
+  let i2 : ZMod N := ((N + 1) / 2 : ℕ)
+  let Γ' := Γ ∪ Γ.image (i2 * ·)
+  let r := ρ * exp (-C₁ * (k * log (2 * d / α) + (k : ℝ) ^ 6 * log (2 / α) ^ 2))
+  (exp (-C₁ * k ^ 2 * log k * d * log (2 * d / α)) * ρ ^ (2 * k * d) * (N : ℝ) ^ k ≤
+    (univ.filter fun x : Fin k → ZMod N => ∀ i j, x i
+4 ancestor Erdos787.erdos_787.variants.beker.R1.H2.R1.H2 SOURCE Erdos787.erdos_787.variants.beker.R1.H2 BODY ∃ s₀ : ℝ, 0 < s₀ ∧ s₀ ≤ 1 ∧ ∀ c₀ C₀ : ℝ, 0 < c₀ → c₀ ≤ 1 → 1 ≤ C₀ →
+  ∃ c₂ C₂ : ℝ, 0 < c₂ ∧ c₂ ≤ 1 ∧ 1 ≤ C₂ ∧
+  ∀ (N : ℕ) [NeZero N], Odd N → ∀ k d : ℕ, 2 ≤ k → 1 ≤ d → ∀ α : ℝ, 0 < α → α ≤ 1 →
+  let B (Γ : Finset (ZMod N)) (ρ : ℝ) := univ.filter fun x => ∀ γ ∈ Γ,
+    min (((γ * x).val : ℝ) / N) (1 - ((γ * x).val : ℝ) / N) ≤ ρ
+  let reg (Γ : Finset (ZMod N)) (ρ : ℝ) := Γ.Nonempty ∧ 0 < ρ ∧ ρ ≤ 1 ∧
+    ∀ ε : ℝ, |ε| ≤ (100 * (Γ.card : ℝ))⁻¹ →
+      (1 - 100 * (Γ.card : ℝ) * |ε|) * (B Γ ρ).card ≤ (B Γ ((1 + ε) * ρ)).card ∧
+      ((B Γ ((1 + ε) * ρ)).card : ℝ) ≤ (1 + 100 * (Γ.card : ℝ) * |ε|) * (B Γ ρ).card
+  ∀ (Γ : Finset (ZMod N)) (ρ₁ ρ₂ : ℝ), Γ.card ≤ 2 * d → reg Γ ρ₁ → reg Γ ρ₂ →
+  ρ₁ ≤ (s₀ * c₀ * α / ((k : ℝ) ^ 5 * d)) * ρ₂ →
+  ∀ S T D : Finset (ZMod N),
+  let γ := c₀ / 1024 * (k : ℝ) ^ (-4 : ℤ)
+  let μD : ℝ := (D.card : ℝ) / (B Γ ρ₂).card
+  let cST : ℝ := (∑ s ∈ S, ∑ t ∈ T, if s + t ∈ D then (1 : ℝ) else 0) / ((S.card : ℝ) * T.card)
+  let e := exp (-C₀ * (k : ℝ) ^ 6 * log (2 / α) ^ 2
+1 ancestor Green14.W_3_13.R1.H1.R1.H2.R1.H1 SOURCE Green14.W_3_13.R1.H1.R1.H2 BODY ∀ c : Nat → Bool, (fun c : Nat → Bool => ∀ x y z, x<158 → y<158 → z<158 → c x=true → c y=true → c z=true → x+z=2*y → x=z) c → (fun c : Nat → Bool => ∀ a d, 0<d → a+12*d<158 → ∃ i : Fin 13, c (a+i.val*d)=true) c → (fun (c : Nat → Bool) (g h : Nat) => c (78-g)=true ∧ c 78=true ∧ c (78+h)=true ∧ (∀ p, 78-g<p → p<78 → c p=false) ∧ (∀ p, 78<p → p<78+h → c p=false)) c 12 13 → False
+1 ancestor Green14.W_3_13.R1.H1.R1.H2.R1.H2 SOURCE Green14.W_3_13.R1.H1.R1.H2 BODY ∀ (c : Nat → Bool) (g h : Nat), 0<g → g≤13 → 0<h → h≤4 → g≠h → h≠2 → (fun c : Nat → Bool => ∀ x y z, x<158 → y<158 → z<158 → c x=true → c y=true → c z=true → x+z=2*y → x=z) c → (fun c : Nat → Bool => ∀ a d, 0<d → a+12*d<158 → ∃ i : Fin 13, c (a+i.val*d)=true) c → c 80=false → (fun (c : Nat → Bool) (g h : Nat) => c (78-g)=true ∧ c 78=true ∧ c (78+h)=true ∧ (∀ p, 78-g<p → p<78 → c p=false) ∧ (∀ p, 78<p → p<78+h → c p=false)) c g h → False
+1 ancestor Green14.W_3_13.R1.H1.R1.H2.R1.H3 SOURCE Green14.W_3_13.R1.H1.R1.H2 BODY ∀ (c : Nat → Bool) (g h : Nat), 0<g → g≤13 → 0<h → 5≤h → h≤8 → g≠h → h≠2 → (fun c : Nat → Bool => ∀ x y z, x<158 → y<158 → z<158 → c x=true → c y=true → c z=true → x+z=2*y → x=z) c → (fun c : Nat → Bool => ∀ a d, 0<d → a+12*d<158 → ∃ i : Fin 13, c (a+i.val*d)=true) c → c 80=false → (fun (c : Nat → Bool) (g h : Nat) => c (78-g)=true ∧ c 78=true ∧ c (78+h)=true ∧ (∀ p, 78-g<p → p<78 → c p=false) ∧ (∀ p, 78<p → p<78+h → c p=false)) c g h → False
+1 ancestor Green14.W_3_13.R1.H1.R1.H2.R1.H4 SOURCE Green14.W_3_13.R1.H1.R1.H2 BODY ∀ (c : Nat → Bool) (g h : Nat), 0<g → g≤13 → 0<h → 9≤h → h≤13 → ¬(g=12 ∧ h=13) → g≠h → h≠2 → (fun c : Nat → Bool => ∀ x y z, x<158 → y<158 → z<158 → c x=true → c y=true → c z=true → x+z=2*y → x=z) c → (fun c : Nat → Bool => ∀ a d, 0<d → a+12*d<158 → ∃ i : Fin 13, c (a+i.val*d)=true) c → c 80=false → (fun (c : Nat → Bool) (g h : Nat) => c (78-g)=true ∧ c 78=true ∧ c (78+h)=true ∧ (∀ p, 78-g<p → p<78 → c p=false) ∧ (∀ p, 78<p → p<78+h → c p=false)) c g h → False
+FRESH 1 Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H1 ∀ A : Finset ℕ, A ⊆ Icc 1 154 → 154 ∈ A → 151 ∈ A → (∀ x ∈ A, 151 < x → x = 154) →
+    (∃ x ∈ A, 149 ≤ x ∧ x ≤ 150) →
+    (∀ x ∈ A, 150 < x → x = 154 ∨ x = 151) → A.card = 9 →
+    87381 ≤ (∑ x ∈ A, x ^ 2) → 511 ≤ A.sum id → 2 ≤ (A.filter (96 ≤ ·)).card →
+    ∃ S ⊆ A, ∃ T ⊆ A, S ≠ T ∧ S.sum id = T.sum id
+FRESH 1 Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H2 ∀ A : Finset ℕ, A ⊆ Icc 1 154 → 154 ∈ A → 151 ∈ A → (∀ x ∈ A, 151 < x → x = 154) →
+    (∃ x ∈ A, 147 ≤ x ∧ x ≤ 148) →
+    (∀ x ∈ A, 148 < x → x = 154 ∨ x = 151) → A.card = 9 →
+    87381 ≤ (∑ x ∈ A, x ^ 2) → 511 ≤ A.sum id → 2 ≤ (A.filter (96 ≤ ·)).card →
+    ∃ S ⊆ A, ∃ T ⊆ A, S ≠ T ∧ S.sum id = T.sum id
+FRESH 1 Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H3 ∀ A : Finset ℕ, A ⊆ Icc 1 154 → 154 ∈ A → 151 ∈ A → (∀ x ∈ A, 151 < x → x = 154) →
+    (∃ x ∈ A, 144 ≤ x ∧ x ≤ 146) →
+    (∀ x ∈ A, 146 < x → x = 154 ∨ x = 151) → A.card = 9 →
+    87381 ≤ (∑ x ∈ A, x ^ 2) → 511 ≤ A.sum id → 2 ≤ (A.filter (96 ≤ ·)).card →
+    ∃ S ⊆ A, ∃ T ⊆ A, S ≠ T ∧ S.sum id = T.sum id
+FRESH 1 Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H1.R1.H3.R1.H2.R1.H3.R1.H4 ∀ A : Finset ℕ, A ⊆ Icc 1 154 → 154 ∈ A → 151 ∈ A → (∀ x ∈ A, 151 < x → x = 154) →
+    (∀ x ∈ A, 143 < x → x = 154 ∨ x = 151) → A.card = 9 →
+    87381 ≤ (∑ x ∈ A, x ^ 2) → 511 ≤ A.sum id → 2 ≤ (A.filter (96 ≤ ·)).card →
+    ∃ S ⊆ A, ∃ T ⊆ A, S ≠ T ∧ S.sum id = T.sum id
+FRESH 4 Erdos1160.erdos_1160.variants.sum.R1.H1.R2.H2.R1.H1 ∀ᶠ m : ℕ in atTop,
+    4 * (∑ n ∈ (Finset.Ico (2 ^ (m - 1) + 1) (2 ^ m)).filter (fun n => 2 ^ (m - 3) ∣ n), g n)
+      ≤ ∑ k ∈ Finset.range m, g (2 ^ k)
+FRESH 4 Erdos1160.erdos_1160.variants.sum.R1.H1.R2.H2.R1.H2 ∀ᶠ m : ℕ in atTop,
+    4 * (∑ n ∈ (Finset.Ico (2 ^ (m - 1) + 1) (2 ^ m)).filter (fun n => ¬ (2 ^ (m - 3) ∣ n)), g n)
+      ≤ ∑ k ∈ Finset.range m, g (2 ^ k)
+FRESH 19 Erdos128.erdos_128.R1.H2.R2.H1 ∀ (V : Type) [Fintype V] (G : SimpleGraph V), G.CliqueFree 3 →
+    2 * Fintype.card V ^ 2 < 25 * G.edgeSet.ncard →
+    5 * G.edgeSet.ncard < Fintype.card V ^ 2 →
+    14163 * Fintype.card V * G.edgeSet.ncard ≤
+      11240 * (∑ v, (G.neighborSet v).ncard ^ 2) + 931 * Fintype.card V ^ 3 →
+      ∃ V' : Set V, 2 * V'.ncard + 1 ≥ Fintype.card V ∧
+        50 * (G.induce V').edgeSet.ncard ≤ Fintype.card V ^ 2
+FRESH 19 Erdos128.erdos_128.R1.H2.R2.H2 ∀ (V : Type) [Fintype V] (G : SimpleGraph V), G.CliqueFree 3 →
+    2 * Fintype.card V ^ 2 < 25 * G.edgeSet.ncard →
+    5 * G.edgeSet.ncard < Fintype.card V ^ 2 →
+    11240 * (∑ v, (G.neighborSet v).ncard ^ 2) + 931 * Fintype.card V ^ 3 <
+      14163 * Fintype.card V * G.edgeSet.ncard →
+      ∃ V' : Set V, 2 * V'.ncard + 1 ≥ Fintype.card V ∧
+        50 * (G.induce V').edgeSet.ncard ≤ Fintype.card V ^ 2
+FRESH 1 Erdos142.erdos_142.variants.lower.R4.H1.R6.H2.R1.H1.R1.H1.R1.H1.R1.H2 ∀ (c₁ : ℝ) (K₁ : ℕ), 0 < c₁ →
+    ∃ A c : ℝ, 1 < A ∧ 0 < c ∧ ∀ᶠ p : ℕ in Filter.atTop, ∀ [Fact p.Prime],
+      ∀ S : Finset (ZMod p),
+        let α : ℝ := (S.card : ℝ) / (p : ℝ)
+        let f : ZMod p → ℝ := fun x => (if x ∈ S then (1 : ℝ) else 0) - α
+        (p : ℝ) * Real.exp (-c * Real.log (Real.log (p : ℝ)) ^ A) < (S.card : ℝ) →
+        (∃ ξ : ZMod p → ZMod p,
+          (p : ℝ) ^ 3 * (α ^ 4 / 8) ^ 8 ≤
+            ∑ h : ZMod p,
+              ‖∑ x : ZMod p, ((f x * f (x + h) : ℝ) : ℂ) *
+                Complex.exp (2 * Real.pi * Complex.I * (((x * ξ h).val : ℕ) : ℂ) / (p : ℂ))‖ ^ 2 ∧
+          c₁ * α ^ K₁ * (p : ℝ) ^ 3 ≤
+            ((((Finset.univ : Finset (ZMod p × ZMod p × ZMod p × ZMod p)).filter
+              (fun q => q.1 + q.2.1 = q.2.2.1 + q.2.2.2 ∧
+                ξ q.1 + ξ q.2.1 = ξ q.2.2.1 + ξ q.2.2.2)).card : ℕ) : ℝ)) →
+        ∃ x d : ZMod p, d ≠ 0 ∧ x ∈ S ∧ x + d ∈ S ∧ x + 2 * d ∈ S ∧ x + 3 * d ∈ S
+
+private noncomputable def eChar (p : ℕ) (t : ZMod p) : ℂ :=
+  Complex.exp (2 * Real.pi * Complex.I * ((t.val : ℕ) : ℂ) / (p : ℂ))
+FRESH 1 Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H1 ∀ (A : Finset ℕ) (s d : ℕ), (A : Set ℕ).IsAPOfLengthFree 4 → 0 < s →
+    (d = s ∨ d = 2*s ∨ d = 3*s ∨ d = 4*s ∨ 2*d = s ∨ 2*d = 3*s) →
+    (A.filter fun x => x+s ∈ A ∧ x+2*s ∈ A ∧ x+d ∈ A ∧ x+d+s ∈ A ∧ x+d+2*s ∈ A) = ∅
+FRESH 1 Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H2 ∀ (T B : Finset ℕ) (s : ℕ), 0 < s →
+    (∀ x ∈ T, x ∈ B ∧ x+s ∈ B ∧ x+2*s ∈ B) →
+    (∀ x ∈ T, x+s ∉ T ∧ x+2*s ∉ T) → 3 * T.card ≤ B.card
+FRESH 1 Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R3.H1.R2.H2.R1.H1.R2.H2.R1.H2.R1.H2.R1.H3 ∃ δ D : ℝ, 0 < δ ∧ 1 ≤ D ∧ ∀ m n : ℕ, 2000000 ≤ n →
+    2 ^ m * r 3 n = n → (∀ j, 0 < j → j < n → j < 2 ^ m * r 3 j) →
+    ∀ A : Finset ℕ, A ⊆ Finset.Icc 1 n → (A : Set ℕ).IsAPOfLengthFree 4 →
+      n ^ 2 ≤ 4 * A.card ^ 3 →
+      4 * ((n / 1000000 : ℕ) : ℝ) * ((n : ℝ) * ((1 : ℝ) / 2 ^ m) ^ (1 + δ)) <
+        ((n / 1000000 + ∑ i ∈ Icc 1 4,
+          ((A.filter fun x => x + i ∈ A ∧ x + 2 * i ∈ A).card) ^ 2 : ℕ) : ℝ) →
+      let Q := n / 1000000
+      let Z := D * n * ((1 : ℝ) / 2 ^ m) ^ (1 + δ)
+      let T := fun s : ℕ => A.filter fun x => x+s∈A ∧ x+2*s∈A
+      ¬ (∃ (P q : ℕ) (G S : Finset ℕ) (R : ℕ → ℕ → Finset ℕ),
+    0 < q ∧ q ≤ Q ∧ Q ≤ P ∧ G⊆range q ∧ G.Nonempty ∧ 1 ≤ Z ∧
+    (∀ s∈S, (1+(2*((T s).filter fun x => x%q∉R s (x/P)).card : ℕ) : ℝ) ≤ Z) ∧
+    (∀ d ∈ (Icc 1 Q).filter (fun d => (d-1)%q∈G), ∀ s∈S, ∀ b, ∀ a∈R s b,
+      (a+d)%q ∉ R s b ∧ (a+d)%q ∉ R s (b+1)) ∧
+    (∑ s ∈ Icc 1 4 \ S, ((((T s).card)^2 : ℕ):ℝ)) ≤
+      2 * (((Q/q)*G.card : ℕ):ℝ) * (Z-1)) →
+      let p := 2*(n : ℝ)+1
+      let b := Z-1
+      let t := fun i : Fin 4 => ((T (i.val+1)).card : ℝ)
+      let μ := fun i : Fin 4 => (t i)^2/p
+      let C := fun (i : Fin 4) (d : ℕ) => (((T (i.val+1)).filter (fun x => x+d∈T (i.val+1))).card : ℝ)
+      ((∃ i : Fin 4, b ≤ μ i) ∨
+        (Q : ℝ) ≤ ∑ i : Fin 4,
+          ((t i)^2 + 2*(∑ d ∈ Icc 1 n, (C i d)^2) - (t i)^4/p - (t i-μ i)^2) /
+          (2*(b-μ i)^2)) →
+      ((∑ _d ∈ Icc 1 Q, 3 * (Z-1)) <
+        ∑ d ∈ Icc 1 Q, ((A.filter fun x => x+d ∈ A).card : ℝ)) →
+      ∃ d : ℕ, 0 < d ∧ d ≤ n / 1000000 ∧
+        ∀ s : ℕ, 0 < s → s ≤ 4 →
+        (1 + ((A.filter fun x => x + s ∈ A ∧ x + 2 * s ∈ A ∧ x + d ∈ A ∧
+          x + d + s ∈ A ∧ x + d + 2 * s ∈ A).card : ℝ)) ≤ D * n * ((1 : ℝ) / 2 ^ m) ^ (1 + δ)
+FRESH 1 Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R2.H2.R3.H2.R3.H1 ∀ k M D a : ℕ, k + 1 < M → 0 < D → ∃ J : ℕ, ∀ T ≥ J, ∃ U : Finset ℕ,
+    U.card ≤ T / D ∧
+    ∀ t < T, t ∉ U → ∀ p : ℕ, p.Prime → p < (Nat.log 2 (T + 2)) ^ a →
+      ∀ i ≤ k, (M * (t + 1) - 1) % p = i →
+        ∃ j : ℕ, 1 ≤ j ∧ p ^ j ≤ 2 * (((M * (t + 1) - 1 - i) / p) % p ^ j)
+FRESH 1 Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R2.H2.R3.H2.R3.H2 ∀ k : ℕ, ∃ B : ℕ, 2 ≤ B ∧ 2 * k ≤ B ∧ ∀ M : ℕ, k + 1 < M →
+    (∀ p : ℕ, p.Prime → p ∣ M → p ≤ B) →
+    ∃ a D : ℕ, 1 ≤ a ∧ 0 < D ∧ ∀ L : ℕ, ∃ T ≥ L, ∃ G : Finset ℕ, G ⊆ range T ∧
+      T / D + (k + 1) * (T / B + Nat.sqrt (M * T) + 1) < G.card ∧
+      ∀ t ∈ G, ∀ p : ℕ, p.Prime → B < p → (Nat.log 2 (T + 2)) ^ a ≤ p →
+        ∀ i ≤ k, (M * (t + 1) - 1) % p = i →
+          ∃ j : ℕ, 1 ≤ j ∧ p ^ j ≤ 2 * (((M * (t + 1) - 1 - i) / p) % p ^ j)
+FRESH 1 Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1 let P (t i l : ℕ) := (Finset.Ioc (2 * t ^ 2) (t ^ 3)).filter (fun p => p.Prime ∧ p % 37 = 2 * i + l + 1)
+  let AL (t : ℕ) := (Finset.Ico (t ^ 6) (2 * t ^ 6)).filter (fun m => ∀ i : Fin 9,
+    (∃ p ∈ P t i.val 0, p ∣ m - 8 + i.val) ∧ (∃ q ∈ P t i.val 1, q ∣ m - 8 + i.val))
+  let AR (t : ℕ) := (Finset.Ico (t ^ 6) (2 * t ^ 6)).filter (fun m => ∀ i : Fin 9,
+    (∃ p ∈ P t (i.val + 9) 0, p ∣ m + 1 + i.val) ∧ (∃ q ∈ P t (i.val + 9) 1, q ∣ m + 1 + i.val))
+  ∃ B1 T : ℕ, ∀ t ≥ T,
+    (∑ h ∈ Finset.Ico 1 (t ^ 3),
+      ((AL t).filter (fun m => m % t ^ 3 + h < t ^ 3 ∧ m + h ∈ AR t)).card) ≤
+      B1 * t ^ 3 * (AL t ∩ AR t).card
+FRESH 1 Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2 let P (t i l : ℕ) := (Finset.Ioc (2 * t ^ 2) (t ^ 3)).filter (fun p => p.Prime ∧ p % 37 = 2 * i + l + 1)
+  let AL (t : ℕ) := (Finset.Ico (t ^ 6) (2 * t ^ 6)).filter (fun m => ∀ i : Fin 9,
+    (∃ p ∈ P t i.val 0, p ∣ m - 8 + i.val) ∧ (∃ q ∈ P t i.val 1, q ∣ m - 8 + i.val))
+  let AR (t : ℕ) := (Finset.Ico (t ^ 6) (2 * t ^ 6)).filter (fun m => ∀ i : Fin 9,
+    (∃ p ∈ P t (i.val + 9) 0, p ∣ m + 1 + i.val) ∧ (∃ q ∈ P t (i.val + 9) 1, q ∣ m + 1 + i.val))
+  ∃ B2 T : ℕ, ∀ t ≥ T,
+    (∑ h ∈ Finset.Ico 1 (t ^ 3),
+      ((AR t).filter (fun m => m % t ^ 3 + h < t ^ 3 ∧ m + h ∈ AL t)).card) ≤
+      B2 * t ^ 3 * (AL t ∩ AR t).card
+FRESH 1 Erdos396.erdos_396.R3.H2.R3.H2.R3.H3.R1.H2.R1.H2.R1.H2.R3.H1 ∀ K : ℕ, 10 ≤ K → ∃ k ≥ K, ∃ d : ℕ, 0 < d ∧ ∀ N : ℕ, ∃ T > N,
+    let F := (k+1).factorial
+    let n := fun t : ℕ => F * (t+2) - 1
+    let r := fun t i : ℕ => F / (i+1) * (t+2) - 1
+    T ≤ d * ((range T).filter (fun t =>
+      ∀ i ≤ k, ∀ p ∈ (r t i).primeFactors, p ∣ catalan (n t))).card
+FRESH 1 Erdos396.erdos_396.R3.H2.R3.H2.R3.H3.R1.H2.R1.H2.R1.H2.R3.H2 ∀ k d : ℕ, 0 < d → ∃ N : ℕ, ∀ T > N,
+    let F := (k+1).factorial
+    let n := fun t : ℕ => F * (t+2) - 1
+    let r := fun t i : ℕ => F / (i+1) * (t+2) - 1
+    d * ((range T).filter (fun t =>
+      ∃ i ≤ k, ∃ p ∈ (r t i).primeFactors, p^2 ∣ r t i ∧
+        ¬ p^((r t i).factorization p) ∣ catalan (n t))).card < T
+FRESH 7 Erdos402.erdos_402.R1.H2.R1.H1 ∀ (A : Finset ℕ), 0 ∉ A → A.Nonempty → A.gcd id = 1 →
+    (∀ a ∈ A, ∀ p : ℕ, p.Prime → p ∣ a → 2 * p < A.card) →
+    ∃ a ∈ A, (a.gcd a : ℚ) ≤ (a / A.card : ℚ)
+FRESH 7 Erdos402.erdos_402.R1.H2.R1.H2 ∀ (A : Finset ℕ), 0 ∉ A → A.Nonempty → A.gcd id = 1 →
+    (∀ a ∈ A, ∀ p : ℕ, p.Prime → p ∣ a → 2 * p < A.card) →
+    ∃ a ∈ A, ∃ b ∈ A, a ≠ b ∧ (a.gcd b : ℚ) ≤ (a / A.card : ℚ)
+FRESH 34 Mandelbrot.volume_frontier_multibrotSet_eq_zero.R1.H1 ∀ n : ℕ, n ≤ 1 → volume (frontier (multibrotSet n)) = 0
+FRESH 34 Mandelbrot.volume_frontier_multibrotSet_eq_zero.R1.H2 ∀ n : ℕ, 2 ≤ n → volume (frontier (multibrotSet n)) = 0
+FRESH 2 oeis-a000215.R1.H3.R1.H1.R1.H1 ∀ t : ℕ, Odd t → 1 < t → ¬ (16 * t ^ 2 + 1).Prime →
+  ¬ (16 * t ^ 2 + 1 ∣ 2 ^ (4 * t) - 1)
+FRESH 2 oeis-a000215.R1.H3.R1.H1.R1.H2 ∀ t : ℕ, Odd t → 1 < t → (16 * t ^ 2 + 1).Prime →
+  ¬ (16 * t ^ 2 + 1 ∣ 2 ^ (4 * t) - 1)
+FRESH 16 oeis-a069581.R1.H1 ∀ m n k : ℕ, Odd n → 1 < m → m < n →
+    Nat.iterate oddGreedyStep k ((m : ℚ) / (n : ℚ)) = 0 →
+    (∀ j : ℕ, j < k → Nat.iterate oddGreedyStep j ((m : ℚ) / (n : ℚ)) ≠ 0) →
+    (Odd m ↔ Odd k)
+FRESH 16 oeis-a069581.R1.H2 ∀ m n : ℕ, Odd n → 1 < m → m < n →
+    ∃ k : ℕ, Nat.iterate oddGreedyStep k ((m : ℚ) / (n : ℚ)) = 0
+FRESH 14 oeis-a193101.R1.H1 ∀ n : ℕ, n ≤ 300 →
+    (∃ a b c d e : ℕ, n = f a + f b + f c + f d + f e)
+FRESH 14 oeis-a193101.R1.H2 ∀ n : ℕ, 300 < n →
+    (∃ a b c d e : ℕ, n = f a + f b + f c + f d + f e)
+FRESH 14 oeis-a237819.R2.H1 ∀ n : ℕ, 5 < n → n ≤ 3500 →
+    ∃ p : ℕ, p.Prime ∧ p < n ∧ (Nat.sqrt (n - p)).Prime ∧
+      (2 * Nat.sqrt (n - p) + 1).Prime
+FRESH 14 oeis-a237819.R2.H2 ∀ n : ℕ, 5 < n → 3500 < n →
+    ∃ p : ℕ, p.Prime ∧ p < n ∧ (Nat.sqrt (n - p)).Prime ∧
+      (2 * Nat.sqrt (n - p) + 1).Prime
+FRESH 11 oeis-a240708.R1.H1 ∀ n : ℕ, n ≤ 300 →
+    (3 ≤ n → ∃ p q : ℕ, IsA240699 p ∧ IsA240699 q ∧ p + q = 2 * n)
+FRESH 11 oeis-a240708.R1.H2 ∀ n : ℕ, 300 < n →
+    (3 ≤ n → ∃ p q : ℕ, IsA240699 p ∧ IsA240699 q ∧ p + q = 2 * n)
+FRESH 6 oeis-a306334.R1.H1 (∀ n : ℕ, 10 ≤ n → (a n : ℤ) = 2 * a (n - 1) + 3 * a (n - 2) - 5 * a (n - 3) - a (n - 4) - 2 * a (n - 6) + 3 * a (n - 7) + a (n - 8) - a (n - 9))
+FRESH 6 oeis-a306334.R1.H2 (PowerSeries.mk (fun n => if n = 0 then (0 : ℚ) else (a n : ℚ)) + 1) * ((1 - 2 * PowerSeries.X - PowerSeries.X ^ 2 + PowerSeries.X ^ 3) * (1 - 2 * PowerSeries.X ^ 2 - PowerSeries.X ^ 4 + PowerSeries.X ^ 6)) = 1 - PowerSeries.X - 2 * PowerSeries.X ^ 2 - PowerSeries.X ^ 4 + 2 * PowerSeries.X ^ 5 + PowerSeries.X ^ 6 - PowerSeries.X ^ 7
+FRESH 7 oeis-a338263.R1.H3.R1.H1 ∀ ab ∈ OMA.S_oeis_a338263.pairs, ∀ m : ℕ, m % 8 = 7 → m ≤ 1000 → ∀ t ∈ ({m, 4 * m} : Finset ℕ),
+    ∃ w x y z : ℕ, t = 2 * w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 ∧
+        IsSquare (w * (ab.1 * x + ab.2 * y))
+FRESH 7 oeis-a338263.R1.H3.R1.H2 ∀ ab ∈ OMA.S_oeis_a338263.pairs, ∀ m : ℕ, m % 8 = 7 → 1000 < m → ∀ t ∈ ({m, 4 * m} : Finset ℕ),
+    ∃ w x y z : ℕ, t = 2 * w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 ∧
+        IsSquare (w * (ab.1 * x + ab.2 * y))
+FRESH 37 opg-concavity-of-van-der-waerden-numbers.R1.H1 ∀ k : ℕ, 3 ≤ k → w (k + 1) 2 ≤ w k 3
+FRESH 37 opg-concavity-of-van-der-waerden-numbers.R1.H2 ∀ k ℓ : ℕ, 4 ≤ ℓ → ℓ ≤ k → w (k + 1) (ℓ - 1) ≤ w k ℓ
+FRESH 41 wp-hodge-conjecture.R1.H1 ∀ (n d : ℕ) (X : Set (HSpace n)), SmoothProj n d X → 2 ≤ d →
+  ∀ c : Chain (2 * (d - 1)) (HSpace n), ChainIn X c → IsSmoothChain c → IsCycle c →
+  (∀ ω : AmbientForm (HSpace n) (2 * (d - 1)), OffDiagonalTest X d (d - 1) ω → period ω c = 0) →
+  ∃ Y : Set (HSpace n), Y ⊆ X ∧ SmallSupport n (d - 1) Y ∧
+    ∃ a : Chain (2 * (d - 1)) (HSpace n), ChainIn Y a ∧ IsCycle a ∧
+      ∃ b : Chain (2 * (d - 1) + 1) (HSpace n), ChainIn X b ∧ boundary (2 * (d - 1)) b = c - a
+FRESH 41 wp-hodge-conjecture.R1.H2 ∀ (n d : ℕ) (X : Set (HSpace n)), SmoothProj n d X → 3 ≤ d →
+  ∀ c : Chain (2 * 1) (HSpace n), ChainIn X c → IsSmoothChain c → IsCycle c →
+  (∀ ω : AmbientForm (HSpace n) (2 * 1), OffDiagonalTest X d 1 ω → period ω c = 0) →
+  ∃ Y : Set (HSpace n), Y ⊆ X ∧ SmallSupport n 1 Y ∧
+    ∃ a : Chain (2 * 1) (HSpace n), ChainIn Y a ∧ IsCycle a ∧
+      ∃ b : Chain (2 * 1 + 1) (HSpace n), ChainIn X b ∧ boundary (2 * 1) b = c - a
+FRESH 41 wp-hodge-conjecture.R1.H3 ∀ (n d : ℕ) (X : Set (HSpace n)), SmoothProj n d X →
+  ∀ k : ℕ, 2 ≤ k → k + 2 ≤ d →
+  ∀ c : Chain (2 * k) (HSpace n), ChainIn X c → IsSmoothChain c → IsCycle c →
+  (∀ ω : AmbientForm (HSpace n) (2 * k), OffDiagonalTest X d k ω → period ω c = 0) →
+  ∃ Y : Set (HSpace n), Y ⊆ X ∧ SmallSupport n k Y ∧
+    ∃ a : Chain (2 * k) (HSpace n), ChainIn Y a ∧ IsCycle a ∧
+      ∃ b : Chain (2 * k + 1) (HSpace n), ChainIn X b ∧ boundary (2 * k) b = c - a

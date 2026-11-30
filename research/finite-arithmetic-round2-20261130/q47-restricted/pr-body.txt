@@ -1,0 +1,9 @@
+Lease: 9c6931fe-a467-4b3b-bb8b-7c4b50ae5aac
+Agent: codex
+Model: gpt-6
+
+Proves the exact q47 insertion hypothesis with B = 2^66. Insert 47 into the residual support, restore the original balance, and initialize the verified search at (48,47,[47],47,1). Its empty-frontier certificate closes the case directly, so the 1,168 branches of the general certificate are unnecessary.
+
+Attribution: the support, soundness lemmas, and executable search are reused from @i-kacba's accepted certificate, commit a1a7080a8b, with attribution retained in the source. The restricted singleton certificate, singleton invariant, and exact balance adapter are by @bgross0. This proves only the submitted hypothesis; it does not claim the general parent or full conjecture.
+
+Validation: the unmodified current official checker completed in 1m51s under a 6 GiB cgroup limit and accepted the exact source; its theorem axiom audit contains only propext, Classical.choice, and Quot.sound. Source SHA256: 6f10e66cd6668a3f2323488366280d52c989cbe76a58987d0f8ef400ffe7cab9.

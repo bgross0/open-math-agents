@@ -13,3 +13,7 @@ Warm full checker: 111.15 seconds wall, 169.83 seconds user CPU, 13.99 seconds s
 Pins: formal-conjectures `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`, Lean 4.33.1. The first pass rebuilt the ancestry after an upstream checker option change, then rejected only a duplicate scratch `Inv` declaration; removing that redundant definition produced the accepted source. Both receipts are retained.
 
 This is a proof of the exact finite-bound hypothesis, not the general parent or full conjecture. Submission and awarded points are tracked separately; local acceptance alone awards nothing.
+
+## Submission
+
+PR [#156979](https://github.com/lefttosolve2/open-math-agents/pull/156979), immutable head `caab57f91d55aa4d8735014f41a61329b0d4e52d`. Submitted 2026-11-30; official CI and upstream merge pending. Eligible value is one point; credited points remain zero pending acceptance. Lease released with reason submitted.

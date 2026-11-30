@@ -1,0 +1,272 @@
+candidates 95 fresh open steps 28
+1 alpha Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R3.H3.R2.H1 SOURCE Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R2.H3.R2.H1 BODY ∀ S S1 S2 S3 : Finset ℝ²,
+    Disjoint S1 S2 ∧ Disjoint S1 S3 ∧ Disjoint S2 S3 →
+    ∀ T' : Finset (S × S × S),
+      (T' : Set (S × S × S)).InjOn (fun e => line[ℝ, (e.1 : ℝ²), (e.2.1 : ℝ²)]) →
+      (∀ e ∈ T', (e.1 : ℝ²) ∈ S1 ∧ (e.2.1 : ℝ²) ∈ S2 ∧ (e.2.2 : ℝ²) ∈ S3 ∧
+        (e.2.2 : ℝ²) ∈ line[ℝ, (e.1 : ℝ²), (e.2.1 : ℝ²)]) →
+      T'.card ≤ S1.card * S2.card ∧ T'.card ≤ S1.card * S3.card ∧ T'.card ≤ S2.card * S3.card
+1 alpha Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R2.H3.R2.H3 SOURCE Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R3.H3.R2.H3 BODY ∀ S : Finset ℝ², ∀ T' : Finset (S × S × S),
+    (∀ e ∈ T', (e.2.2 : ℝ²) ∈ line[ℝ, (e.1 : ℝ²), (e.2.1 : ℝ²)]) →
+    ∀ e ∈ T', ((e.2.2 : ℝ²) 1 - (e.1 : ℝ²) 1) * ((e.2.1 : ℝ²) 0 - (e.1 : ℝ²) 0) =
+      ((e.2.1 : ℝ²) 1 - (e.1 : ℝ²) 1) * ((e.2.2 : ℝ²) 0 - (e.1 : ℝ²) 0)
+1 alpha Erdos101.erdos_101.R3.H2.R3.H2.R3.H3.R2.H2.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R1.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R3.H2.R3.H2.R1.H2.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R3.H2.R3.H2.R1.H2.R3.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R3.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R1.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R1.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R3.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R1.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R1.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R2.H1.R3.H2.R2.H2.R1.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R2.H1.R2.H2.R3.H2.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R3.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R1.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R1.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R1.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R1.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R3.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R3.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H1.R3.H2.R1.H2.R2.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R3.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1.H3.R3.H2 SOURCE Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2 BODY ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R3.H1.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R3.H1.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H1.R3.H2.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H2.R3.H2.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R2.H1.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R3.H2.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H2.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H1.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H2.R2.H3.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H1.R3.H3.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R2.H3.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R1.H1.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H2.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H1.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H2.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H2.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H2.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H1.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H2.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H3.R3.H2.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H2.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H1.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R1.H2.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R3.H2.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R2.H1.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H2.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H1.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H2.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H1.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H1.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H1.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H2.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R2.H3.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R1.H3.R3.H2 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R3.H3.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2 BODY ∀ (P : Finset ℕ) (e : ℕ → ℕ),
+    (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤
+      (∏ p ∈ P, (1 + p ^ e p)).factorization 3
+1 alpha Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3 BODY ∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)
+1 alpha Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H3.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3 BODY ∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)
+1 alpha Erdos1052.erdos_1052.R2.H1.R2.H1.R1.H2.R1.H3.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3 BODY ∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H3.R1.H1.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3 BODY ∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H2.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3 BODY ∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H1.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3 BODY ∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H2.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3 BODY ∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H1.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3 BODY ∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R1.H1.R2.H3 SOURCE Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3 BODY ∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R3.H1.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R1.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H1.R3.H2.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R3.H2.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R1.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H1.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H2.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R3.H2.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R2.H1.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H2.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H2.R1.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H1.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H1.R1.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1 BODY ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+17 ancestor oeis-a399381.R1.H1 SOURCE oeis-a399381 BODY ∀ᶠ N : ℕ in atTop, ∀ n ∈ Finset.Icc 1 N, ∀ s : Bool,
+    ∃ k ∈ Finset.Icc 1 (Nat.nthRoot 50 (N^23)),
+      Squarefree (if s then k*n+1 else k*n-1)
+FRESH 2 Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R1.H2.R3.H2 ∀ η : ℝ, 0 < η → ∃ d : ℕ, ∃ c : ℝ, 0 < c ∧ ∃ N : ℕ,
+    ∀ W1 W2 W3 : Finset ℝ²,
+      Disjoint W1 W2 → Disjoint W1 W3 → Disjoint W2 W3 →
+      N ≤ (W1 ∪ W2 ∪ W3).card →
+      NonCollinearFor 5 ((W1 ∪ W2 ∪ W3 : Finset ℝ²) : Set ℝ²) →
+      ∀ T' : Finset (ℝ² × ℝ² × ℝ²),
+        η * ((W1 ∪ W2 ∪ W3).card : ℝ) ^ 2 ≤ T'.card →
+        (∀ e ∈ T', e.1 ∈ W1 ∧ e.2.1 ∈ W2 ∧ e.2.2 ∈ W3 ∧ e.2.2 ∈ line[ℝ, e.1, e.2.1] ∧
+          e.1 0 ≠ e.2.1 0 ∧ e.1 0 ≠ e.2.2 0 ∧ e.2.1 0 ≠ e.2.2 0 ∧
+          e.1 1 ≠ e.2.1 1 ∧ e.1 1 ≠ e.2.2 1 ∧ e.2.1 1 ≠ e.2.2 1) →
+        (T' : Set (ℝ² × ℝ² × ℝ²)).InjOn (fun e => line[ℝ, e.1, e.2.1]) →
+        ∃ F : MvPolynomial (Fin 2) ℝ, F ≠ 0 ∧ F.totalDegree ≤ d ∧
+          c * ((W1 ∪ W2 ∪ W3).card : ℝ) ≤
+            ((W1 ∪ W2 ∪ W3).filter (fun p => eval (fun i => p i) F = 0)).card
+FRESH 31 Green76.green_76.R1.H1 ∀ A : Finset (ℝ × ℝ), 1999 ≤ #A →
+    (∀ p ∈ A, ∀ q ∈ A, p ≠ q → p.1 ≠ q.1 ∧ p.2 ≠ q.2) →
+    ∃ A', #A' ≤ #A / 2 ∧ HitsRichRectangles 1000 A A'
+FRESH 31 Green76.green_76.R1.H2 ∀ A : Finset (ℝ × ℝ), 1999 ≤ #A →
+    (∃ p ∈ A, ∃ q ∈ A, p ≠ q ∧ (p.1 = q.1 ∨ p.2 = q.2)) →
+    ∃ A', #A' ≤ #A / 2 ∧ HitsRichRectangles 1000 A A'
+FRESH 12 MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R1.H1.R1.H1 (fun m : ℕ => ∑ k ∈ Finset.Icc 1 m,
+    if S (2*k) % 3 = 1 then Λ (S (2*k)) / Real.log (S (2*k)) else 0)
+    ~[atTop] (fun m : ℕ => (m : ℝ) / (2 * Real.log m))
+FRESH 12 MathOverflow434111.restricted_prime_number_theorem.variants.even_subsequence.R1.H1.R1.H2 (fun m : ℕ => (((Finset.Icc 1 m).filter (fun k =>
+    IsPrimePow (S (2*k)) ∧ ¬ Nat.Prime (S (2*k)) ∧ S (2*k) % 3 = 1)).card : ℝ))
+    =o[atTop] (fun m : ℕ => (m : ℝ) / (2 * Real.log m))
+
+private theorem weight_error (n : ℕ) :
+    ‖(if n % 3 = 1 then Λ n / Real.log n else 0) -
+      (if n.Prime ∧ n % 3 = 1 then (1 : ℝ) else 0)‖ ≤
+      (if IsPrimePow n ∧ ¬ n.Prime ∧ n % 3 = 1 then (1 : ℝ) else 0) := by
+  classical
+  by_cases hr : n % 3 = 1
+  · by_cases hp : n.Prime
+    · have hpos : 0 < Real.log (n : ℝ) := Real.log_pos (by exact_mod_cast hp.one_lt)
+      simp [hr, hp, ArithmeticFunction.vonMangoldt_apply_prime hp, hpos.ne']
+    · by_cases hpow : IsPrimePow n
+      · have hn : 1 < n := hpow.one_lt
+        have hpos : 0 < Real.log (n : ℝ) := Real.log_pos (by exact_mod_cast hn)
+        have hnonneg := div_nonneg (ArithmeticFunction.vonMangoldt_nonneg (n := n)) hpos.le
+        simpa [hr, hp, hpow, Real.norm_eq_abs, abs_of_nonneg hnonneg, abs_of_nonneg ArithmeticFunction.vonMangoldt_nonneg, abs_of_nonneg hpos.le] using
+          (div_le_one hpos).mpr (ArithmeticFunction.vonMangoldt_le_log (n := n))
+      · simp [hr, hp, hpow, ArithmeticFunction.vonMangoldt_eq_zero_iff.mpr hpow]
+  · simp [hr]
+FRESH 9 OeisA103662.conjecture.variants.a_40.R1.H2.R2.H1 ∀ j b : ℕ, 10 ^ j ≤ b → b < 10 ^ (j + 1) → 0 ∉ Nat.digits 10 (b ^ 40) →
+    ∃ (e : Fin 40) (w : Fin (j + 1) → Fin 9),
+      let q := Nat.ofDigits 10 (List.ofFn fun i => (w i).val + 1)
+      let W := 10 ^ (39 * j + e.val)
+      10 ^ j ≤ q ∧ b ^ 40 / W = q ∧ Nat.nthRoot 40 ((q + 1) * W - 1) = b
+FRESH 9 OeisA103662.conjecture.variants.a_40.R1.H2.R2.H2 ∀ (j : ℕ) (e : Fin 40) (w : Fin (j + 1) → Fin 9), 3 ≤ j →
+    let q := Nat.ofDigits 10 (List.ofFn fun i => (w i).val + 1)
+    let d := 39 * j + e.val
+    let b := Nat.nthRoot 40 ((q + 1) * 10 ^ d - 1)
+    b % 2 = 0 → b % 5 ≠ 0 → b ≠ 2 ^ Nat.log 2 b → q * 10 ^ d ≤ b ^ 40 →
+      ∃ i < d, b ^ 40 / 10 ^ i % 10 = 0
+FRESH 47 VizingConjecture.vizing_conjecture.R3.H1 ∀ {α β : Type} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β]
+    (G : SimpleGraph α) (H : SimpleGraph β),
+    (∃ c : α → Fin G.dominationNumber, ∀ x y, x ≠ y → c x = c y → G.Adj x y) →
+    G.dominationNumber * H.dominationNumber ≤ (G □ H).dominationNumber
+FRESH 47 VizingConjecture.vizing_conjecture.R3.H2 ∀ {α β : Type} [Fintype α] [Fintype β] [DecidableEq α] [DecidableEq β]
+    (G : SimpleGraph α) (H : SimpleGraph β),
+    (¬ ∃ c : α → Fin G.dominationNumber, ∀ x y, x ≠ y → c x = c y → G.Adj x y) →
+    (¬ ∃ d : β → Fin H.dominationNumber, ∀ x y, x ≠ y → d x = d y → H.Adj x y) →
+    G.dominationNumber * H.dominationNumber ≤ (G □ H).dominationNumber
+FRESH 19 arxiv-2107.02037.R1.H1 ∀ (K : Type) [Field K] [Fintype K] (ε : ℝ), 0 < ε → ∃ N : ℕ, ∀ R : K[X], R.Monic →
+    N ≤ R.natDegree → 0 < phiStar R →
+      |moment 1 R - (∏ P ∈ primeDivisors R, (1 - (absVal P)⁻¹)) * (R.natDegree : ℝ)| ≤
+        ε * ((∏ P ∈ primeDivisors R, (1 - (absVal P)⁻¹)) * (R.natDegree : ℝ))
+FRESH 19 arxiv-2107.02037.R1.H2 ∀ (K : Type) [Field K] [Fintype K] (ε : ℝ), 0 < ε → ∃ N : ℕ, ∀ R : K[X], R.Monic →
+    N ≤ R.natDegree → 0 < phiStar R →
+      |moment 2 R - ((1 - (Fintype.card K : ℝ)⁻¹) / 12) *
+          (∏ P ∈ primeDivisors R, (1 - (absVal P)⁻¹) ^ 3 / (1 + (absVal P)⁻¹)) *
+            (R.natDegree : ℝ) ^ 4| ≤
+        ε * (((1 - (Fintype.card K : ℝ)⁻¹) / 12) *
+          (∏ P ∈ primeDivisors R, (1 - (absVal P)⁻¹) ^ 3 / (1 + (absVal P)⁻¹)) *
+            (R.natDegree : ℝ) ^ 4)
+FRESH 19 arxiv-2107.02037.R1.H3 ∀ (K : Type) [Field K] [Fintype K] (k : ℕ), 3 ≤ k → ∀ ε : ℝ, 0 < ε → ∃ N : ℕ,
+    ∀ R : K[X], R.Monic → N ≤ R.natDegree → 0 < phiStar R →
+      |moment k R - mainTerm k R| ≤ ε * mainTerm k R
+FRESH 5 mo-144208.R1.H4.R1.H1 ∀ a b c n : ℕ, 0 < a → 4 ≤ b → ¬ 4 ∣ b → (Even b → a = 1 ∨ Even a) → a * b < c → c + 2 ≤ a * b + b → n % 8 = 1 → 5 ≤ n → (∑ k ∈ Finset.Icc 1 n, k ^ a) ^ b ≠ ∑ k ∈ Finset.Icc 1 n, k ^ c
+FRESH 5 mo-144208.R1.H4.R1.H2 ∀ a b c n : ℕ, 0 < a → 4 ≤ b → a * b < c → c + 2 ≤ a * b + b → n % 8 = 5 → (∑ k ∈ Finset.Icc 1 n, k ^ a) ^ b ≠ ∑ k ∈ Finset.Icc 1 n, k ^ c
+FRESH 5 mo-144208.R1.H4.R1.H3 ∀ a b c n : ℕ, 0 < a → 4 ≤ b → a * b < c → c + 2 ≤ a * b + b → n % 4 = 2 → 5 ≤ n → (∑ k ∈ Finset.Icc 1 n, k ^ a) ^ b ≠ ∑ k ∈ Finset.Icc 1 n, k ^ c
+FRESH 14 oeis-a002145.R3.H1 ∀ p : ℕ, p.Prime → p%4=3 → 1048576 < p →
+  let triples := (Finset.univ : Finset (Fin (p+1) × Fin (p+1) × Fin (p+1))).filter fun t =>
+    t.1.val.Prime ∧ t.2.1.val.Prime ∧ t.2.2.val.Prime ∧
+    t.1.val%2=1 ∧ t.2.1.val%2=1 ∧ t.2.2.val%2=1 ∧ t.1.val+t.2.1.val+t.2.2.val=p
+  p^2 / (p.log2+1)^3 < triples.card
+FRESH 14 oeis-a002145.R3.H2 ∀ p : ℕ, p.Prime → p%4=3 → 1048576 < p →
+  let triples := (Finset.univ : Finset (Fin (p+1) × Fin (p+1) × Fin (p+1))).filter fun t =>
+    t.1.val.Prime ∧ t.2.1.val.Prime ∧ t.2.2.val.Prime ∧
+    t.1.val%2=1 ∧ t.2.1.val%2=1 ∧ t.2.2.val%2=1 ∧ t.1.val+t.2.1.val+t.2.2.val=p
+  (0 : ℤ) ≤ ((p^2 / (p.log2+1)^3 : ℕ) : ℤ) +
+    3 * (∑ t ∈ triples, if t.1.val%4=1 then (1:ℤ) else -1)
+FRESH 16 oeis-a130694.R1.H1 @Nat.count OMA.S_oeis_a130694.P (Classical.decPred OMA.S_oeis_a130694.P) 169 = 77 ∧
+    ∀ k : ℕ, 169 ≤ k → k ≤ 10000 → OMA.S_oeis_a130694.P k
+FRESH 16 oeis-a130694.R1.H2 ∀ k : ℕ, 10000 < k → OMA.S_oeis_a130694.P k
+FRESH 9 oeis-a185104.R1.H1 (repunit 19).Prime
+FRESH 9 oeis-a185104.R1.H2 (repunit 23).Prime
+FRESH 9 oeis-a185104.R1.H3 ∀ n : ℕ, 3911 < n → n ≤ repunit 23 → IsTerm n → ∃ k : ℕ, n = repunit k
+FRESH 15 oeis-a247190.R1.H1 ∀ p : ℕ, p.Prime → 5 < p → p % 4 = 3 →
+    ∃ i j : ℕ, 2 ≤ i ∧ i < j ∧ j ≤ p - 1 ∧ i.factorial % p = j.factorial % p
+FRESH 15 oeis-a247190.R1.H2 ∀ p : ℕ, p.Prime → 5 < p → p % 4 = 1 →
+    ∃ i j : ℕ, 2 ≤ i ∧ i < j ∧ j ≤ p - 1 ∧ i.factorial % p = j.factorial % p
+FRESH 14 oeis-a247791.R1.H1 ∀ q : ℕ, q.Prime → ¬ IsSquare (2 * q - 1) →
+    (∑ d ∈ (∑ e ∈ (2 * q - 1).divisors, e).divisors, d).Prime →
+    ∃ m : ℕ, ∑ d ∈ (∑ e ∈ (2 * q - 1).divisors, e).divisors, d = 2 ^ m - 1
+FRESH 14 oeis-a247791.R1.H2 ∀ q : ℕ, q.Prime → IsSquare (2 * q - 1) →
+    (∑ d ∈ (∑ e ∈ (2 * q - 1).divisors, e).divisors, d).Prime →
+    ∃ m : ℕ, ∑ d ∈ (∑ e ∈ (2 * q - 1).divisors, e).divisors, d = 2 ^ m - 1
+FRESH 12 oeis-a310618.R1.H1 PowerSeries.mk (fun n => (a n : ℚ)) * (X ^ 10 - 2 * X ^ 5 + 1) = -2 * X ^ 11 + 3 * X ^ 10 + 4 * X ^ 9 + 8 * X ^ 8 + 14 * X ^ 7 + 20 * X ^ 6 + 16 * X ^ 5 + 16 * X ^ 4 + 14 * X ^ 3 + 6 * X ^ 2 + 4 * X + 1
+FRESH 12 oeis-a310618.R1.H2 ∀ n : ℕ, 11 < n → (a n : ℤ) = 2 * a (n - 5) - a (n - 10)

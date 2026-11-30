@@ -1,0 +1,34 @@
+NumberBranchBatch5.lean:4:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+type checking took 14.4s
+type checking took 13s
+type checking took 10.4s
+type checking took 8.85s
+type checking took 9.91s
+type checking took 10.6s
+type checking took 13.6s
+type checking took 11.6s
+type checking took 12.1s
+type checking took 10.4s
+cumulative profiling times:
+	attribute application 1.65ms
+	compilation (IR) 5.15ms
+	compilation (LCNF base) 44.3ms
+	compilation (LCNF impure) 25.4ms
+	compilation (LCNF mono) 41.2ms
+	elaboration 563ms
+	fix level params 1.33ms
+	instantiate metavars 1.87ms
+	let-to-have transformation 0.522ms
+	linting 821ms
+	module linting 0.00137ms
+	overlappingInstancesLinter 28.6ms
+	parsing 50.7ms
+	process pre-definitions 81.5ms
+	share common exprs 6.73ms
+	tactic execution 31.7ms
+	tacticAnalysis 122ms
+	type checking 115s
+	typeclass inference 121ms
+wall=125.20 user=120.72 system=4.46 maxRSS_KiB=8237120

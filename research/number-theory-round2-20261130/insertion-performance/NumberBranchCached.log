@@ -1,0 +1,86 @@
+NumberBranchCached.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+linting took 105ms
+elaboration took 165ms
+type checking took 426ms
+NumberBranchCached.lean:32:77: error: unsolved goals
+⊢ (fun fr =>
+      SevenRows.run (FastSharp.kOf 11 7 66) (FastSharp.pmLit (2 ^ 106)) (FastSharp.leafF SharpCheck.tab_11_7_66) fr
+        96) =
+    fun fr num den tops H sp =>
+    SevenRows.run (FastSharp.kOf 11 7 66) (FastSharp.pmLit (Nat.pow 2 (Nat.add 66 40)))
+      (FastSharp.leafF SharpCheck.tab_11_7_66) fr 96 num den tops H sp
+type checking took 1.65s
+type checking took 3.35s
+type checking took 2.54s
+type checking took 1.81s
+type checking took 3.21s
+type checking took 2.2s
+type checking took 3.94s
+type checking took 2.73s
+type checking took 1.88s
+type checking took 1.27s
+type checking took 2.05s
+type checking took 2.44s
+type checking took 1.68s
+type checking took 1.57s
+type checking took 2.13s
+type checking took 2.44s
+type checking took 2.25s
+type checking took 1.17s
+type checking took 1.3s
+type checking took 1.44s
+type checking took 2.86s
+type checking took 2.55s
+type checking took 1.22s
+type checking took 1.55s
+type checking took 1.11s
+type checking took 1.63s
+type checking took 1.07s
+type checking took 1.76s
+type checking took 2.91s
+type checking took 2.22s
+type checking took 2.33s
+type checking took 2.49s
+type checking took 2.18s
+type checking took 3.15s
+type checking took 2.86s
+type checking took 1.75s
+type checking took 2.07s
+type checking took 2.41s
+type checking took 2.32s
+type checking took 2.49s
+type checking took 2.38s
+type checking took 1.72s
+type checking took 1.93s
+type checking took 2.71s
+type checking took 3.11s
+type checking took 1.34s
+type checking took 2.69s
+type checking took 2.43s
+type checking took 2.12s
+type checking took 1.84s
+cumulative profiling times:
+	attribute application 2.59ms
+	compilation (IR) 8.42ms
+	compilation (LCNF base) 96.2ms
+	compilation (LCNF impure) 42.9ms
+	compilation (LCNF mono) 71.4ms
+	elaboration 550ms
+	fix level params 1.83ms
+	instantiate metavars 4.38ms
+	interpretation 0.0193ms
+	let-to-have transformation 1.22ms
+	linting 1.06s
+	module linting 0.00151ms
+	overlappingInstancesLinter 41.1ms
+	parsing 61.3ms
+	process pre-definitions 186ms
+	share common exprs 7.91ms
+	tactic execution 39.2ms
+	tacticAnalysis 153ms
+	type checking 109s
+	typeclass inference 169ms
+Command exited with non-zero status 1
+elapsed=119.66

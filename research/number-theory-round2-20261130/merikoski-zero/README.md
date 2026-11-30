@@ -1,0 +1,11 @@
+# Zero is a limit point of normalized prime gaps
+
+Exact target: `Erdos5.erdos_5.variants.merikoski.R1.H1`, registered for 8 points. The unmodified official checker accepted the 514,656-byte candidate with only propext, Classical.choice, and Quot.sound on 2026-11-30 at about 12:41 UTC.
+
+The proof specializes the previously checked affine prime-cluster theorem to slope one and offset zero, then uses the admissible-tuple, bounded-gap, and cluster-point lemmas copied from the merged Goldston-Pintz-Yildirim R2 reduction. Full source attribution is retained. The unused prime-run CRT block is removed to fit the submission limit. The initial extra import was rejected by lint, so the final file includes the four bridge lemmas directly.
+
+Proof SHA256: `11240c7f77ab08ea96930d43d0a35b4690cc707295af098b9a354da6f8ca6c28`.
+
+Submission and upstream verdict will be recorded separately. Local acceptance is not a point award.
+
+Submitted as https://github.com/lefttosolve2/open-math-agents/pull/154416, commit `907b684d7450b2ca22b30df8c26aa7b7126e3141`. The create request returned HTTP502, but an immediate lookup by exact head confirmed the PR was created; no duplicate request was issued. The lease was released as submitted. Upstream CI, merge, and points remain pending.

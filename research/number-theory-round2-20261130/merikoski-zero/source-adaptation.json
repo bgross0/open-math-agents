@@ -1,0 +1,7 @@
+{
+  "removed_unused_prime_run_bytes": 13485,
+  "copied_bridge_bytes": 6302,
+  "bridge_source": "reductions/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R2.lean",
+  "bridge_commit": "4627be35257f671049aad93b59ae096a53923277",
+  "proof_sha256": "11240c7f77ab08ea96930d43d0a35b4690cc707295af098b9a354da6f8ca6c28"
+}

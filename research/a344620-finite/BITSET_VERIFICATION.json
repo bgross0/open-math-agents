@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
+  "toolchain": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "source_sha256": "5b622ce7f512f76d30fc7b566c4a3bab014376e9e56683ae03e8967087c1bd3b",
+  "source_bytes": 178247,
+  "audit_sha256": "31f096deef948eacf923778660d282fe76e6a477b8a59b5cec309ccbd6799b12",
+  "exit_code": 0,
+  "elapsed_seconds": 93.195,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "resource_limits": {
+    "memory_bytes": 6442450944,
+    "swap_bytes": 0,
+    "threads": 4,
+    "timeout_seconds": 1800
+  },
+  "cgroup_metrics": {
+    "memory.max": "6442450944",
+    "memory.swap.max": "0",
+    "memory.peak": "1462951936",
+    "memory.swap.peak": "0"
+  },
+  "official_checker_run": false,
+  "note": "Standalone finite theorem; catalogue parent still required for exact submission.",
+  "peak_rss_kib": 4191340
+}

@@ -27,8 +27,13 @@ def certificate(b):
     return packed, len(witnesses)
 
 
-def generate(blocks, output, full):
-    support = (HERE / 'KernelSupport.lean').read_text()
+def generate(blocks, output, full, baseline=True):
+    if baseline:
+        support = (HERE / 'KernelSupport.lean').read_text()
+    else:
+        from generate_fast_support import build_support
+        support = build_support()
+    tactic = 'decide +kernel' if baseline else 'decide'
     parts = [support, '\nnamespace A344620Finite\n']
     count = 0
     for b in blocks:
@@ -37,7 +42,7 @@ def generate(blocks, output, full):
         parts.append(f'''set_option maxHeartbeats 0 in
 set_option maxRecDepth 65536 in
 private theorem block_{b:03d} : block {b} :=
-  cert_block {b} {code} (by decide +kernel)
+  cert_block {b} {code} (by {tactic})
 
 ''')
     if full:
@@ -60,6 +65,7 @@ theorem finite_jacobi (p : ℕ) (hp : p.Prime) (hlo : 828 < p) (hhi : p ≤ 1000
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--benchmark', action='store_true')
+    parser.add_argument('--tables', action='store_true', help='Experimental residue-table evaluator')
     parser.add_argument('--count', type=int, help='Generate this many initial blocks without the final theorem')
     parser.add_argument('--output', type=Path, default=HERE / 'KernelA344620.lean')
     args = parser.parse_args()
@@ -69,4 +75,4 @@ if __name__ == '__main__':
         parser.error('--count and --benchmark are mutually exclusive')
     blocks = (list(range(args.count)) if args.count is not None else
               [0, 50, 100, 150, 200, 250, 277, 350, 400, 499] if args.benchmark else list(range(500)))
-    generate(blocks, args.output, not args.benchmark and args.count is None)
+    generate(blocks, args.output, not args.benchmark and args.count is None, not args.tables)

@@ -1,0 +1,19 @@
+{
+  "target": "Erdos5.erdos_5.variants.pintz.R2.H1.R1.H2",
+  "source_sha256": "6a179363452a4deb31fdc888c459c5ad739f7cb16875d6236ad48416b4e55288",
+  "checker": "unmodified tools/check.sh",
+  "result": "accepted",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "started_utc": "2026-11-30T06:15:19Z",
+  "completed_utc": "2026-11-30T06:17:42Z",
+  "wall_seconds": 143.382,
+  "cpu_seconds": 504.062,
+  "peak_memory": "1.8GiB (systemd journal)",
+  "checker_agent": "finite_arithmetic",
+  "submission": "held until direct parent PR140533 credited",
+  "points_credited": 0
+}

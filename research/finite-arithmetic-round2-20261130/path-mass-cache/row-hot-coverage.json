@@ -1,0 +1,30 @@
+{
+  "uncached_keys": 35915,
+  "fallback_distinct_branch_pairs": 119722,
+  "tables": [
+    {
+      "k": 32,
+      "tree_bytes": 1415,
+      "distinct_branch_coverage_of_fallback": 0.017757805582933796,
+      "entries": 53
+    },
+    {
+      "k": 64,
+      "tree_bytes": 3027,
+      "distinct_branch_coverage_of_fallback": 0.031815372279113276,
+      "entries": 122
+    },
+    {
+      "k": 128,
+      "tree_bytes": 6346,
+      "distinct_branch_coverage_of_fallback": 0.05563722624079116,
+      "entries": 260
+    },
+    {
+      "k": 256,
+      "tree_bytes": 13498,
+      "distinct_branch_coverage_of_fallback": 0.09469437530278478,
+      "entries": 578
+    }
+  ]
+}

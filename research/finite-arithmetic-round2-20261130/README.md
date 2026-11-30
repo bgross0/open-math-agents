@@ -10,6 +10,7 @@ These are **negative computational searches, not Lean proofs of the conjectures*
 | A362528 | Lucas indices 0 through 80; factor pairs of every positive Lucas difference involving index ≥2 | 146,560 generated collision values; none had four representations; 1.54 seconds |
 | A045575 | 2 ≤ x ≤ 300, x < y ≤ 1,000; positive power differences | No bound violation among 253,849 cases; 12.3 seconds |
 | A351876 | Initial states equal to cubes of 2,3,5,7-smooth products ≤10^18 | No qualifying witness; trajectory evaluation capped at 30 steps and 2,000 intermediate bits; see receipt for truncated cases |
+| A398769 | All 1,431,655,764 decimal numbers with 1–15 digits from {3,5,7,9} | No digit-product/sum divisibility witness; 20.39 seconds |
 | A351228 | n = p_i# · k, 1 ≤ i ≤ 18, 1 ≤ k ≤ 20,000 | No derivative/exponential equality except n=6 in 360,000 tested cases; 0.69 seconds |
 
 The squarefree script uses exact uint64 modular arithmetic. Its largest intermediate is below 10^17, so uint64 does not overflow. For A024451 it tracks the numerator recurrence A ← pA+P, P ← pP for reciprocal sums of distinct primes. Included primes cannot divide the numerator, so the q>p restriction is appropriate. This is not a full squarefreeness check against unrestricted possible divisors.
@@ -34,3 +35,5 @@ Primary OEIS pages checked on 2026-11-30:
 526 changed/new E1052 proof files were compared with the 5,366-step registered tree. The normalized scan found 42 unique open matches; all had exact competing open/main proof PRs. No ancestor adapter or strict weaker-hypothesis match survived. Candidate lists, duplicate receipts, and scanner scripts are included to prevent repeated work. The duplicate evidence is a timestamped snapshot, not a claim that those PRs remain open indefinitely.
 
 No dependency cache or Lean toolchain was modified during this scouting pass. The persistent private FormalConjectures checkout remains pinned to `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, with Lean 4.33.1 and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. The previous timed-out insertion proofs were not retried.
+
+The A398769 extension uses uint64 arithmetic, with all intermediate products bounded by `9^15 * 135 < 2^64`. The checked alphabet is sufficient for an odd counterexample without digit 1: any even digit would make the divisor even, and digit zero would make it zero. The result remains a bounded search, not a universal proof. The C++ program takes an optional digit limit (default 12, maximum 15); compile with `g++ -O3 -std=c++17`.

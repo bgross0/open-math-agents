@@ -1,0 +1,300 @@
+[
+  {
+    "m": 3429,
+    "branches": 67,
+    "calls": 239,
+    "already_cached": false,
+    "values": [
+      6857,
+      27431,
+      877823,
+      7022591,
+      57529073663,
+      7363721428991,
+      120647211892604927
+    ]
+  },
+  {
+    "m": 35703,
+    "branches": 65,
+    "calls": 327,
+    "already_cached": false,
+    "values": [
+      142811,
+      37437308927,
+      2453491477905407,
+      10049501093500551167
+    ]
+  },
+  {
+    "m": 55287,
+    "branches": 63,
+    "calls": 299,
+    "already_cached": false,
+    "values": [
+      110573,
+      884591,
+      3710247763967
+    ]
+  },
+  {
+    "m": 9361931,
+    "branches": 67,
+    "calls": 278,
+    "already_cached": false,
+    "values": [
+      599163583,
+      153385877503,
+      2454174040063,
+      628268554256383,
+      41174207971746381823
+    ]
+  },
+  {
+    "m": 9363443,
+    "branches": 62,
+    "calls": 311,
+    "already_cached": false,
+    "values": [
+      613642600447,
+      2513480091435007
+    ]
+  },
+  {
+    "m": 12482321,
+    "branches": 59,
+    "calls": 243,
+    "already_cached": false,
+    "values": [
+      13402790118293503,
+      54897828324530192383
+    ]
+  },
+  {
+    "m": 37748651,
+    "branches": 56,
+    "calls": 254,
+    "already_cached": false,
+    "values": [
+      150994603,
+      618473897983,
+      40532305378279423
+    ]
+  },
+  {
+    "m": 37748663,
+    "branches": 59,
+    "calls": 168,
+    "already_cached": false,
+    "values": [
+      2473896378367,
+      2533269891448831
+    ]
+  },
+  {
+    "m": 149790909,
+    "branches": 61,
+    "calls": 282,
+    "already_cached": false,
+    "values": [
+      1227087126527,
+      5026148870258687,
+      321673527696556031
+    ]
+  },
+  {
+    "m": 149814153,
+    "branches": 76,
+    "calls": 222,
+    "already_cached": false,
+    "values": [
+      1198513223,
+      306819385343,
+      1256732202369023
+    ]
+  },
+  {
+    "m": 295305161,
+    "branches": 56,
+    "calls": 296,
+    "already_cached": false,
+    "values": []
+  },
+  {
+    "m": 603975159,
+    "branches": 60,
+    "calls": 206,
+    "already_cached": false,
+    "values": [
+      2594053555501400063
+    ]
+  },
+  {
+    "m": 782362799,
+    "branches": 72,
+    "calls": 326,
+    "already_cached": false,
+    "values": [
+      200284876543,
+      820366854324223
+    ]
+  },
+  {
+    "m": 2397044609,
+    "branches": 71,
+    "calls": 232,
+    "already_cached": false,
+    "values": [
+      38352713743
+    ]
+  },
+  {
+    "m": 3196050503,
+    "branches": 64,
+    "calls": 189,
+    "already_cached": false,
+    "values": []
+  },
+  {
+    "m": 4831045633,
+    "branches": 59,
+    "calls": 283,
+    "already_cached": false,
+    "values": [
+      618373841023
+    ]
+  },
+  {
+    "m": 8522760703,
+    "branches": 86,
+    "calls": 322,
+    "already_cached": false,
+    "values": []
+  },
+  {
+    "m": 12817695041,
+    "branches": 57,
+    "calls": 280,
+    "already_cached": false,
+    "values": []
+  },
+  {
+    "m": 12884862973,
+    "branches": 60,
+    "calls": 263,
+    "already_cached": false,
+    "values": [
+      422211189899263,
+      27670032541238165503
+    ]
+  },
+  {
+    "m": 16366174207,
+    "branches": 61,
+    "calls": 336,
+    "already_cached": false,
+    "values": [
+      32732348413
+    ]
+  },
+  {
+    "m": 25769730047,
+    "branches": 103,
+    "calls": 319,
+    "already_cached": false,
+    "values": [
+      103078920187,
+      27021520453763071
+    ]
+  },
+  {
+    "m": 51136954367,
+    "branches": 78,
+    "calls": 208,
+    "already_cached": false,
+    "values": []
+  },
+  {
+    "m": 51539200463,
+    "branches": 64,
+    "calls": 204,
+    "already_cached": false,
+    "values": [
+      3377673041543167
+    ]
+  },
+  {
+    "m": 137420996737,
+    "branches": 65,
+    "calls": 316,
+    "already_cached": false,
+    "values": []
+  },
+  {
+    "m": 206158430111,
+    "branches": 100,
+    "calls": 312,
+    "already_cached": false,
+    "values": []
+  },
+  {
+    "m": 274842255427,
+    "branches": 63,
+    "calls": 311,
+    "already_cached": false,
+    "values": [
+      140719234778623,
+      2251507756457983,
+      9222175770451902463
+    ]
+  },
+  {
+    "m": 274842779647,
+    "branches": 64,
+    "calls": 243,
+    "already_cached": false,
+    "values": []
+  },
+  {
+    "m": 549650809627,
+    "branches": 66,
+    "calls": 305,
+    "already_cached": false,
+    "values": []
+  },
+  {
+    "m": 818191269507,
+    "branches": 62,
+    "calls": 216,
+    "already_cached": false,
+    "values": [
+      1636382539013,
+      3272765078027,
+      418913929987583
+    ]
+  },
+  {
+    "m": 1099503239167,
+    "branches": 61,
+    "calls": 225,
+    "already_cached": false,
+    "values": []
+  },
+  {
+    "m": 2199001759777,
+    "branches": 59,
+    "calls": 232,
+    "already_cached": false,
+    "values": [
+      1125888901005823,
+      4611640938519855103
+    ]
+  },
+  {
+    "m": 13191992043521,
+    "branches": 60,
+    "calls": 210,
+    "already_cached": false,
+    "values": []
+  }
+]

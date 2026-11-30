@@ -1,0 +1,18 @@
+{
+  "source_sha256": "8de907e5b8eb668e9dd1226a293fa9e51719464d9162107412090a227d31a95d",
+  "P": 81129638414606681695789005144064,
+  "L": 4,
+  "depth": 3,
+  "row_count": 1024,
+  "candidate_count": 2464,
+  "under_1m_count": 190,
+  "branch_top_distinct": 263,
+  "seconds": 0.17451858601998538,
+  "counts": {
+    "unique_path_calls": 3294,
+    "unique_keep_calls": 11611,
+    "fermat_base_checks": 13886,
+    "scan_early_stop": 373
+  },
+  "warning": "Untrusted Python-generated data. Must be verified against original pmLit by Lean kernel before use. Top occurrences are only a proxy, not measured pmLit query frequencies."
+}

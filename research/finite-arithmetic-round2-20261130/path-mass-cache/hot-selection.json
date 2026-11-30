@@ -1,0 +1,50 @@
+[
+  {
+    "entries": 32,
+    "bytes": 1379,
+    "coverage": 0.26143542773235684,
+    "denominator": "calls"
+  },
+  {
+    "entries": 64,
+    "bytes": 2755,
+    "coverage": 0.3530695393651542,
+    "denominator": "calls"
+  },
+  {
+    "entries": 96,
+    "bytes": 4131,
+    "coverage": 0.4178043933433642,
+    "denominator": "calls"
+  },
+  {
+    "entries": 128,
+    "bytes": 5506,
+    "coverage": 0.4661106629443649,
+    "denominator": "calls"
+  },
+  {
+    "entries": 190,
+    "bytes": 8170,
+    "coverage": 0.5357259394884252,
+    "denominator": "calls"
+  },
+  {
+    "entries": 300,
+    "bytes": 12900,
+    "coverage": 0.6177765214002139,
+    "denominator": "calls"
+  },
+  {
+    "entries": 512,
+    "bytes": 22014,
+    "coverage": 0.7097805594329533,
+    "denominator": "calls"
+  },
+  {
+    "entries": 1024,
+    "bytes": 44028,
+    "coverage": 0.8170206932182804,
+    "denominator": "calls"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "scope": "Local official-checker preflight against a pending parent; not an upstream acceptance",
+  "checker_revision": "78a88e26408baa64fb3e89c196a8c45f86338c83",
+  "parent_pr": "https://github.com/lefttosolve2/open-math-agents/pull/119934",
+  "parent_head": "09e231c92ba65102edb8d5155657c9eb89c0ffd6",
+  "parent_git_blob": "4ea2920b54c196619a8e8aad7e6787a55b30efcc",
+  "parent_merged_at_check": false,
+  "source_sha256": "c9caf004cc50cbd377ce0176ef023d2d77a52bbeb2dfad4e51aa0ca533440e11",
+  "source_bytes": 178535,
+  "elapsed_seconds": 155.53,
+  "peak_rss_kib": 7751512,
+  "cgroup_metrics": {
+    "memory.max": "6442450944",
+    "memory.swap.max": "0",
+    "memory.peak": "2970021888",
+    "memory.swap.peak": "0"
+  },
+  "verdict": {
+    "file": "proofs/oeis-a344620.R1.H1.lean",
+    "type": "step",
+    "problem": "oeis-a344620.R1.H1",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAReductions.R_oeis_a344620_R1",
+    "errors": [],
+    "target": "OMA.R_oeis_a344620_R1.H1",
+    "prerequisite": "reductions/oeis-a344620.R1.lean",
+    "needsReduction": "oeis-a344620.R1",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "submitted": false
+}

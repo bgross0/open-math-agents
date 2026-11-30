@@ -23,3 +23,7 @@ to test divisors through 47. Its prime-inclusion lemma compiles, but the full
 support prefix was killed at the 6 GiB memory limit before table validation.
 It is rejected for this sprint, and is not an accepted certificate. The source
 generator and failure receipt preserve the experiment without claiming a proof.
+
+## Restricted initialization
+
+`SingletonInv.lean` proves the exact search invariant for `insert q R` when every member of `R` exceeds the initial horizon and `q` is at or below it. The proof compiled with only the three standard axioms; the receipt and log are included. This permits the existing certificate to start at the known singleton prefix. The q23 and q47 restricted numerical starts passed separate kernel diagnostics; q31 has a 272-branch dependency closure. Exact catalogue proofs and official checks are being handled separately.

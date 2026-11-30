@@ -1,0 +1,2 @@
+Started oma-root-singleton-inv-v3.service - [systemd-run] /usr/bin/timeout 60 /home/zlab/.elan/bin/lake env lean RootSingletonInv.lean.
+oma-root-singleton-inv-v3.service: Consumed 8.391s CPU time over 8.268s wall clock time, 767M memory peak.

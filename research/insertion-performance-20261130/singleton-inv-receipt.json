@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-11-30T13:40:00Z",
+  "source_sha256": "61b300ef33fcd5ac1c313896354ab21ee253e9fa99f04b8cfc1cbe57c9448e7f",
+  "source_bytes": 1780,
+  "result": "success",
+  "exit_code": 0,
+  "theorem": "SharpCheck.singleton_inv",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "runtime_seconds": 8.268,
+  "cpu_seconds": 8.391,
+  "memory_peak": "767M",
+  "environment": "formal-conjectures-9097e2f90e66, Lean4.33.1",
+  "scope": "Standalone helper with exact original TernarySupport and SharpCheck.Inv definitions; full catalogue statements checked separately."
+}

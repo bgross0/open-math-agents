@@ -1,0 +1,77 @@
+.olean serialization took 2.76s
+NumberPrefixRadix16.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+tactic execution of Mathlib.Tactic.nlinarith took 1.03s
+linting took 509ms
+type checking took 5.5s
+tactic execution of Mathlib.Tactic.nlinarith took 1.03s
+type checking took 4.86s
+tactic execution of Mathlib.Tactic.nlinarith took 1.35s
+type checking took 12.3s
+type checking took 4.77s
+NumberPrefixRadix16.lean:3152:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+type checking took 2.01s
+tactic execution of Mathlib.Tactic.nlinarith took 1.84s
+linting took 777ms
+NumberPrefixRadix16.lean:4003:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+type checking took 10.6s
+type checking took 2.6s
+type checking took 2.84s
+type checking took 32.7s
+'FastSharp.powModF_eq' depends on axioms: [propext, Quot.sound]
+elaboration took 32.7s
+cumulative profiling times:
+	.olean serialization 2.76s
+	attribute application 7.82ms
+	compilation (IR) 45.3ms
+	compilation (LCNF base) 536ms
+	compilation (LCNF impure) 252ms
+	compilation (LCNF mono) 458ms
+	congr simp thm 409ms
+	dsimp 13.1ms
+	elaboration 37.1s
+	fix level params 36.5ms
+	instantiate metavars 318ms
+	interpretation 1.92ms
+	let-to-have transformation 20.3ms
+	linting 12s
+	module linting 0.002ms
+	norm_num 2.61s
+	overlappingInstancesLinter 167ms
+	parsing 594ms
+	process pre-definitions 552ms
+	ring 1.04s
+	share common exprs 604ms
+	simp 9.94s
+	tactic execution 29.6s
+	tacticAnalysis 1.99s
+	type checking 86.6s
+	typeclass inference 23.9s
+	Command being timed: "timeout 240 lake env lean -j4 NumberPrefixRadix16.lean -o .lake/build/lib/lean/NumberPrefixRadix16.olean"
+	User time (seconds): 138.42
+	System time (seconds): 6.45
+	Percent of CPU this job got: 152%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:34.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9833156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 389
+	Minor (reclaiming a frame) page faults: 333422
+	Voluntary context switches: 46170
+	Involuntary context switches: 10171
+	Swaps: 0
+	File system inputs: 44800
+	File system outputs: 34040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

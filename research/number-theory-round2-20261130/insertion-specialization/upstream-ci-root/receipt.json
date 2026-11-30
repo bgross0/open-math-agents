@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-11-30T14:48:14.807364+00:00",
+  "run": 46440838939,
+  "artifact": 15390666614,
+  "artifact_sha256": "4483bb989899acf7e5cc160961320a04be09388cd500db40cabd61401ed08430",
+  "expected_head": "2a4cdf4a9696710939bbeab979ed208a0bcabd1a",
+  "expected_pr": 157144,
+  "source_sha256": "7d2d47126d00316b16c405a5458a64ad8d042fa25e909741d8d2e7078940cba8",
+  "inspection": "ZIP digest verified; exact verdict inspected independently by root"
+}

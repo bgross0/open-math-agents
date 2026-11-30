@@ -1,7 +1,7 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 14:44 UTC, fourteen registered exact steps have passed the unmodified local checker and been submitted. Twelve also have independently inspected upstream CI acceptance. These are E101 pattern capture (1 point), E1052 sparse cardinality (1), three dyadic residue bounds (3 total), E997 prime surplus (8), E427 Shiu surplus (8), E5 Pintz Bombieri-Vinogradov (8), two GPY shifted-interval bounds (4 total), and Merikoski zero-limit (8). The newly submitted q23, q31 and q47 insertion bounds add one point each. q23 also passed upstream CI; q31 is compiling upstream, and q47 awaits an upstream verdict.
+As of 14:51 UTC, fourteen registered exact steps have passed the unmodified local checker and been submitted. Thirteen also have independently inspected upstream CI acceptance. These are E101 pattern capture (1 point), E1052 sparse cardinality (1), three dyadic residue bounds (3 total), E997 prime surplus (8), E427 Shiu surplus (8), E5 Pintz Bombieri-Vinogradov (8), two GPY shifted-interval bounds (4 total), and Merikoski zero-limit (8). The newly submitted q23, q31 and q47 insertion bounds add one point each. q23 and q31 also passed upstream CI; q47 awaits an upstream verdict.
 
 The submissions total 44 pending points. The live profile checked at 14:44 UTC still shows one credited point, giving a conditional total of 45 if all submissions are credited first. Six further verified points are held for direct-parent credit; the conditional total including these is 51. See `SUBMISSIONS.json` for exact sources, PRs and verification receipts.
 

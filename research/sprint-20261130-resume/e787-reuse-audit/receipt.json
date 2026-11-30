@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-11-30T14:50:28.472436+00:00",
+  "snapshot": "e09afd7f5ac5",
+  "source": "proofs/Erdos787.erdos_787.variants.beker.R1.H2.lean",
+  "source_sha256": "268c97ae58ddfa977aaffbc64b3ee948fadb9cecdd4c772a0cdd7c94204f6673",
+  "source_bytes": 416370,
+  "targets": [
+    "Erdos787.erdos_787.variants.beker.R1.H2.R1.H1",
+    "Erdos787.erdos_787.variants.beker.R1.H2.R1.H2"
+  ],
+  "disposition": "No immediate adapter; no lease, implementation or points claimed",
+  "reason": "Parent local_graph_reduction uses AddCharacter Bohr sets; target uses concrete frequencies. Source discrepancy density bound exp(-2^30*k^7*L^2) does not imply target exp(-C*k^6*log(k)*L^2) for fixed C. H2 also requires substantial quantitative and representation translation."
+}

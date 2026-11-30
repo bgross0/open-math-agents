@@ -1,15 +1,14 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 06:43 UTC, ten registered steps have passed the unmodified local checker.
-Eight have also passed independently inspected upstream CI; the two new GPY
-submissions await CI. Five one-point submissions are
+As of 06:49 UTC, ten registered steps have passed the unmodified local checker
+and independently inspected upstream CI. Five one-point submissions are
 E101 pattern capture (PR138597), E1052 sparse cardinality (PR138723), and the
 three dyadic residue bounds (PR138808, PR139046, PR139230). Three eight-point
 submissions are E997 prime surplus (PR139972), E427 Shiu surplus (PR140046), and
 E5 Pintz Bombieri-Vinogradov (PR140533). Two two-point GPY shifted-interval
 distribution proofs are PR141421 and PR141477. Merge and credit remain pending.
-The live profile last checked at 06:41 UTC still shows one credited point.
+The live profile last checked at 06:49 UTC still shows one credited point.
 These submissions total 33 pending points, for a conditional total of 34 if
 credited first. Another six verified points are held for parent-credit sequencing;
 the total would be 40 if those are subsequently submitted and credited too.
@@ -32,8 +31,10 @@ Pins: formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53; Lean 4.33.1;
 Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. Persistent dependency caches are
 under ~/.local/share/oma and were preserved.
 
-A344620 research is on research/a344620-kernel-20261129. Its parent PR119934 remains
-pending; the finite H1 candidate has not been submitted.
+A344620 research is on research/a344620-kernel-20261129 and is now also integrated
+on this cumulative branch. The exact finite-proof source hashes and all three
+verification receipts match the earlier checked versions. Its parent PR119934
+remains pending at 06:49 UTC; the finite H1 candidate has not been submitted.
 
 ## Scoring correction
 
@@ -55,7 +56,7 @@ is only a search aid: identical unqualified symbols can denote different definit
 
 The proposed Erdős 142 counterexample target is not a submission route: reduction-step
 disproofs are currently disabled by the official tooling. Its hypothetical 11 points are
-withdrawn from forecasts. The A344620 parent remains unmerged as of 06:41 UTC.
+withdrawn from forecasts. The A344620 parent remains unmerged as of 06:49 UTC.
 
 ## Registered pattern-capture child
 
@@ -75,8 +76,8 @@ The sparse-cardinality source and receipts are archived in
 `research/number-theory-sprint-20261130/`. The three dyadic sources and receipts
 are in `research/a344620-finite/sprint-20261130/dyadic/`. All are integrated on
 `sprint/fixed-support-20261130` and pushed. All four original insertion certificates
-hit the official time limit. Pruned general, q31, and q47 candidates also hit that
-limit; the pruned q23 check remains active. No insertion-certificate acceptance or
+hit the official time limit. All four pruned candidates also hit that
+limit. No insertion-certificate acceptance or
 points are claimed. The four-point E997 child is fully checked and archived, but its submission
 is held until the direct eight-point parent is credited; earlier child-induced
 closure would suppress the parent award.
@@ -91,7 +92,7 @@ the four-point E997 child, six verified points remain unsubmitted and are exclud
 from the 33 pending points above.
 
 The GPY shifted-interval BV proof is now accepted by the official local checker
-for both exact catalogue targets. It combines the accepted analytic BV prefix,
+and upstream CI for both exact catalogue targets. It combines the accepted analytic BV prefix,
 the credited PNT kit, new uniform endpoint and centering bounds, and a finite
 initial-range patch. Both complete sources, exact import closures, independent
 kernel verdicts, submission receipts, and source attributions are archived in

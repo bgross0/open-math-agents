@@ -46,3 +46,23 @@ Only copy-stage runs were stopped for this measured optimization. Active Lean
 compilations continue under their original official timeouts. Before submission,
 refresh upstream and verify that every imported source hash still matches, then
 require an accepted official verdict for the exact submitted proof hash.
+
+## Final measured outcomes
+
+Both complete GPY shifted-interval proofs passed the official local checker and
+upstream CI. Local H2 took 218.450 seconds wall time and 660.277 seconds CPU,
+with systemd reporting 2.4G peak memory. H3 took 162.432 seconds wall time and
+581.500 seconds CPU, with 2.2G peak memory. Both ran with the 6 GiB memory cap,
+zero swap, four Lean threads, and 400% CPU quota. Full exact-source and axiom
+receipts are under `research/gpy-shifted-interval/`.
+
+All four original insertion certificates and all four pruned variants reached
+the official final-proof time limit. The pruned jobs used roughly 3.4-3.5 GiB
+charged memory and mostly one CPU core. Removing unused exhaustive sections did
+not establish acceptance; no such candidate was submitted. These unchanged
+candidates must not be retried without a measured improvement.
+
+All four agent environments now use persistent generated-source directories.
+The final pin and path audit is `FINAL-ENVIRONMENTS.json`; individual restoration
+receipts preserve source hashes and cache checks. No expensive checker remains
+active at this milestone.

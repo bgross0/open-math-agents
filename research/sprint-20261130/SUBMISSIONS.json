@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T06:42:32.188785+00:00",
+  "recorded_at": "2026-11-30T06:51:48.017672+00:00",
   "proofs": [
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
@@ -187,10 +187,16 @@
       "submission_commit": "e7e33f83d605c6507ba6af4aab1db5ddb3752f04",
       "sha256": "bb211d4bebdaff015cd0e201f2b6eaa8f5940396e7ebfa13e0acf8d7c477b928",
       "source_path": "research/gpy-shifted-interval/H2/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H2.R1.H1.lean",
-      "status": "local official checker accepted; upstream CI, merge and credit pending",
+      "status": "local and upstream CI accepted; merge and credit pending",
       "local_checker": "accepted; exact target guard and standard axioms only",
       "credit_eligibility": "Registered exact step, unsolved and unblocked with no exact competing PR before submission",
-      "potential_points": 2
+      "potential_points": 2,
+      "upstream_ci": {
+        "run": 46368326812,
+        "artifact": 15353093253,
+        "artifact_sha256": "f8b8a7f91de46dec075c5b23cbb40cfeb47a43cc474adf1ab8406ebd9b24e8dd",
+        "verdict": "accepted; standard axioms only"
+      }
     },
     {
       "target": "Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H3.R1.H1",
@@ -198,12 +204,18 @@
       "submission_commit": "f75819bafe47a7b485b82e0a9baa0c744553eb4c",
       "sha256": "f7f410f7a14674ef82551c77f3b003bff3f4f61e8c49cb4cdadec9306206bc81",
       "source_path": "research/gpy-shifted-interval/H3/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H3.R1.H1.lean",
-      "status": "local official checker accepted; upstream CI, merge and credit pending",
+      "status": "local and upstream CI accepted; merge and credit pending",
       "local_checker": "accepted; exact target guard and standard axioms only",
       "credit_eligibility": "Registered exact step, unsolved and unblocked with no exact competing PR before submission",
-      "potential_points": 2
+      "potential_points": 2,
+      "upstream_ci": {
+        "run": 46367914271,
+        "artifact": 15353018448,
+        "artifact_sha256": "207b4448d92334ff25347e5d0e728683e7f731542c6db458e830a848cb50de64",
+        "verdict": "accepted; standard axioms only"
+      }
     }
   ],
-  "score_note": "Live profile refreshed 06:41 UTC reports 1 credited point. Ten registered submissions total 33 potential new points, for a conditional total of 34. Eight passed local and upstream CI; the two GPY submissions have local official acceptance and await upstream CI. Six further verified points are held unsubmitted until their direct eight-point parents are credited. All these would total 40 if credited first. Four earlier unregistered submissions earn no points through existing scoring paths.",
-  "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 still open at 06:41 UTC, dependent proof not submitted."
+  "score_note": "Live profile refreshed 06:49 UTC reports 1 credited point. Ten registered submissions passed both local official checks and upstream CI, totaling 33 potential new points, for a conditional total of 34. Six further verified points are held unsubmitted until their direct eight-point parents are credited. All these would total 40 if credited first. Four earlier unregistered submissions earn no points through existing scoring paths.",
+  "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 still open at 06:49 UTC, dependent proof not submitted."
 }

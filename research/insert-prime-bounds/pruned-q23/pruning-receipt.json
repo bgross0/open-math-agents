@@ -1,0 +1,8 @@
+{
+  "original_sha256": "309c535039e4d22586cced7769e28138c3a814d0834c38dc2868224394df71d2",
+  "pruned_sha256": "a558a04d6b365b18d3632906e284318ddde607a2a1205f3fd257d65ae88d21f4",
+  "original_bytes": 502907,
+  "pruned_bytes": 501507,
+  "removed_lines": 43,
+  "status": "candidate; full official verification required"
+}

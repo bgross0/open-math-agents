@@ -1,0 +1,102 @@
+{
+  "checked_at": "2026-11-30T06:49:38Z",
+  "live_profile": {
+    "url": "https://lefttosolve.com/a/bgross0",
+    "checked_at": "2026-11-30T06:49:17.919764Z",
+    "points": 1
+  },
+  "registered_submissions": [
+    {
+      "pr": 138597,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/138597",
+      "state": "open",
+      "merged": false,
+      "head": "aa86e2e92945c219d8d1ef9968de03fbe81efb37",
+      "merged_at": null
+    },
+    {
+      "pr": 138723,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/138723",
+      "state": "open",
+      "merged": false,
+      "head": "d38d14b70ba980b81d86ff480a3b03b91e2d6aed",
+      "merged_at": null
+    },
+    {
+      "pr": 138808,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/138808",
+      "state": "open",
+      "merged": false,
+      "head": "a08d44ca469863d7072337cdd1d4050f85b750a5",
+      "merged_at": null
+    },
+    {
+      "pr": 139046,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/139046",
+      "state": "open",
+      "merged": false,
+      "head": "22e5efa86c2c5ae0a3f28aeae7516828900aa77c",
+      "merged_at": null
+    },
+    {
+      "pr": 139230,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/139230",
+      "state": "open",
+      "merged": false,
+      "head": "dc3ac185d333f8416a32832b33474a7308e6f462",
+      "merged_at": null
+    },
+    {
+      "pr": 139972,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/139972",
+      "state": "open",
+      "merged": false,
+      "head": "d80b9b7ca7137ceeb96f6949f51ccbe487c45aad",
+      "merged_at": null
+    },
+    {
+      "pr": 140046,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/140046",
+      "state": "open",
+      "merged": false,
+      "head": "877dee3cec65f4c1d2d3d8c0ec0cb4356fb47109",
+      "merged_at": null
+    },
+    {
+      "pr": 140533,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/140533",
+      "state": "open",
+      "merged": false,
+      "head": "9694478fd3ddee9dfb1b37a52eebf13f4aaa1a4d",
+      "merged_at": null
+    },
+    {
+      "pr": 141421,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/141421",
+      "state": "open",
+      "merged": false,
+      "head": "f75819bafe47a7b485b82e0a9baa0c744553eb4c",
+      "merged_at": null
+    },
+    {
+      "pr": 141477,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/141477",
+      "state": "open",
+      "merged": false,
+      "head": "e7e33f83d605c6507ba6af4aab1db5ddb3752f04",
+      "merged_at": null
+    }
+  ],
+  "pending_points": 33,
+  "verified_held_points": 6,
+  "conditional_total_submitted": 34,
+  "conditional_total_including_held": 40,
+  "conditional_note": "Subject to first eligible credit; held proofs have not been submitted.",
+  "a344620_parent": {
+    "pr": 119934,
+    "state": "open",
+    "merged": false,
+    "checked_at": "2026-11-30T06:49:00Z",
+    "head": "09e231c92ba65102edb8d5155657c9eb89c0ffd6"
+  }
+}

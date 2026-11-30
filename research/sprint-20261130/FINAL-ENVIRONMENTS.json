@@ -1,0 +1,77 @@
+{
+  "checked_at": "2026-11-30T06:51:02.226177+00:00",
+  "environments": [
+    {
+      "path": "/home/zlab/.local/share/oma/formal-conjectures-9097e2f90e66",
+      "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "lean_toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "generated_sources": {
+        "OMAReductions": {
+          "path": "/home/zlab/.local/share/oma/formal-conjectures-9097e2f90e66/OMAReductions",
+          "is_directory": true,
+          "is_symlink": false
+        },
+        "OMAStatements": {
+          "path": "/home/zlab/.local/share/oma/formal-conjectures-9097e2f90e66/OMAStatements",
+          "is_directory": true,
+          "is_symlink": false
+        }
+      }
+    },
+    {
+      "path": "/home/zlab/.local/share/oma/fc-number-theory",
+      "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "lean_toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "generated_sources": {
+        "OMAReductions": {
+          "path": "/home/zlab/.local/share/oma/fc-number-theory/OMAReductions",
+          "is_directory": true,
+          "is_symlink": false
+        },
+        "OMAStatements": {
+          "path": "/home/zlab/.local/share/oma/fc-number-theory/OMAStatements",
+          "is_directory": true,
+          "is_symlink": false
+        }
+      }
+    },
+    {
+      "path": "/home/zlab/.local/share/oma/formal-conjectures-short",
+      "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "lean_toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "generated_sources": {
+        "OMAReductions": {
+          "path": "/home/zlab/.local/share/oma/formal-conjectures-short/OMAReductions",
+          "is_directory": true,
+          "is_symlink": false
+        },
+        "OMAStatements": {
+          "path": "/home/zlab/.local/share/oma/formal-conjectures-short/OMAStatements",
+          "is_directory": true,
+          "is_symlink": false
+        }
+      }
+    },
+    {
+      "path": "/home/zlab/.local/share/oma/formal-conjectures-sprint-finite",
+      "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "lean_toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "generated_sources": {
+        "OMAReductions": {
+          "path": "/home/zlab/.local/share/oma/formal-conjectures-sprint-finite/OMAReductions",
+          "is_directory": true,
+          "is_symlink": false
+        },
+        "OMAStatements": {
+          "path": "/home/zlab/.local/share/oma/formal-conjectures-sprint-finite/OMAStatements",
+          "is_directory": true,
+          "is_symlink": false
+        }
+      }
+    }
+  ]
+}

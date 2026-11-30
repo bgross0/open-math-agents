@@ -1,0 +1,24 @@
+{
+  "target": "Green14.W_3_13.R1.H1.R1.H2.R1.H2",
+  "status": "locally-accepted-submitted-awaiting-upstream",
+  "expected_points": 1,
+  "awarded_points": 0,
+  "proof_sha256": "2e9e91a43f0749eb30c8932a4bcaaba8afefe64410c878dae36b578567636fa7",
+  "proof_bytes": 99519,
+  "head": "c61747c0bbdbfedd44e6b291bc2b2cbd383e13d2",
+  "official_check_wall": "27:27.13",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "memory_limit_bytes": 6442450944,
+  "cpu_quota": "400%",
+  "swap_limit": 0,
+  "tasks_max": 1024,
+  "at": "2026-11-30T15:24:02.085006+00:00",
+  "pr": 158909,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/158909",
+  "base": "3ba5d9b9214b29fef96ddd4a9604abe7dacc4cb7",
+  "lease_released": true
+}

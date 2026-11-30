@@ -1,0 +1,27 @@
+private theorem coloring_false (closed : Closed seed158) (c : Nat → Bool)
+    (hf : ∀ x y z, x<158 → y<158 → z<158 → c x=true → c y=true → c z=true → x+z=2*y → x=z)
+    (hh : ∀ a d, 0<d → a+12*d<158 → ∃ i : Fin 13, c (a+i.val*d)=true)
+    (hc : c 78 = true) (h80 : c 80 = false) : False := by
+  let red (x : Nat) : Prop := x < 158 ∧ c x = true
+  have bound (x : Nat) (hx : red x) : x ≤ 157 := by exact Nat.le_of_lt_succ hx.1
+  have center : red 78 := ⟨by decide, hc⟩
+  have nt : NoTriple red := by
+    intro a d hd h0 h1 h2
+    have e := hf a (a+d) (a+2*d) h0.1 h1.1 h2.1 h0.2 h1.2 h2.2 (by omega)
+    omega
+  have meets : WindowMeets 158 red := by
+    intro a d hd hb
+    obtain ⟨i, hi⟩ := hh a d hd hb
+    have hile : i.val ≤ 12 := by omega
+    have hmul := Nat.mul_le_mul_right d hile
+    exact ⟨i.val, hile, by constructor; omega; exact hi⟩
+  have marked : seed158.1.1 = mark 78 := by decide +kernel
+  have mask : ∀ i : Fin 158, i.val ≠ 80 → seed158.1.2.testBit (5*i.val) = true := by decide +kernel
+  apply closed red (fun x hx => Nat.le_trans (bound x hx) (by decide)) nt (windowHits (by decide) meets)
+  · rw [marked]; exact mark_good nt center (by decide)
+  · intro x hx
+    apply mask ⟨x, hx.1⟩
+    intro e
+    have h := hx.2
+    rw [e, h80] at h
+    cases h

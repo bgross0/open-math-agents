@@ -1,0 +1,20 @@
+NumberRestrictedStarts.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+type checking took 1.57s
+cumulative profiling times:
+	attribute application 0.0251ms
+	elaboration 15.2ms
+	fix level params 0.0384ms
+	instantiate metavars 0.0882ms
+	linting 23.3ms
+	module linting 0.00148ms
+	overlappingInstancesLinter 1.1ms
+	parsing 0.976ms
+	process pre-definitions 0.426ms
+	share common exprs 0.186ms
+	tactic execution 1.1ms
+	tacticAnalysis 3.97ms
+	type checking 1.61s
+	typeclass inference 5.65ms
+wall=10.23 user=7.09 system=3.17 maxRSS_KiB=7296964

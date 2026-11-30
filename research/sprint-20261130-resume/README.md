@@ -10,3 +10,5 @@ Six direct consequences of the independently kernel-verified Shiu prime-run theo
 The accepted two-point Pintz primitive-mean proof remains held. Its direct eight-point parent was still uncredited at the fresh 12:31 check; submitting the child first could suppress direct-parent credit under the official ledger rules. All existing proof/certificate archives and persistent Lean caches remain unchanged.
 
 Receipts are read-only API/search responses. No new credited points are claimed.
+
+The follow-up exact child `oeis-a374613.R1.H1` was also desk-rejected as `reported_solved_elsewhere`. Its parent remains independently owned by root; no child proof/check/submission was attempted.

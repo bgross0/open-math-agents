@@ -1,0 +1,26 @@
+[
+  {
+    "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3.H1.R3.H4.lean",
+    "sha256": "025c1e6afc48d84e45ba98120fd291dfb9ecfd82940a11ea5a58fa7bc54e5cd6"
+  },
+  {
+    "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3.H1.R3.lean",
+    "sha256": "07ec7bd641febf147503d9d2b1c1adba13252af84ab5440644b2e30b7372fa00"
+  },
+  {
+    "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3.lean",
+    "sha256": "670a896ab0d6e6ff3a31a2c7569d73f13adf9937c1aa6da36640e271a012f466"
+  },
+  {
+    "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.lean",
+    "sha256": "6976abc847d992b868eb04c6ec08f8b6918b1959843fa3ba1c9fd1a548ed23ef"
+  },
+  {
+    "file": "reductions/Erdos1052.erdos_1052.R1.H2.R1.lean",
+    "sha256": "7c7d824d3e16d1aabfba8378f1c9ad49c91321e5cdfcf2f92221226ff99aac9a"
+  },
+  {
+    "file": "reductions/Erdos1052.erdos_1052.R1.lean",
+    "sha256": "d32512613466869404a92c13482c3df7e30637e52f843218c38d5f8631c901d0"
+  }
+]

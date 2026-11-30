@@ -1,0 +1,23 @@
+{
+  "restored_at": "2026-11-30T05:59:14Z",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "generated_sources": [
+    {
+      "library": "OMAReductions",
+      "prior_ram_target": "/dev/shm/oma-root-generated-20261130/OMAReductions",
+      "persistent_path": "/home/zlab/.local/share/oma/formal-conjectures-9097e2f90e66/OMAReductions",
+      "original_backup_preserved": "/home/zlab/.local/share/oma/formal-conjectures-9097e2f90e66/OMAReductions.disk-backup-20261130",
+      "verified_source_count": 6330
+    },
+    {
+      "library": "OMAStatements",
+      "prior_ram_target": "/dev/shm/oma-root-generated-20261130/OMAStatements",
+      "persistent_path": "/home/zlab/.local/share/oma/formal-conjectures-9097e2f90e66/OMAStatements",
+      "original_backup_preserved": "/home/zlab/.local/share/oma/formal-conjectures-9097e2f90e66/OMAStatements.disk-backup-20261130",
+      "verified_source_count": 0
+    }
+  ],
+  "cache_note": "Existing persistent .lake/build and .lake/packages untouched; every copied generated source hash matched"
+}

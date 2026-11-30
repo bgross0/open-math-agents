@@ -1,0 +1,10 @@
+{
+  "source_sha256": "309c535039e4d22586cced7769e28138c3a814d0834c38dc2868224394df71d2",
+  "started_at": "2026-11-30T05:24:30Z",
+  "final_proof_started_at": "2026-11-30T05:26:50Z",
+  "final_proof_timeout_seconds": 1800,
+  "verdict": "rejected: timeout over 30 minutes",
+  "observed_cgroup_peak_bytes": 6282690560,
+  "peak_note": "Last observed cgroup peak before scope removal, not final measurement",
+  "submitted": false
+}

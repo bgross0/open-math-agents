@@ -33,12 +33,14 @@ having enough memory. Use the default task limit or a cap of at least 1024;
 CPUQuota continues to bound CPU consumption. These were environment failures,
 not proof changes. The same H3 source then passed the unmodified checker.
 
-For this sprint the root checkout's generated source directories point to
-`/dev/shm/oma-root-generated-20261130/{OMAReductions,OMAStatements}`. Original
-source directories were renamed with `.disk-backup-20261130`; `.lake/build` and
-`.lake/packages` remain persistent and untouched. After a reboot, recreate the
-empty RAM directories before checking, or restore the original source directory
-names after moving aside the symlinks. The official checker repopulates sources.
+The root checkout temporarily used generated source directories under
+`/dev/shm/oma-root-generated-20261130`. At 05:59 UTC, after the original q23 check
+terminated, both generated-source symlinks were replaced with durable on-disk
+directories. All 6,330 copied reduction-source hashes matched; the statements
+directory was empty. Original `.disk-backup-20261130` directories were preserved.
+The existing `.lake/build` and `.lake/packages` caches remain untouched. The
+environment no longer depends on RAM directories surviving a reboot. See
+`PERSISTENT-ENVIRONMENT.json` for pins, paths, and copy counts.
 
 Only copy-stage runs were stopped for this measured optimization. Active Lean
 compilations continue under their original official timeouts. Before submission,

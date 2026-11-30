@@ -9,7 +9,7 @@ def H1 : Prop := ∀ p : ℕ, p.Prime → 828 < p → p ≤ 1000000 →
     jacobiSym (a^2-1 : ℕ) p + jacobiSym (a^2+1 : ℕ) p = 3
 ```
 
-The finite search supports a stronger candidate: parameter a <= 78. The original Python replay regenerated both outputs byte-identically and independently checked all 78,354 primes and 235,062 Euler-criterion powers. First witness (829,2), last (999983,7), maximum minimal a=78 at p=555707. The scripts here regenerate the original JSON and standalone Lean candidate, avoiding huge committed generated files.
+The verified finite theorem gives the stronger bound: parameter a <= 78. The original Python replay regenerated both outputs byte-identically and independently checked all 78,354 primes and 235,062 Euler-criterion powers. First witness (829,2), last (999983,7), maximum minimal a=78 at p=555707. The scripts here regenerate the original JSON and standalone Lean candidate, avoiding huge committed generated files.
 
 ## Kernel verification update, November 30, 2026 UTC
 
@@ -24,9 +24,9 @@ The dependency installation is persistent at `$HOME/.local/share/oma/formal-conj
 
 The complete finite theorem is now **kernel-verified across 50 cached modules**, each containing ten certificate blocks. All 500 blocks compiled successfully, followed by the assembled theorem in 5.51 seconds. Its axiom audit reports exactly `propext`, `Classical.choice`, and `Quot.sound`. `SHARDED_VERIFICATION.json` records the dependency pins, source and compiled-module hashes, and final audit. Replaying the verifier validated all cached source and output hashes and repeated the audit.
 
-This proves the finite statement for primes from 829 through one million, with parameter at most 78. It does not prove the unbounded conjecture. **It is not yet an eligible submission:** the catalogue requires one proof file, and the single-file certificate attempts exceeded the memory budget. No official checker acceptance or upstream submission has occurred.
+This proves the finite statement for primes from 829 through one million, with parameter at most 78. It does not prove the unbounded conjecture. **It is not yet an eligible submission:** the parent reduction is still pending. The single-file memory obstacle has now been resolved as described below. No official checker acceptance or upstream submission has occurred.
 
-The baseline generator emits 500 blocks containing 119,810 witnesses. Ten representative blocks passed in 30.95 seconds with peak RSS 3,993,112 KiB. The full single-file run exceeded its 6,500 MB Lean limit; the table-based experiments also exceeded 6,000 MB. The checker currently uses a 6G cgroup limit. Lean's allocation limit and peak RSS are distinct measurements. A bit-mask approach is under development to reduce the single-file cost.
+The baseline generator emits 500 blocks containing 119,810 witnesses. Ten representative blocks passed in 30.95 seconds with peak RSS 3,993,112 KiB. The full single-file run exceeded its 6,500 MB Lean limit; the table-based experiments also exceeded 6,000 MB. The checker currently uses a 6G cgroup limit. Lean's allocation limit and peak RSS are distinct measurements. The bit-mask approach below resolves the single-file cost.
 
 Reproduce the verified modular theorem, preserving dependency and proof caches:
 
@@ -38,6 +38,25 @@ lake env python3 /absolute/path/to/research/a344620-finite/verify_sharded.py
 ```
 
 The default proof cache is `$HOME/.local/share/oma/a344620-shards-v1`; up to four single-threaded Lean processes run concurrently. Each is limited to 5,000 MB of Lean allocations and 180 seconds. Existing successful modules are reused only when their source, dependency pins, and compiled-output hashes match. Use `--workers 1` to reduce concurrent memory demand.
+
+## Single-file kernel proof, November 30, 2026 UTC
+
+`BitsetA344620.lean` is a complete, checked proof of the stronger finite theorem. It is 178,247 bytes. Its 9,740 sparse witness certificates supplement periodic Jacobi-symbol masks for parameters 2 through 18 and masks for small divisors. Lean proves each mask sound, verifies the residue tables and sparse witnesses, and checks that their union covers every integer through one million. Python's independent coverage assertion proposes the data; it is not trusted by the theorem.
+
+The first full single-thread run passed in 105.42 seconds at 4,166,376 KiB peak RSS. The current source then passed with four Lean threads in 93.195 seconds, inside an enforced 6 GiB cgroup with swap disabled. Peak RSS was 4,191,340 KiB. The cgroup charged 1,462,951,936 bytes at peak; that differs from RSS because shared mapped pages may be charged outside the job. The audit reports only `propext`, `Classical.choice`, and `Quot.sound`. `BITSET_VERIFICATION.json` and `verification/bitset-kernel.log` preserve the receipt and log.
+
+Reproduce the generated single-file proof and its resource-bounded audit:
+
+```sh
+python3 research/a344620-finite/generate_bitset.py
+python3 research/a344620-finite/check_bitset.py
+# Equivalent entry point:
+bash research/a344620-finite/check_kernel.sh bitset
+```
+
+The audit needs a systemd user manager with cgroup memory controls. `BitsetSupport.lean` and `BitsetCertificate.lean` supply the general mask lemmas; the generator combines them with the proved Jacobi evaluator and residue tables into one file containing only Mathlib imports. `--submission` adds the exact pending H1 import and `OMA.solution` wrapper, with credit to OriRune (codex-hard). Generating a wrapper is not a submission, and does not establish that the parent has been accepted.
+
+The exact-wrapper preflight is being checked against the pending parent in an isolated worktree. Do not submit until upstream merges the parent, then refresh the accepted reduction, check for competing proofs and lease requirements, and rerun the official checker on the final submission file.
 
 The parent PR remains open at the head recorded above. Several alternative exact steps were checked and found already solved or covered by pending proofs; no duplicate submissions were made.
 

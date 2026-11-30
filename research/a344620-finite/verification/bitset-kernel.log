@@ -1,0 +1,34 @@
+Running as unit: oma-a344620-bitset-2636438.service; invocation ID: adac8256e7404e8294ecf06d0e2f6688
+cgroup.memory.max=6442450944
+cgroup.memory.swap.max=0
+'A344620Bits.finite_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Command being timed: "timeout --kill-after=10s 1800 /home/zlab/.elan/bin/lake env lean -j 4 /home/zlab/.local/share/oma/a344620-bitset-v1/BitsetAudit.lean"
+	User time (seconds): 100.84
+	System time (seconds): 4.17
+	Percent of CPU this job got: 112%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:33.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4191340
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 414621
+	Voluntary context switches: 134613
+	Involuntary context switches: 10569
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+cgroup.memory.peak=1462951936
+cgroup.memory.swap.peak=0
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 1min 33.160s
+             CPU time consumed: 1min 45.062s
+                   Memory peak: 1.3G (swap: 0B)

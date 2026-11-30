@@ -2,6 +2,7 @@ witnesses.json
 FiniteA344620.lean
 KernelA344620.lean
 BenchmarkA344620.lean
+FastSupport.lean
 __pycache__/
 *.olean
 *.ilean

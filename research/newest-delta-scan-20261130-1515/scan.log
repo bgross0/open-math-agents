@@ -1,0 +1,76 @@
+candidates 37 fresh open steps 6
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R1.H2 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R3.H1.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H2.R3.H2.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R2.H1.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H2.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H1.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H3.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H1.R2.H1.R1.H2.R1.H3.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H2.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H2.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H2.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H3.R1.H1.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H2.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H1.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H2.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H1.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R1.H1.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R1.H2.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H2.R1.H2 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H1.R1.H2 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H2.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H1.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H1.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H1.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H2.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H2 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H2.R3.H3.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H2.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R1.H1.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R2.H3.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R2.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+1 alpha Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R1.H3.R3.H1 SOURCE Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1 BODY ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) →
+    (1 + p ^ e).factorization 2 = 1
+1 alpha RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H4.R1.H2.R1.H4 SOURCE RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H2.R1.H3.R1.H4 BODY ∀ a : Nat → Bool,
+    (∀ cl ∈ baseF, cl.1 &&& cl.2 = 0 ∧ ∃ v, (cl.1.testBit v = true ∧ a v = true) ∨ (cl.2.testBit v = true ∧ a v = false)) →
+    ¬ ∀ cl ∈ cube4, cl.1 &&& cl.2 = 0 ∧ ∃ v, (cl.1.testBit v = true ∧ a v = true) ∨ (cl.2.testBit v = true ∧ a v = false)
+1 alpha RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H2.R1.H2.R1.H4 SOURCE RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H2.R1.H3.R1.H4 BODY ∀ a : Nat → Bool,
+    (∀ cl ∈ baseF, cl.1 &&& cl.2 = 0 ∧ ∃ v, (cl.1.testBit v = true ∧ a v = true) ∨ (cl.2.testBit v = true ∧ a v = false)) →
+    ¬ ∀ cl ∈ cube4, cl.1 &&& cl.2 = 0 ∧ ∃ v, (cl.1.testBit v = true ∧ a v = true) ∨ (cl.2.testBit v = true ∧ a v = false)
+FRESH 1 Erdos1135.erdos_1135.R2.H1.R1.H1.R1.H1.R1.H2.R1.H1 let T := fun n : ℕ => if n % 2 = 0 then n / 2 else (3 * n + 1) / 2
+  ∀ n : ℕ, 2048 < n → n % 16384 ∈ ([7259, 15451] : List ℕ) → ∃ k : ℕ, T^[k] n < n
+FRESH 1 Erdos1135.erdos_1135.R2.H1.R1.H1.R1.H1.R1.H2.R1.H2 let T := fun n : ℕ => if n % 2 = 0 then n / 2 else (3 * n + 1) / 2
+  ∀ n : ℕ, 2048 < n → n % 16384 ∈ ([3675, 5723, 6747, 7771, 11867, 13915, 14939, 15963] : List ℕ) → ∃ k : ℕ, T^[k] n < n
+FRESH 1 Erdos1135.erdos_1135.R2.H1.R1.H1.R1.H1.R1.H2.R1.H3 let T := fun n : ℕ => if n % 2 = 0 then n / 2 else (3 * n + 1) / 2
+  ∀ n : ℕ, 2048 < n → n % 16384 ∈ ([2907, 4955, 5979, 7003, 11099, 13147, 14171, 15195] : List ℕ) → ∃ k : ℕ, T^[k] n < n
+FRESH 1 Erdos1135.erdos_1135.R2.H1.R1.H1.R1.H1.R1.H2.R1.H4 let T := fun n : ℕ => if n % 2 = 0 then n / 2 else (3 * n + 1) / 2
+  ∀ n : ℕ, 2048 < n → n % 8 = 3 → n % 16384 ∈ ([91, 603, 859, 1115, 1627, 1883, 2139, 2651, 3163, 3931, 4187, 4699, 5211, 6235, 8027, 8283, 8795, 9051, 9307, 9819, 10075, 10331, 10843, 11355, 12123, 12379, 12891, 13403, 14427, 16219] : List ℕ) → ∃ k : ℕ, T^[k] n < n
+FRESH 14 oeis-a351494.R1.H1 ∀ n : ℕ, 1 ≤ n → ¬ IsSquare (n + 1) →
+    ∀ x : ℚ, (n : ℚ) * x ^ 2 + 2 * x - 1 ≠ 0
+FRESH 14 oeis-a351494.R1.H2 ∀ n : ℕ, 1 ≤ n →
+    (∀ x : ℚ, (n : ℚ) * x ^ 2 + 2 * x - 1 ≠ 0) →
+    (∀ d : ℕ, d.Prime → ∃ k : ℕ, 0 < k ∧
+      ¬ d ∣ n * k + 1 ∧ ¬ d ∣ n * k ^ 2 + 2 * k - 1) →
+    ∃ k : ℕ, 0 < k ∧ (n * k + 1).Prime ∧ (n * k ^ 2 + 2 * k - 1).Prime

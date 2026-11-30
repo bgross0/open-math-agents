@@ -1653,6 +1653,7 @@ private theorem coloring_false (closed : Closed seed158) (c : Nat → Bool)
   · intro x hx
     apply mask ⟨x, hx.1⟩
     intro e
+    change x = 80 at e
     have h := hx.2
     rw [e, h80] at h
     cases h

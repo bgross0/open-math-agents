@@ -1,0 +1,18 @@
+{
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "packages_symlink": "/home/zlab/.local/share/oma/formal-conjectures-9097e2f90e66/.lake/packages",
+  "generated_source_dirs": {
+    "OMAReductions": {
+      "symlink": false,
+      "files": 13116
+    },
+    "OMAStatements": {
+      "symlink": false,
+      "files": 23427
+    }
+  },
+  "private_build_present": true,
+  "source_sha256": "6f10e66cd6668a3f2323488366280d52c989cbe76a58987d0f8ef400ffe7cab9"
+}

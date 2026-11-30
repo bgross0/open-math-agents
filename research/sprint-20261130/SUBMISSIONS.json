@@ -204,6 +204,6 @@
       "potential_points": 2
     }
   ],
-  "score_note": "Live profile refreshed 06:42 UTC reports 1 credited point. Ten registered submissions total 33 potential new points, for a conditional total of 34. Eight passed local and upstream CI; the two GPY submissions have local official acceptance and await upstream CI. Six further verified points are held unsubmitted until their direct eight-point parents are credited. All these would total 40 if credited first. Four earlier unregistered submissions earn no points through existing scoring paths.",
-  "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 still open at 06:43 UTC, dependent proof not submitted."
+  "score_note": "Live profile refreshed 06:41 UTC reports 1 credited point. Ten registered submissions total 33 potential new points, for a conditional total of 34. Eight passed local and upstream CI; the two GPY submissions have local official acceptance and await upstream CI. Six further verified points are held unsubmitted until their direct eight-point parents are credited. All these would total 40 if credited first. Four earlier unregistered submissions earn no points through existing scoring paths.",
+  "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 still open at 06:41 UTC, dependent proof not submitted."
 }

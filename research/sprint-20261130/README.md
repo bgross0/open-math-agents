@@ -1,14 +1,18 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 06:16 UTC, eight registered steps have passed both the unmodified local
-checker and independently inspected upstream CI. Five one-point submissions are
+As of 06:43 UTC, ten registered steps have passed the unmodified local checker.
+Eight have also passed independently inspected upstream CI; the two new GPY
+submissions await CI. Five one-point submissions are
 E101 pattern capture (PR138597), E1052 sparse cardinality (PR138723), and the
 three dyadic residue bounds (PR138808, PR139046, PR139230). Three eight-point
 submissions are E997 prime surplus (PR139972), E427 Shiu surplus (PR140046), and
-E5 Pintz Bombieri-Vinogradov (PR140533). Merge and credit remain pending. The live
-profile last checked at 06:12 UTC still shows one credited point. These submissions
-total 29 pending points, for a conditional total of 30 if credited first.
+E5 Pintz Bombieri-Vinogradov (PR140533). Two two-point GPY shifted-interval
+distribution proofs are PR141421 and PR141477. Merge and credit remain pending.
+The live profile last checked at 06:41 UTC still shows one credited point.
+These submissions total 33 pending points, for a conditional total of 34 if
+credited first. Another six verified points are held for parent-credit sequencing;
+the total would be 40 if those are subsequently submitted and credited too.
 
 Four earlier proofs passed the same checker and upstream CI but are excluded
 from scoring by the registration cap described below:
@@ -51,7 +55,7 @@ is only a search aid: identical unqualified symbols can denote different definit
 
 The proposed Erdős 142 counterexample target is not a submission route: reduction-step
 disproofs are currently disabled by the official tooling. Its hypothetical 11 points are
-withdrawn from forecasts. The A344620 parent remains unmerged as of 06:16 UTC.
+withdrawn from forecasts. The A344620 parent remains unmerged as of 06:41 UTC.
 
 ## Registered pattern-capture child
 
@@ -70,9 +74,10 @@ See e101-pattern-capture-receipt.json and the local verdict for exact hashes.
 The sparse-cardinality source and receipts are archived in
 `research/number-theory-sprint-20261130/`. The three dyadic sources and receipts
 are in `research/a344620-finite/sprint-20261130/dyadic/`. All are integrated on
-`sprint/fixed-support-20261130` and pushed. Original general and q23 insertion certificates hit the official time limit.
-Pruned candidates remove unrelated exhaustive searches and require fresh official
-checks. The four-point E997 child is fully checked and archived, but its submission
+`sprint/fixed-support-20261130` and pushed. All four original insertion certificates
+hit the official time limit. Pruned general, q31, and q47 candidates also hit that
+limit; the pruned q23 check remains active. No insertion-certificate acceptance or
+points are claimed. The four-point E997 child is fully checked and archived, but its submission
 is held until the direct eight-point parent is credited; earlier child-induced
 closure would suppress the parent award.
 
@@ -83,8 +88,12 @@ The two-point Pintz primitive-character mean is kernel accepted with the same
 three standard axioms and archived in `research/pintz-primitive-mean/`. Submission
 is held until the direct eight-point Pintz parent receives credit. Together with
 the four-point E997 child, six verified points remain unsubmitted and are excluded
-from the 29 pending points above.
+from the 33 pending points above.
 
-The GPY dyadic PNT helper and uniform modulus cutoff are separately kernel checked
-auxiliary lemmas. The shifted-interval BV catalogue proof is still in development;
-these helpers alone are not catalogue solutions.
+The GPY shifted-interval BV proof is now accepted by the official local checker
+for both exact catalogue targets. It combines the accepted analytic BV prefix,
+the credited PNT kit, new uniform endpoint and centering bounds, and a finite
+initial-range patch. Both complete sources, exact import closures, independent
+kernel verdicts, submission receipts, and source attributions are archived in
+`research/gpy-shifted-interval/`. The separately verified uniform cutoff and PNT
+helpers remain reusable auxiliary lemmas.

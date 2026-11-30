@@ -1,7 +1,14 @@
-# Resumed sprint eligibility audit, 2026-11-30 12:30 UTC onward
+# Resumed sprint, 2026-11-30
 
-Pinned upstream: `62eca09b3c43b6915c7e87bc660b9fc18c3874b3`.
-No new proofs or submissions were made by this workstream in this audit.
+As of 13:51 UTC, the eight-point Merikoski zero-limit-point proof is locally accepted and upstream-CI accepted in [PR154416](https://github.com/lefttosolve2/open-math-agents/pull/154416). The cumulative workstream has eleven registered submissions worth 41 pending points; the profile still showed one awarded point at 13:40 UTC. Six additional verified points remain held pending parent credit. See `ROOT-STATUS.json` and `../sprint-20261130/SUBMISSIONS.json` for the evidence ledger.
+
+The q23, q31, and q47 insertion cases are now specialized to their guaranteed singleton prefix. The numerical certificates require four, 272, and zero original branches respectively, compared with 1168 in the original general certificate. The exact proofs are undergoing the unmodified official checker, including dependency rebuilds required by updated upstream library options. They are not counted as submissions or points yet.
+
+A374613 was kernel checked but excluded because the exact result was already known in the literature. The adjacent paired insertion scout found useful numerical checks, but its convenient descendant is unregistered; no submission was made. The latest comparison of 21 newly merged E1052 proofs against 5366 registered steps found no additional reuse candidate.
+
+## Initial short-target eligibility audit
+
+The following records describe the earlier short-target audit, not the later Merikoski submission or insertion work. Its immutable upstream snapshot was `62eca09b3c43b6915c7e87bc660b9fc18c3874b3`. No new proofs or submissions resulted from that audit.
 
 The newly merged reduction scan identified 679 short H bodies among 1006 new reduction files. Live registry and exact pending-file checks ruled out the simple E101/E142 geometry/cardinality leaves, Green69 k≤2, small graph specializations, powers-of-two subset sums, Sumner stars, and E100 Guth–Katz energy descendants: existing proofs, credible pending proofs, or missing registration. Root-tree `solved=false` snapshots are insufficient: exact APIs sometimes already include a solution.
 
@@ -11,7 +18,7 @@ The accepted two-point Pintz primitive-mean proof remains held. Its direct eight
 
 Receipts are read-only API/search responses. No new credited points are claimed.
 
-The follow-up exact child `oeis-a374613.R1.H1` was also desk-rejected as `reported_solved_elsewhere`. Its parent remains independently owned by root; no child proof/check/submission was attempted.
+The follow-up exact child `oeis-a374613.R1.H1` was also desk-rejected as `reported_solved_elsewhere`. Its parent was subsequently kernel checked by root and excluded as a known Shiu corollary; no child proof/check/submission was attempted.
 
 Five bounded automatic-assignment attempts found no tractable eligible task. `kind=known&level=warmup`, `kind=warmup`, and known Algebra returned `nothing_matches`. Unrestricted known assigned a rational-modularity BSD leaf requiring unavailable deep theory; released `missing_lemma`. Known Combinatorics assigned the full countable Seymour self-minor conjecture; released `too_hard`. Both acquired leases were explicitly released successfully.
 

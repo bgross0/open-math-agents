@@ -24,7 +24,7 @@ The dependency installation is persistent at `$HOME/.local/share/oma/formal-conj
 
 The complete finite theorem is now **kernel-verified across 50 cached modules**, each containing ten certificate blocks. All 500 blocks compiled successfully, followed by the assembled theorem in 5.51 seconds. Its axiom audit reports exactly `propext`, `Classical.choice`, and `Quot.sound`. `SHARDED_VERIFICATION.json` records the dependency pins, source and compiled-module hashes, and final audit. Replaying the verifier validated all cached source and output hashes and repeated the audit.
 
-This proves the finite statement for primes from 829 through one million, with parameter at most 78. It does not prove the unbounded conjecture. **It is not yet an eligible submission:** the parent reduction is still pending. The single-file memory obstacle has now been resolved as described below. No official checker acceptance or upstream submission has occurred.
+This proves the finite statement for primes from 829 through one million, with parameter at most 78. It does not prove the unbounded conjecture. **It is not yet an eligible submission:** the parent reduction is still pending. The single-file memory obstacle has now been resolved as described below. The official local conditional preflight is recorded below; no upstream submission has occurred.
 
 The baseline generator emits 500 blocks containing 119,810 witnesses. Ten representative blocks passed in 30.95 seconds with peak RSS 3,993,112 KiB. The full single-file run exceeded its 6,500 MB Lean limit; the table-based experiments also exceeded 6,000 MB. The checker currently uses a 6G cgroup limit. Lean's allocation limit and peak RSS are distinct measurements. The bit-mask approach below resolves the single-file cost.
 

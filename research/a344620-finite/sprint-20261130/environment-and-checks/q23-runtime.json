@@ -1,0 +1,22 @@
+{
+  "source_sha256": "a558a04d6b365b18d3632906e284318ddde607a2a1205f3fd257d65ae88d21f4",
+  "source_bytes": 501507,
+  "source": "/home/zlab/GitHub/oma-pruned-insertion23/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1.R1.H1.lean",
+  "checker_clone": "/home/zlab/GitHub/oma-pruned-insertion23",
+  "verdict": "rejected",
+  "reason": "timeout: over 30 minutes",
+  "start_utc": "2026-11-30T06:18:34Z",
+  "end_utc": "2026-11-30T06:48:47Z",
+  "full_checker_wall_seconds": 1812.558,
+  "cpu_seconds": 1888.215,
+  "peak_memory_systemd": "3.4G",
+  "limits": {
+    "MemoryMax": "10G",
+    "MemorySwapMax": 0,
+    "CPUQuota": "400%",
+    "TasksMax": 1024,
+    "LEAN_NUM_THREADS": 4,
+    "outer_timeout": null
+  },
+  "no_submission": true
+}

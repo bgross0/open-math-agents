@@ -1,0 +1,2 @@
+2026-11-30T00:18:34-06:00 zlab systemd[3578]: Started oma-finite-pruned-q23.scope - [systemd-run] /usr/bin/bash -c "ulimit -c 0; export PATH=\"\$HOME/.elan/bin:\$PATH\"; export LEAN_NUM_THREADS=4; export OMA_FC=/home/zlab/.local/share/oma/formal-conjectures-sprint-finite; tools/check.sh proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1.R1.H1.lean .oma/finite-verdict.json".
+2026-11-30T00:48:47-06:00 zlab systemd[3578]: oma-finite-pruned-q23.scope: Consumed 31min 28.215s CPU time over 30min 12.558s wall clock time, 3.4G memory peak.

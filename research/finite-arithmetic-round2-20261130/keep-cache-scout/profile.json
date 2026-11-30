@@ -1,0 +1,46 @@
+{
+  "branches": 1168,
+  "seconds": 45.26861742103938,
+  "distinct_keys": 245294,
+  "distinct_branch_keys": 727847,
+  "raw_queries": 3079550,
+  "cache_choices": [
+    {
+      "entries": 128,
+      "distinct_branch_coverage": 0.01148867825243492,
+      "raw_coverage": 0.008599633063272232,
+      "true_entries": 3,
+      "json_bytes": 2578
+    },
+    {
+      "entries": 512,
+      "distinct_branch_coverage": 0.035433271003383955,
+      "raw_coverage": 0.030800928707116298,
+      "true_entries": 43,
+      "json_bytes": 10052
+    },
+    {
+      "entries": 1024,
+      "distinct_branch_coverage": 0.060204960657940475,
+      "raw_coverage": 0.05599421993473072,
+      "true_entries": 89,
+      "json_bytes": 19921
+    },
+    {
+      "entries": 2048,
+      "distinct_branch_coverage": 0.1003809866634059,
+      "raw_coverage": 0.09824195093438977,
+      "true_entries": 156,
+      "json_bytes": 39531
+    },
+    {
+      "entries": 4096,
+      "distinct_branch_coverage": 0.16273062882721231,
+      "raw_coverage": 0.16875322693250638,
+      "true_entries": 324,
+      "json_bytes": 78897
+    }
+  ],
+  "limitation": "Independent Python replay and guessed cross-call sharing are not Lean kernel timings. Counts cover only uncached successor-generation keepLit calls, not pathMassF internal keepF calls.",
+  "source_sha256": "8de907e5b8eb668e9dd1226a293fa9e51719464d9162107412090a227d31a95d"
+}

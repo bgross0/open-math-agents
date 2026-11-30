@@ -1,0 +1,6 @@
+Running as unit: oma-short-pruned47.service; invocation ID: c53e9287b3b2467883cfd35dd5a172a6
+          Finished with result: exit-code
+Main processes terminated with: code=exited, status=1/FAILURE
+               Service runtime: 30min 13.565s
+             CPU time consumed: 31min 36.571s
+                   Memory peak: 3.5G (swap: 0B)

@@ -1,0 +1,1 @@
+The exact pruned q47 source was rejected by the unchanged official checker: timeout over 30 minutes on 2026-11-30 around 06:29 UTC. No kernel acceptance is claimed. The empty diagnostic log does not establish a source error. The 43-line pruning preserves the active certificate and final adapter. The source is archived for later performance research; it was not submitted.

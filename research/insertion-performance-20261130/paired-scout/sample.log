@@ -1,0 +1,54 @@
+Running as unit: oma-root-pair-sample.service; invocation ID: 102d08faeeb74c8084a2e04b703db3a8
+RootPairSample.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+type checking took 3.88s
+type checking took 2.04s
+type checking took 2.79s
+type checking took 1.93s
+type checking took 1.34s
+type checking took 1.01s
+type checking took 2.96s
+type checking took 2.4s
+type checking took 2.2s
+type checking took 2.05s
+type checking took 2.83s
+type checking took 1.93s
+type checking took 3.48s
+type checking took 4.65s
+type checking took 3.53s
+type checking took 4.3s
+type checking took 4.12s
+type checking took 3.56s
+type checking took 1.82s
+type checking took 2.82s
+type checking took 2.5s
+type checking took 3.85s
+type checking took 5.06s
+type checking took 1.25s
+type checking took 2.64s
+type checking took 1.8s
+type checking took 2.38s
+type checking took 2.63s
+type checking took 3.24s
+type checking took 2.13s
+cumulative profiling times:
+	attribute application 0.409ms
+	elaboration 163ms
+	fix level params 0.559ms
+	instantiate metavars 1.18ms
+	linting 217ms
+	module linting 0.00131ms
+	overlappingInstancesLinter 9.73ms
+	parsing 13.5ms
+	process pre-definitions 8.27ms
+	share common exprs 2.64ms
+	tactic execution 17.1ms
+	tacticAnalysis 39ms
+	type checking 83.1s
+	typeclass inference 81.1ms
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 1min 40.135s
+             CPU time consumed: 1min 37.610s
+                   Memory peak: 1.1G (swap: 0B)

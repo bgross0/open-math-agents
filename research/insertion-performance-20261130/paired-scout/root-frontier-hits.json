@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 42.35117670102045,
+  "removed_edges": [],
+  "original_all": 1168,
+  "actual_all": 1168,
+  "original_paired": 890,
+  "actual_paired": 890,
+  "original_single": 272,
+  "actual_single": 272,
+  "warning": "Untrusted Python replay; any modified Lean proof still requires full official verification."
+}

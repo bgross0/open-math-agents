@@ -35,5 +35,17 @@
     }
   ],
   "score": 0,
-  "disposition": "Do not submit: relevant small descendant target has empty created_at and is unregistered. Registered paired general case still requires the large 127 subtree."
+  "disposition": "Do not submit: relevant small descendant target has empty created_at and is unregistered. Registered paired general case still requires the large 127 subtree.",
+  "uniform_sample": {
+    "size": 30,
+    "population": 890,
+    "random_seed": 20261130,
+    "result": "success",
+    "kernel_seconds": 83.1,
+    "wall_seconds": 100.135,
+    "cpu_seconds": 97.61,
+    "memory_peak": "1.1G",
+    "estimated_890_kernel_seconds": 2465.3,
+    "decision": "No full paired retry: estimated kernel time alone exceeds the official 1800-second limit."
+  }
 }

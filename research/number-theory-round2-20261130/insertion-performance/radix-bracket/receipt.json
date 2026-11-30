@@ -1,0 +1,24 @@
+{
+  "baseline256": {
+    "kernel_sample": 83.1,
+    "wall_sample": 100.135
+  },
+  "radix16": {
+    "prefix_wall": 94.98,
+    "kernel_sample": 71.8,
+    "wall_sample": 80.66
+  },
+  "radix4": {
+    "prefix_wall": 154.43,
+    "kernel_sample": 88.3,
+    "wall_sample": 98.03
+  },
+  "radix64": {
+    "prefix_wall": 109.87,
+    "kernel_sample": 82.2,
+    "wall_sample": 92.25
+  },
+  "all_exit_codes": 0,
+  "same_sample_branches": 30,
+  "decision": "Stop optimization. Best radix16 still projects above30minutes for890branches; no full retry."
+}

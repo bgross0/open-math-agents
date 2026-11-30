@@ -1,0 +1,6 @@
+Running as unit: oma-short-gpy-H3-retry.service; invocation ID: 7ddff278100c4df3811ffdd5e4fb93e3
+          Finished with result: success
+Main processes terminated with: code=exited, status=0/SUCCESS
+               Service runtime: 2min 42.432s
+             CPU time consumed: 9min 41.500s
+                   Memory peak: 2.2G (swap: 0B)

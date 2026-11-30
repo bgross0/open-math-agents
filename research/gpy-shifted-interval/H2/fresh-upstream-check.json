@@ -1,0 +1,9 @@
+{
+  "sha": "2487438269295f22f2e14b59e12951ea9f7bd935",
+  "matches": {
+    "reductions/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H2.R1.lean": true,
+    "reductions/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.lean": true,
+    "tools/check.sh": true,
+    "tools/lint.py": true
+  }
+}

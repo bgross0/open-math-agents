@@ -1,0 +1,9 @@
+{
+  "base": "641896ac7f7ac1d7841a5ff020ebcf66f05cff67",
+  "source": "/home/zlab/GitHub/oma-short-lemmas",
+  "files": {
+    "proofs/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H3.R1.H1.lean": "f7f410f7a14674ef82551c77f3b003bff3f4f61e8c49cb4cdadec9306206bc81",
+    "reductions/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H3.R1.lean": "0baf487c4fc548a4d94d18c44083ecf3e542b2f5e4c026df23d8597054e8a8ee",
+    "reductions/Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.lean": "e99f87d46652b714b20bbe0af588cb8aca45beab9b0958b571aa24cc533ee2f4"
+  }
+}

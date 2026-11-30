@@ -1,0 +1,38 @@
+import re,json,pathlib,collections,gzip
+HERE=pathlib.Path(__file__).resolve().parent
+def norm(s):
+ s=re.sub(r'/\-.*?\-/','',s,flags=re.S);s=re.sub(r'--[^\n]*','',s)
+ d={}
+ def sub(m):
+  w=m[0]
+  if len(w)>2 or w in ['by','if','in','at','of','or','as','do','to','on','lt','le','id','ℝ','ℕ','ℤ','ℚ']:return w
+  if w not in d:d[w]='v'+str(len(d))
+  return d[w]
+ s=re.sub(r'(?<![.\w])[a-zA-Zα-ωΑ-Ω][a-zA-Z0-9α-ωΑ-Ω₀-₉]*',sub,s)
+ return re.sub(r'\s+','',s)
+steps={s['id']:s for s in json.load(gzip.open(HERE/'registry.json.gz','rt'))['steps']}
+import subprocess
+repo=str(HERE.parents[2])
+def git(*args):return subprocess.check_output(['git',*args],cwd=repo,text=True)
+proofs={pathlib.Path(p).stem for p in git('ls-tree','-r','--name-only','b31ec0b3b3600d5728b87acffc1b4b5fa504b7d4','proofs').splitlines()}
+paths=git('diff','--name-only','62eca09b3c43b6915c7e87bc660b9fc18c3874b3','b31ec0b3b3600d5728b87acffc1b4b5fa504b7d4','--','proofs/Erdos1052*').splitlines()
+out=[]
+opensteps={i:s for i,s in steps.items() if not any(s.get(k) for k in ['solved','blocked','refuted']) and i not in proofs}
+groups={}
+for i,s in opensteps.items():groups.setdefault(norm(s['statement']),[]).append(i)
+for path in paths:
+ src=pathlib.Path(path).stem
+ if not re.search(r'\.H\d+$',src):continue
+ parent,leaf=src.rsplit('.',1)
+ raw=git('show','b31ec0b3b3600d5728b87acffc1b4b5fa504b7d4:reductions/'+parent+'.lean')
+ raw=re.sub(r'/\-.*?\-/','',raw,flags=re.S);raw=re.sub(r'--[^\n]*','',raw)
+ m=re.search(r'^def '+leaf+r'\s*:\s*Prop\s*:=\s*(.*?)(?=^(?:def|theorem|lemma|end|private|noncomputable)\b|\Z)',raw,re.M|re.S)
+ if not m:continue
+ sb=m[1]
+ matches={i:'alpha' for i in groups.get(norm(sb),[])}
+ matches.update({i:'ancestor' for i in opensteps if i.startswith(src+'.')})
+ for id,kind in matches.items():
+  if id!=src:out.append({'id':id,'source':src,'body':steps[id]['statement'],'sourcebody':sb,'match':kind})
+json.dump(out,open(HERE/'candidates.json','w'),indent=2)
+print('Fresh proofs',len(paths),'candidates',len(out))
+for v in out:print(v['match'],v['id'],v['source'])

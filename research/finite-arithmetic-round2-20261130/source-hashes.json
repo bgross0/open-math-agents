@@ -1,0 +1,34 @@
+{
+  "oeis-a007675": {
+    "source_sha256": "1f500e00d24f89b489c6339089fc4a9bbb82e5ab5bf0f4aeaa1cff52ee09d274",
+    "oeis": "https://oeis.org/A007675"
+  },
+  "oeis-a024451": {
+    "source_sha256": "93249ba3daa39d7478364cb3303f76c56b028b464600f94101b5a47834bb1acc",
+    "oeis": "https://oeis.org/A024451"
+  },
+  "oeis-a045575": {
+    "source_sha256": "1945044c128ab40084f397ab4df419e8b8441df70eee4d296fa2141a187460e9",
+    "oeis": "https://oeis.org/A045575"
+  },
+  "oeis-a351876": {
+    "source_sha256": "4dd6ceaa7239e3888580b51fddf3e103471a4b25c0d50f47a319d1d3ae99730c",
+    "oeis": "https://oeis.org/A351876"
+  },
+  "oeis-a362528": {
+    "source_sha256": "b1f0bdc0ddd3a8bfce0ac30246e292662f1629ddaf037ad8980fc4599807b921",
+    "oeis": "https://oeis.org/A362528"
+  },
+  "oeis-a308617": {
+    "source_sha256": "e127eee0faad9c1a393ee52f22b2e9e4cc84d0ef91b0255d515f18035b2824ac",
+    "oeis": "https://oeis.org/A308617"
+  },
+  "oeis-a351228": {
+    "source_sha256": "fb3da5fc4094199c6a8f11bdaabe01e7f7b31b7e9d676b2566b034305c872876",
+    "oeis": "https://oeis.org/A351228"
+  },
+  "oeis-a351458": {
+    "source_sha256": "4f5ca9f974603bf431d6104c27ca924fc44649208c1fe30f732c4fbe4dbfb4c2",
+    "oeis": "https://oeis.org/A351458"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T15:16:41.122977+00:00",
+  "recorded_at": "2026-11-30T15:25:01.528725+00:00",
   "proofs": [
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
@@ -381,8 +381,19 @@
           "Quot.sound"
         ]
       }
+    },
+    {
+      "target": "Green14.W_3_13.R1.H1.R1.H2.R1.H2",
+      "pr": "https://github.com/lefttosolve2/open-math-agents/pull/158909",
+      "submission_commit": "c61747c0bbdbfedd44e6b291bc2b2cbd383e13d2",
+      "sha256": "2e9e91a43f0749eb30c8932a4bcaaba8afefe64410c878dae36b578567636fa7",
+      "source_path": "research/number-theory-round2-20261130/final-candidates/green14/Green14.W_3_13.R1.H1.R1.H2.R1.H2.lean",
+      "status": "local official checker accepted; upstream CI, merge and credit pending",
+      "local_checker": "accepted; exact target guard and standard axioms only; full check 27m27.13s",
+      "credit_eligibility": "Registered exact one-point known step; fresh lead lease with no teammates, exact API and competing-file checks before submission",
+      "potential_points": 1
     }
   ],
-  "score_note": "Profile checked 15:13 UTC shows 1 credited point. Nineteen registered submissions total 49 potential new points; 45 have local and upstream CI acceptance. Conditional total: 50 if all are credited first. Six verified child points remain held for parent credit; conditional total including held proofs: 56. Four unregistered submissions and the literature-excluded A374613 proof contribute zero.",
+  "score_note": "Profile checked 15:24 UTC shows 1 credited point. Twenty registered submissions total 50 potential new points; 45 have local and upstream CI acceptance. Conditional total: 51 if all are credited first. Six verified child points remain held for parent credit; conditional total including held proofs: 57. Four unregistered submissions and the literature-excluded A374613 proof contribute zero.",
   "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 remains open at 15:17 UTC, dependent proof not submitted."
 }

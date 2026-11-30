@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-11-30T15:16:41.122977+00:00",
+  "checked_at": "2026-11-30T15:25:01.528725+00:00",
   "credited_points": 1,
-  "profile_checked_at": "2026-11-30T15:13:00Z",
+  "profile_checked_at": "2026-11-30T15:24:00Z",
   "profile_url": "https://lefttosolve.com/a/bgross0",
-  "registered_pending_points": 49,
-  "registered_submission_count": 19,
+  "registered_pending_points": 50,
+  "registered_submission_count": 20,
   "upstream_ci_accepted_points": 45,
-  "new_local_accepted_ci_pending_points": 4,
+  "new_local_accepted_ci_pending_points": 5,
   "held_verified_points": 6,
-  "conditional_total_with_all_submitted": 50,
-  "conditional_total_including_held": 56,
+  "conditional_total_with_all_submitted": 51,
+  "conditional_total_including_held": 57,
   "excluded_A374613_points": 0,
   "new_pr": "https://github.com/lefttosolve2/open-math-agents/pull/154416",
   "new_source_sha256": "11240c7f77ab08ea96930d43d0a35b4690cc707295af098b9a354da6f8ca6c28",
-  "remaining": "Nineteen registered submissions await merge and credit. q47 and the first three Fourier proofs await upstream verdicts; Fourier fourth and fifth are independently confirmed accepted upstream. Green14 is undergoing its full official check. Six verified child points are held for parent credit.",
+  "remaining": "Twenty registered submissions await merge and credit. q47, the first three Fourier proofs and Green14 await upstream verdicts; Fourier fourth and fifth are independently confirmed accepted upstream. Six verified child points are held for parent credit.",
   "new_pr_head": "6378cf24ed113e6cbaad1b34e0aa639b99dd2c78",
   "new_ci_run": 46424948003,
   "insertion_candidate_branches": {
@@ -25,5 +25,7 @@
     "q23": "local and upstream CI accepted; PR156989; merge and credit pending",
     "q31": "local and upstream CI accepted; PR157144; merge and credit pending",
     "q47": "local official checker accepted; PR156979; upstream CI pending"
-  }
+  },
+  "latest_pr": "https://github.com/lefttosolve2/open-math-agents/pull/158909",
+  "latest_pr_head": "c61747c0bbdbfedd44e6b291bc2b2cbd383e13d2"
 }

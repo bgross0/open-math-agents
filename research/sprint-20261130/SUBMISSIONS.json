@@ -111,10 +111,9 @@
       "upstream_ci": {
         "run": 46360004154,
         "artifact": 15349439974,
-        "verdict": "accepted; standard axioms only",
-        "evidence": "Independently inspected by finite_arithmetic; archived verdict integration pending"
+        "verdict": "accepted; standard axioms only"
       },
-      "status": "local checker accepted; merge and credit pending",
+      "status": "local and upstream CI accepted; merge and credit pending",
       "local_checker": "accepted; exact target guard and standard axioms only",
       "credit_eligibility": "Registered exact step, unsolved and unblocked without exact competing PR immediately before submission",
       "potential_points": 1
@@ -124,10 +123,15 @@
       "pr": "https://github.com/lefttosolve2/open-math-agents/pull/139230",
       "submission_commit": "dc3ac185d333f8416a32832b33474a7308e6f462",
       "sha256": "88e1325f0f6609ebd81bf699fc24925ebbc7bb85ced5415e1554d147faa7c1c6",
-      "status": "local checker accepted; merge and credit pending",
+      "status": "local and upstream CI accepted; merge and credit pending",
       "local_checker": "accepted; exact target guard and standard axioms only",
       "credit_eligibility": "Registered exact step, unsolved and unblocked without exact competing PR immediately before submission",
-      "potential_points": 1
+      "potential_points": 1,
+      "upstream_ci": {
+        "run": 46360457328,
+        "artifact": 15349844303,
+        "verdict": "accepted; standard axioms only"
+      }
     }
   ],
   "score_note": "Live profile still reports 1 credited point. Five registered one-point submissions are pending, for a conditional total of 6. The four earlier unregistered submissions cannot earn points through existing scoring paths.",

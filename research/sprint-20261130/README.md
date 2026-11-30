@@ -1,11 +1,11 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 05:40 UTC, five registered one-point steps have passed the unmodified
+As of 05:43 UTC, five registered one-point steps have passed the unmodified
 official local checker and been submitted under bgross0: E101 pattern capture
 (PR138597), E1052 sparse cardinality (PR138723), and three dyadic residue bounds
-(PR138808, PR139046, PR139230). The first four also have independently inspected
-accepted upstream CI verdicts; H3 CI is pending. Merge and credit remain pending.
+(PR138808, PR139046, PR139230). All five also have independently inspected
+accepted upstream CI verdicts. Merge and credit remain pending.
 The live profile still shows one credited point. These five submissions would
 bring the total to six if accepted and credited first.
 

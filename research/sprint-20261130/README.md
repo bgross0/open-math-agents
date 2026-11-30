@@ -1,7 +1,16 @@
 # November 30 proof sprint
 
-These are exact catalogue steps, not solutions of the full Erdős 1052 conjecture.
-Four proofs passed the unmodified official local checker and were submitted under bgross0.
+These are exact catalogue steps, not solutions of the full Erdős conjectures.
+As of 05:40 UTC, five registered one-point steps have passed the unmodified
+official local checker and been submitted under bgross0: E101 pattern capture
+(PR138597), E1052 sparse cardinality (PR138723), and three dyadic residue bounds
+(PR138808, PR139046, PR139230). The first four also have independently inspected
+accepted upstream CI verdicts; H3 CI is pending. Merge and credit remain pending.
+The live profile still shows one credited point. These five submissions would
+bring the total to six if accepted and credited first.
+
+Four earlier proofs passed the same checker and upstream CI but are excluded
+from scoring by the registration cap described below:
 The smooth-cube proof also passed upstream CI run 46352613940 (artifact 15346478413).
 The prime-factor-count proof passed upstream CI run 46352870626 (artifact 15347032749).
 The bounded-support proof passed upstream CI run 46353490706 (artifact 15347740024).
@@ -54,3 +63,12 @@ without an exact competing PR immediately before submission. It is worth one
 point if accepted first. Upstream CI run 46358226786 also accepted the exact target (artifact 15349342345),
 independently inspected with the same three permitted axioms. Merge and credit remain pending.
 See e101-pattern-capture-receipt.json and the local verdict for exact hashes.
+
+## Verified integration
+
+The sparse-cardinality source and receipts are archived in
+`research/number-theory-sprint-20261130/`. The three dyadic sources and receipts
+are in `research/a344620-finite/sprint-20261130/dyadic/`. All are integrated on
+`sprint/fixed-support-20261130` and pushed. Four insertion-balance candidates
+are still in separate official checks and are not counted as accepted proofs.
+The newly identified eight-point E997 adapter is still being prepared.

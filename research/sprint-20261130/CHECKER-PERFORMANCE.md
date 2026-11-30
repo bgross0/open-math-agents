@@ -21,10 +21,17 @@ scan still took several minutes of cold disk reads before Lean compilation began
 This performance result is not a proof acceptance receipt.
 
 Use the existing pinned `OMA_FC` checkout and put `$HOME/.elan/bin` on PATH when
-calling the unmodified `tools/check.sh`. Our runs use four Lean threads, a 6 GiB
-cgroup memory cap, zero cgroup swap, and a 400% CPU quota. Disable core dumps in
+calling the unmodified `tools/check.sh`. Small checks use a 6 GiB cgroup memory
+cap; the large insertion certificates use 10 GiB and currently charge about
+6 GiB each. Runs use four Lean threads, zero cgroup swap, and a 400% CPU quota. Disable core dumps in
 the launching shell. Do not pass an additional restrictive Lean heap limit:
 imported Mathlib objects can exceed it even when shared physical memory fits.
+
+`LEAN_NUM_THREADS=4` does not cap every transient operating-system thread.
+The dyadic H3 proof needed about 146 tasks and failed with `TasksMax=128` despite
+having enough memory. Use the default task limit or a cap of at least 1024;
+CPUQuota continues to bound CPU consumption. These were environment failures,
+not proof changes. The same H3 source then passed the unmodified checker.
 
 For this sprint the root checkout's generated source directories point to
 `/dev/shm/oma-root-generated-20261130/{OMAReductions,OMAStatements}`. Original

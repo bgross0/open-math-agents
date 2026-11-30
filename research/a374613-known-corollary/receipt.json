@@ -1,0 +1,15 @@
+{
+  "target": "oeis-a374613",
+  "source_sha256": "c8a8fe19baa2efcd13d8a6971d6b3da41c5f0390f4c0d8d678faf2a9218a09c8",
+  "source_bytes": 523838,
+  "verification": "kernel accepted; exact target guard; propext, Classical.choice, Quot.sound only",
+  "checker_revision": "5b531a802c8f4af927236eb19f934ece4958725a",
+  "checker_sha256": "566f63c7c34f4541181ffa8a3a7bd2705dd59641b08555f93875abc3300124a6",
+  "current_upstream_checker_sha256": "538c43d67e9af68d9afac301b4dac37856b7d285c42577dd7a5119590cfe7d96",
+  "checker_difference": "New upstream library autoImplicit options; reduction and statement checks stricter. Proof compile command and exact target guard unchanged. No fresh-checker submission check claimed.",
+  "submitted": false,
+  "potential_points": 0,
+  "reason": "Known Shiu corollary already identified in prior dated literature report; related child explicitly desk-blocked. Root lease granted but literature rule takes precedence.",
+  "literature": "https://doi.org/10.1112/S0024610799007863",
+  "root_lease_released": "solved-elsewhere"
+}

@@ -1,0 +1,8 @@
+{
+  "base": "5b531a802c8f4af927236eb19f934ece4958725a",
+  "source": "/home/zlab/GitHub/oma-fixed-support",
+  "files": {
+    "proofs/oeis-a374613.lean": "c8a8fe19baa2efcd13d8a6971d6b3da41c5f0390f4c0d8d678faf2a9218a09c8",
+    "statements/oeis-a374613.lean": "714828a3415c6fe7c65125c26845819bc78c92be620084be858d9cc76d6e6835"
+  }
+}

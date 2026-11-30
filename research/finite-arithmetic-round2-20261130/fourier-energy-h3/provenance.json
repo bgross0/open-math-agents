@@ -1,0 +1,13 @@
+{
+  "source_commit": "0e873f92b0f1e5b69dc282fcb8ea7c7a7c8c070a",
+  "source_pr": 89670,
+  "author": "parker-spec",
+  "source_path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R2.H2.R1.H3.lean",
+  "source_sha256": "23be6010f9af0121f2c486ea28e8836643d82b4990ec988715f39b2ad96022a6",
+  "helper_namespace_identical": true,
+  "changes": [
+    "exact import",
+    "attribution",
+    "exact OMA.solution signature"
+  ]
+}

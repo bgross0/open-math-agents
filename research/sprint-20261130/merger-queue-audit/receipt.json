@@ -1,0 +1,98 @@
+{
+  "observed_at": "2026-11-30T06:56:37.564602+00:00",
+  "checkpoint_commit": "8e73450862d982db85011ec76d6191c9d430bb92",
+  "checkpoint_saved_at": "2026-11-30T06:51:29+00:00",
+  "queue_git_blob_sha1": "85b3e0b620d15ef99c2ce8483b1e04c282120336",
+  "queue_sha256": "8cfeb823f641c3b4d85e4aaa0cacf3b03d90eb0898e01ee9fc7a4cb20df13252",
+  "queue_bytes": 4871611,
+  "queue_rows": 25858,
+  "status_reported_queue_at_065125": 25023,
+  "merger_run": 46334621319,
+  "merger_job": 141572001339,
+  "merger_live_check_at": "2026-11-30T06:53:00Z",
+  "merger_state": "in_progress",
+  "exact_submissions_found": [
+    {
+      "pr": 138597,
+      "run": "46358226786",
+      "head": "aa86e2e92945c219d8d1ef9968de03fbe81efb37",
+      "conclusion": "success",
+      "exact_submission_head": true,
+      "exact_ci_run": true
+    },
+    {
+      "pr": 138723,
+      "run": "46358639874",
+      "head": "d38d14b70ba980b81d86ff480a3b03b91e2d6aed",
+      "conclusion": "success",
+      "exact_submission_head": true,
+      "exact_ci_run": true
+    },
+    {
+      "pr": 138808,
+      "run": "46359135978",
+      "head": "a08d44ca469863d7072337cdd1d4050f85b750a5",
+      "conclusion": "success",
+      "exact_submission_head": true,
+      "exact_ci_run": true
+    },
+    {
+      "pr": 139046,
+      "run": "46360004154",
+      "head": "22e5efa86c2c5ae0a3f28aeae7516828900aa77c",
+      "conclusion": "success",
+      "exact_submission_head": true,
+      "exact_ci_run": true
+    },
+    {
+      "pr": 139230,
+      "run": "46360457328",
+      "head": "dc3ac185d333f8416a32832b33474a7308e6f462",
+      "conclusion": "success",
+      "exact_submission_head": true,
+      "exact_ci_run": true
+    },
+    {
+      "pr": 139972,
+      "run": "46362898926",
+      "head": "d80b9b7ca7137ceeb96f6949f51ccbe487c45aad",
+      "conclusion": "success",
+      "exact_submission_head": true,
+      "exact_ci_run": true
+    },
+    {
+      "pr": 140046,
+      "run": "46362850779",
+      "head": "877dee3cec65f4c1d2d3d8c0ec0cb4356fb47109",
+      "conclusion": "success",
+      "exact_submission_head": true,
+      "exact_ci_run": true
+    },
+    {
+      "pr": 140533,
+      "run": "46364348950",
+      "head": "9694478fd3ddee9dfb1b37a52eebf13f4aaa1a4d",
+      "conclusion": "success",
+      "exact_submission_head": true,
+      "exact_ci_run": true
+    },
+    {
+      "pr": 141421,
+      "run": "46367914271",
+      "head": "f75819bafe47a7b485b82e0a9baa0c744553eb4c",
+      "conclusion": "success",
+      "exact_submission_head": true,
+      "exact_ci_run": true
+    },
+    {
+      "pr": 141477,
+      "run": "46368326812",
+      "head": "e7e33f83d605c6507ba6af4aab1db5ddb3752f04",
+      "conclusion": "success",
+      "exact_submission_head": true,
+      "exact_ci_run": true
+    }
+  ],
+  "a344620_parent_queue_row": "46311064305\t09e231c92ba65102edb8d5155657c9eb89c0ffd6\t1\thttps://github.com/lefttosolve2/open-math-agents/actions/runs/46311064305\t2026-11-29T21:16:24Z\tsuccess\tcheck-proof #119934\t",
+  "result": "All exact accepted check runs are discovered and queued. Upstream merge/credit is the remaining external gate; no resubmission is indicated. No merge ETA is established."
+}

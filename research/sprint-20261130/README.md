@@ -75,3 +75,16 @@ Pruned candidates remove unrelated exhaustive searches and require fresh officia
 checks. The four-point E997 child is fully checked and archived, but its submission
 is held until the direct eight-point parent is credited; earlier child-induced
 closure would suppress the parent award.
+
+
+## Further verified work held for sequencing
+
+The two-point Pintz primitive-character mean is kernel accepted with the same
+three standard axioms and archived in `research/pintz-primitive-mean/`. Submission
+is held until the direct eight-point Pintz parent receives credit. Together with
+the four-point E997 child, six verified points remain unsubmitted and are excluded
+from the 29 pending points above.
+
+The GPY dyadic PNT helper and uniform modulus cutoff are separately kernel checked
+auxiliary lemmas. The shifted-interval BV catalogue proof is still in development;
+these helpers alone are not catalogue solutions.

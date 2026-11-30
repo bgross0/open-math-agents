@@ -1,0 +1,17 @@
+{
+  "1": {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H1",
+    "sha256": "05f32645f9c53683ae7953670d684c547fae63e0cef8d58022b1b10bd6f1d395",
+    "bytes": 404004
+  },
+  "2": {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H2",
+    "sha256": "c9356c1312a83a3dd370ea1cf155299b0d499977596c62e98cb95bd1d25f0b99",
+    "bytes": 404013
+  },
+  "3": {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H4.R1.H3.R2.H2.R1.H3",
+    "sha256": "88e1325f0f6609ebd81bf699fc24925ebbc7bb85ced5415e1554d147faa7c1c6",
+    "bytes": 404022
+  }
+}

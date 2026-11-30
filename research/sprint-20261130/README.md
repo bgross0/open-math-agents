@@ -1,7 +1,7 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 15:18 UTC, nineteen registered exact steps have passed the unmodified local checker and been submitted. Fifteen also have independently inspected upstream CI acceptance. These are E101 pattern capture (1 point), E1052 sparse cardinality (1), three dyadic residue bounds (3 total), E997 prime surplus (8), E427 Shiu surplus (8), E5 Pintz Bombieri-Vinogradov (8), two GPY shifted-interval bounds (4 total), and Merikoski zero-limit (8). The q23, q31 and q47 insertion bounds add one point each. q23 and q31 also passed upstream CI; q47 awaits an upstream verdict. Five exact Fourier-energy adapters, reusing the credited analytic proof by parker-spec, add five locally accepted submissions; PR158492 and PR158349 also passed upstream CI. Their sources and receipts are archived in `research/fourier-adapters-20261130/` and `research/finite-arithmetic-round2-20261130/fourier-energy-h3/`.
+As of 15:20 UTC, nineteen registered exact steps have passed the unmodified local checker and been submitted. Fifteen also have independently inspected upstream CI acceptance. These are E101 pattern capture (1 point), E1052 sparse cardinality (1), three dyadic residue bounds (3 total), E997 prime surplus (8), E427 Shiu surplus (8), E5 Pintz Bombieri-Vinogradov (8), two GPY shifted-interval bounds (4 total), and Merikoski zero-limit (8). The q23, q31 and q47 insertion bounds add one point each. q23 and q31 also passed upstream CI; q47 awaits an upstream verdict. Five exact Fourier-energy adapters, reusing the credited analytic proof by parker-spec, add five locally accepted submissions; PR158492 and PR158349 also passed upstream CI. Their sources and receipts are archived in `research/fourier-adapters-20261130/` and `research/finite-arithmetic-round2-20261130/fourier-energy-h3/`.
 
 The submissions total 49 pending points, of which 45 have also passed upstream checking. The live profile checked at 15:13 UTC still shows one credited point, giving a conditional total of 50 if all submissions are credited first. Six further verified points are held for direct-parent credit; the conditional total including these is 56. See `SUBMISSIONS.json` for exact sources, PRs and verification receipts.
 
@@ -33,7 +33,7 @@ under ~/.local/share/oma and were preserved.
 A344620 research is on research/a344620-kernel-20261129 and is now also integrated
 on this cumulative branch. The exact finite-proof source hashes and all three
 verification receipts match the earlier checked versions. Its parent PR119934
-remains pending at 14:38 UTC; the finite H1 candidate has not been submitted.
+remains pending at 15:17 UTC; the finite H1 candidate has not been submitted.
 
 ## Scoring correction
 
@@ -55,7 +55,7 @@ is only a search aid: identical unqualified symbols can denote different definit
 
 The proposed Erdős 142 counterexample target is not a submission route: reduction-step
 disproofs are currently disabled by the official tooling. Its hypothetical 11 points are
-withdrawn from forecasts. The A344620 parent remains unmerged as of 14:38 UTC.
+withdrawn from forecasts. The A344620 parent remains unmerged as of 15:17 UTC.
 
 ## Registered pattern-capture child
 

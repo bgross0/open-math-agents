@@ -384,5 +384,5 @@
     }
   ],
   "score_note": "Profile checked 15:13 UTC shows 1 credited point. Nineteen registered submissions total 49 potential new points; 45 have local and upstream CI acceptance. Conditional total: 50 if all are credited first. Six verified child points remain held for parent credit; conditional total including held proofs: 56. Four unregistered submissions and the literature-excluded A374613 proof contribute zero.",
-  "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 remains open at 14:38 UTC, dependent proof not submitted."
+  "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 remains open at 15:17 UTC, dependent proof not submitted."
 }

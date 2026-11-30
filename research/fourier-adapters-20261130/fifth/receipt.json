@@ -1,6 +1,6 @@
 {
   "id": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H2.R2.H1.R1.H3",
-  "status": "official local checker accepted; submitted; remote CI/merge/credit pending",
+  "status": "official local and upstream checkers accepted; merge and credit pending",
   "source_sha256": "0d5936cb5d49e44e83ca57f8073fe9fd828de7e6ac3ee435989667fa4225ed50",
   "bytes": 42683,
   "proof_commit": "f3fdeea8d268a26496d924f2b447ea27c7aac1b1",

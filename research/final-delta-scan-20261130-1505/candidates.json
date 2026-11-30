@@ -1,0 +1,762 @@
+[
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R3.H3.R2.H1",
+    "source": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R2.H3.R2.H1",
+    "body": "\u2200 S S1 S2 S3 : Finset \u211d\u00b2,\n    Disjoint S1 S2 \u2227 Disjoint S1 S3 \u2227 Disjoint S2 S3 \u2192\n    \u2200 T' : Finset (S \u00d7 S \u00d7 S),\n      (T' : Set (S \u00d7 S \u00d7 S)).InjOn (fun e => line[\u211d, (e.1 : \u211d\u00b2), (e.2.1 : \u211d\u00b2)]) \u2192\n      (\u2200 e \u2208 T', (e.1 : \u211d\u00b2) \u2208 S1 \u2227 (e.2.1 : \u211d\u00b2) \u2208 S2 \u2227 (e.2.2 : \u211d\u00b2) \u2208 S3 \u2227\n        (e.2.2 : \u211d\u00b2) \u2208 line[\u211d, (e.1 : \u211d\u00b2), (e.2.1 : \u211d\u00b2)]) \u2192\n      T'.card \u2264 S1.card * S2.card \u2227 T'.card \u2264 S1.card * S3.card \u2227 T'.card \u2264 S2.card * S3.card",
+    "sourcebody": "\u2200 S S1 S2 S3 : Finset \u211d\u00b2,\n    Disjoint S1 S2 \u2227 Disjoint S1 S3 \u2227 Disjoint S2 S3 \u2192\n    \u2200 T' : Finset (S \u00d7 S \u00d7 S),\n      (T' : Set (S \u00d7 S \u00d7 S)).InjOn (fun e => line[\u211d, (e.1 : \u211d\u00b2), (e.2.1 : \u211d\u00b2)]) \u2192\n      (\u2200 e \u2208 T', (e.1 : \u211d\u00b2) \u2208 S1 \u2227 (e.2.1 : \u211d\u00b2) \u2208 S2 \u2227 (e.2.2 : \u211d\u00b2) \u2208 S3 \u2227\n        (e.2.2 : \u211d\u00b2) \u2208 line[\u211d, (e.1 : \u211d\u00b2), (e.2.1 : \u211d\u00b2)]) \u2192\n      T'.card \u2264 S1.card * S2.card \u2227 T'.card \u2264 S1.card * S3.card \u2227 T'.card \u2264 S2.card * S3.card\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R2.H3.R2.H3",
+    "source": "Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R3.H3.R2.H3",
+    "body": "\u2200 S : Finset \u211d\u00b2, \u2200 T' : Finset (S \u00d7 S \u00d7 S),\n    (\u2200 e \u2208 T', (e.2.2 : \u211d\u00b2) \u2208 line[\u211d, (e.1 : \u211d\u00b2), (e.2.1 : \u211d\u00b2)]) \u2192\n    \u2200 e \u2208 T', ((e.2.2 : \u211d\u00b2) 1 - (e.1 : \u211d\u00b2) 1) * ((e.2.1 : \u211d\u00b2) 0 - (e.1 : \u211d\u00b2) 0) =\n      ((e.2.1 : \u211d\u00b2) 1 - (e.1 : \u211d\u00b2) 1) * ((e.2.2 : \u211d\u00b2) 0 - (e.1 : \u211d\u00b2) 0)",
+    "sourcebody": "\u2200 S : Finset \u211d\u00b2, \u2200 T' : Finset (S \u00d7 S \u00d7 S),\n    (\u2200 e \u2208 T', (e.2.2 : \u211d\u00b2) \u2208 line[\u211d, (e.1 : \u211d\u00b2), (e.2.1 : \u211d\u00b2)]) \u2192\n    \u2200 e \u2208 T', ((e.2.2 : \u211d\u00b2) 1 - (e.1 : \u211d\u00b2) 1) * ((e.2.1 : \u211d\u00b2) 0 - (e.1 : \u211d\u00b2) 0) =\n      ((e.2.1 : \u211d\u00b2) 1 - (e.1 : \u211d\u00b2) 1) * ((e.2.2 : \u211d\u00b2) 0 - (e.1 : \u211d\u00b2) 0)\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R3.H2.R3.H3.R2.H2.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R3.H2.R2.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R3.H2.R1.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R3.H2.R1.H2.R3.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R3.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R1.H2.R3.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R3.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R3.H2.R2.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R2.H2.R3.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R3.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R3.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R3.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H1.R3.H2.R1.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R3.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R3.H1.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R3.H1.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H1.R3.H2.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H2.R3.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R2.H1.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R3.H2.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H1.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H2.R2.H3.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H1.R3.H3.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R2.H3.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R1.H1.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H1.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H2.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H1.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H2.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H3.R3.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H1.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R1.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R3.H2.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R2.H1.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H2.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H1.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H1.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H1.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H1.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R2.H3.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R1.H3.R3.H2",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R3.H3.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3",
+    "body": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)",
+    "sourcebody": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H3.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3",
+    "body": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)",
+    "sourcebody": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R2.H1.R1.H2.R1.H3.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3",
+    "body": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)",
+    "sourcebody": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H3.R1.H1.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3",
+    "body": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)",
+    "sourcebody": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H2.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3",
+    "body": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)",
+    "sourcebody": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H1.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3",
+    "body": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)",
+    "sourcebody": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H2.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3",
+    "body": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)",
+    "sourcebody": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H1.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3",
+    "body": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)",
+    "sourcebody": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R1.H1.R2.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H2.R3.H3.R2.H3",
+    "body": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)",
+    "sourcebody": "\u2200 a : \u2115, 1 \u2264 a \u2192 (1 + 2 ^ a).factorization 2 = 0 \u2227 Odd (2 ^ a + 1)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R3.H1.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H1.R3.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R3.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H1.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R3.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R2.H1.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H2.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H1.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H1.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "oeis-a399381.R1.H1",
+    "source": "oeis-a399381",
+    "body": "\u2200\u1da0 N : \u2115 in atTop, \u2200 n \u2208 Finset.Icc 1 N, \u2200 s : Bool,\n    \u2203 k \u2208 Finset.Icc 1 (Nat.nthRoot 50 (N^23)),\n      Squarefree (if s then k*n+1 else k*n-1)",
+    "sourcebody": "",
+    "match": "ancestor",
+    "points": 17
+  }
+]

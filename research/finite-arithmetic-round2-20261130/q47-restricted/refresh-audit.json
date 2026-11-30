@@ -1,0 +1,63 @@
+{
+  "upstream": "a050c7a3f4a929b74f4e5784329f1a7ffdffc12b",
+  "old_head": "caab57f91d55aa4d8735014f41a61329b0d4e52d",
+  "files": {
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1.R1.lean": {
+      "same": true,
+      "sha256": "5447dfae102649f14c425f74e95f80513a37c94d9771cd9c9f5128c88e51ebe7"
+    },
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.lean": {
+      "same": true,
+      "sha256": "19ea79b1badcc0df351e0f9c35bfc4c25cecf3e26ebf250ffac05b0f2f04698a"
+    },
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.lean": {
+      "same": true,
+      "sha256": "04168fd00a9dea7ff0de5918e20d0f1ac421a5ef97d739c67b3084c03a211d52"
+    },
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.lean": {
+      "same": true,
+      "sha256": "7aca32cc2c7d338f01ce2407255d71d309a8e3959ab3d0dddc500f3b5c8f9b1b"
+    },
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.lean": {
+      "same": true,
+      "sha256": "783bf83661c55c912db60ccdee0854368e8dbe144cf82dd21fe1fe3d3a80f937"
+    },
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.lean": {
+      "same": true,
+      "sha256": "17a5e828a42f69ba4e5207ca66ab3128c6398b4a930fe0acc64d0d74f4983ed4"
+    },
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.lean": {
+      "same": true,
+      "sha256": "db938a8f01a743c26d9bce37f2dcc9348366e2a905f53cf64882f02231c98716"
+    },
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.lean": {
+      "same": true,
+      "sha256": "6e641f7ea1c14b4936014ba3273024c044e5ba56d3abe0eff90f729e6b4518ef"
+    },
+    "reductions/Erdos1052.erdos_1052.R1.H2.R1.lean": {
+      "same": true,
+      "sha256": "7c7d824d3e16d1aabfba8378f1c9ad49c91321e5cdfcf2f92221226ff99aac9a"
+    },
+    "reductions/Erdos1052.erdos_1052.R1.lean": {
+      "same": true,
+      "sha256": "d32512613466869404a92c13482c3df7e30637e52f843218c38d5f8631c901d0"
+    },
+    "tools/check.sh": {
+      "same": true,
+      "sha256": "538c43d67e9af68d9afac301b4dac37856b7d285c42577dd7a5119590cfe7d96"
+    },
+    "tools/lint.py": {
+      "same": true,
+      "sha256": "d35977cd0603285f939cfd7532185f5134316d4ad2c6ac6707d97f51c9558f59"
+    },
+    "tools/oma_audit.lean": {
+      "same": true,
+      "sha256": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c"
+    },
+    "data/catalog.json": {
+      "same": true,
+      "sha256": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f"
+    }
+  },
+  "source_sha256": "6f10e66cd6668a3f2323488366280d52c989cbe76a58987d0f8ef400ffe7cab9"
+}

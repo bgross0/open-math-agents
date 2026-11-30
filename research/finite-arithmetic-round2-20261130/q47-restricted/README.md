@@ -17,3 +17,5 @@ This is a proof of the exact finite-bound hypothesis, not the general parent or 
 ## Submission
 
 PR [#156979](https://github.com/lefttosolve2/open-math-agents/pull/156979), immutable head `caab57f91d55aa4d8735014f41a61329b0d4e52d`. Submitted 2026-11-30; official CI and upstream merge pending. Eligible value is one point; credited points remain zero pending acceptance. Lease released with reason submitted.
+
+At 14:21 UTC the PR still had no workflow. One authorized source-preserving rebase onto `a050c7a3f4a929b74f4e5784329f1a7ffdffc12b` refreshed the head to `79e3b2f77bde8005963b5999cc89fc4fd4c5d8f9`. Every dependency/checker byte and the accepted proof SHA256 were verified unchanged. The force push used an explicit lease on the original head. No repeated synchronization nudges are planned.

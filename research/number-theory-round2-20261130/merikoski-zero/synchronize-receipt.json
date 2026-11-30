@@ -1,0 +1,8 @@
+{
+  "old_head": "907b684d7450b2ca22b30df8c26aa7b7126e3141",
+  "new_head": "6378cf24ed113e6cbaad1b34e0aa639b99dd2c78",
+  "base": "8a39778a7ec676c175309e671e894583a59bdc8e",
+  "proof_sha256": "11240c7f77ab08ea96930d43d0a35b4690cc707295af098b9a354da6f8ca6c28",
+  "unchanged_kernel_checker_and_prerequisite": true,
+  "lint_change": "type annotation, target non-None assertion, reduction-only alias guard; fresh proof lint passed"
+}

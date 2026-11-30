@@ -1,0 +1,177 @@
+{
+  "0": {
+    "lists": 84,
+    "insertion": 0,
+    "merge": 0
+  },
+  "1": {
+    "lists": 404,
+    "insertion": 0,
+    "merge": 0
+  },
+  "2": {
+    "lists": 869,
+    "insertion": 869,
+    "merge": 869
+  },
+  "3": {
+    "lists": 1297,
+    "insertion": 3462,
+    "merge": 3462
+  },
+  "4": {
+    "lists": 1351,
+    "insertion": 6858,
+    "merge": 6369
+  },
+  "5": {
+    "lists": 1160,
+    "insertion": 9262,
+    "merge": 8495
+  },
+  "6": {
+    "lists": 865,
+    "insertion": 10075,
+    "merge": 8690
+  },
+  "7": {
+    "lists": 670,
+    "insertion": 10439,
+    "merge": 8737
+  },
+  "8": {
+    "lists": 484,
+    "insertion": 9617,
+    "merge": 7694
+  },
+  "9": {
+    "lists": 342,
+    "insertion": 8500,
+    "merge": 6648
+  },
+  "10": {
+    "lists": 270,
+    "insertion": 8253,
+    "merge": 6203
+  },
+  "11": {
+    "lists": 227,
+    "insertion": 8354,
+    "merge": 6046
+  },
+  "12": {
+    "lists": 176,
+    "insertion": 7576,
+    "merge": 5335
+  },
+  "13": {
+    "lists": 158,
+    "insertion": 8008,
+    "merge": 5422
+  },
+  "14": {
+    "lists": 131,
+    "insertion": 7404,
+    "merge": 5017
+  },
+  "15": {
+    "lists": 106,
+    "insertion": 7041,
+    "merge": 4506
+  },
+  "16": {
+    "lists": 71,
+    "insertion": 5291,
+    "merge": 3276
+  },
+  "17": {
+    "lists": 58,
+    "insertion": 4858,
+    "merge": 2947
+  },
+  "18": {
+    "lists": 60,
+    "insertion": 5583,
+    "merge": 3298
+  },
+  "19": {
+    "lists": 37,
+    "insertion": 3714,
+    "merge": 2174
+  },
+  "20": {
+    "lists": 34,
+    "insertion": 3921,
+    "merge": 2194
+  },
+  "21": {
+    "lists": 24,
+    "insertion": 3055,
+    "merge": 1652
+  },
+  "22": {
+    "lists": 13,
+    "insertion": 1812,
+    "merge": 955
+  },
+  "23": {
+    "lists": 14,
+    "insertion": 2046,
+    "merge": 1074
+  },
+  "24": {
+    "lists": 16,
+    "insertion": 2619,
+    "merge": 1334
+  },
+  "25": {
+    "lists": 7,
+    "insertion": 1235,
+    "merge": 628
+  },
+  "26": {
+    "lists": 9,
+    "insertion": 1768,
+    "merge": 852
+  },
+  "27": {
+    "lists": 2,
+    "insertion": 401,
+    "merge": 199
+  },
+  "28": {
+    "lists": 6,
+    "insertion": 1197,
+    "merge": 620
+  },
+  "29": {
+    "lists": 3,
+    "insertion": 614,
+    "merge": 324
+  },
+  "30": {
+    "lists": 1,
+    "insertion": 235,
+    "merge": 114
+  },
+  "31": {
+    "lists": 2,
+    "insertion": 499,
+    "merge": 235
+  },
+  "34": {
+    "lists": 1,
+    "insertion": 282,
+    "merge": 130
+  },
+  "35": {
+    "lists": 1,
+    "insertion": 278,
+    "merge": 138
+  },
+  "36": {
+    "lists": 1,
+    "insertion": 308,
+    "merge": 142
+  }
+}

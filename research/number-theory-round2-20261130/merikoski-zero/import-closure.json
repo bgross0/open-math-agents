@@ -1,0 +1,7 @@
+{
+  "base": "4627be35257f671049aad93b59ae096a53923277",
+  "files": {
+    "proofs/Erdos5.erdos_5.variants.merikoski.R1.H1.lean": "11240c7f77ab08ea96930d43d0a35b4690cc707295af098b9a354da6f8ca6c28",
+    "reductions/Erdos5.erdos_5.variants.merikoski.R1.lean": "32fafb7d747fadffe18a6e672838d9df3ccf8a63c15be33ff7137227d83b7850"
+  }
+}

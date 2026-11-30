@@ -1,0 +1,8 @@
+{
+  "head": "852e0a0aeae03970d5bd5d037efc560bf8d6cb2f",
+  "checks": {
+    "reductions/Erdos5.erdos_5.variants.merikoski.R1.lean": true,
+    "tools/check.sh": true,
+    "tools/lint.py": true
+  }
+}

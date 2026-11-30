@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-11-30T14:10:32Z",
+  "created_after": "2026-11-30T12:29:00Z",
+  "families": {
+    "Erdos5.erdos_5.variants.goldston_pintz_yildirim": {
+      "registered_steps": 12,
+      "new_unsolved_unblocked": []
+    },
+    "Erdos5.erdos_5.variants.merikoski": {
+      "registered_steps": 2,
+      "new_unsolved_unblocked": []
+    },
+    "Erdos5.erdos_5.variants.pintz": {
+      "registered_steps": 9,
+      "new_unsolved_unblocked": []
+    },
+    "Erdos5.erdos_5.variants.banks_freiberg_maynard": {
+      "registered_steps": 6,
+      "new_unsolved_unblocked": []
+    },
+    "Erdos6.erdos_6.variants.increasing": {
+      "registered_steps": 5,
+      "new_unsolved_unblocked": []
+    },
+    "Erdos6.erdos_6.variants.decreasing": {
+      "registered_steps": 11,
+      "new_unsolved_unblocked": []
+    }
+  },
+  "held_primitive_child": "remain held: Pintz.R2.H1 still unsolved, direct parent credit not recorded"
+}

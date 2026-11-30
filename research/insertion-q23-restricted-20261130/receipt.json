@@ -1,5 +1,5 @@
 {
-  "status": "official checker accepted; submitted upstream; CI pending",
+  "status": "official local and upstream CI accepted; merge and credit pending",
   "source_sha256": "7a84dd0914cd2b35e1531eaf11ac3dae80dac22163e6c00c8935b6db57d11e9f",
   "bytes": 313223,
   "proof_commit": "8a5be8e0164cb9737a6f79d1e124fa2caaa219a6",
@@ -19,5 +19,13 @@
   "pr": 156989,
   "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/156989",
   "lease_disposition": "released submitted",
-  "upstream_merged": false
+  "upstream_merged": false,
+  "ci_run": 46435994269,
+  "ci_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46435994269",
+  "ci_status": "completed",
+  "ci_head": "8a5be8e0164cb9737a6f79d1e124fa2caaa219a6",
+  "ci_conclusion": "success",
+  "ci_artifact_id": 15387403183,
+  "ci_completed_at": "2026-11-30T14:18:00Z",
+  "ci_verdict_sha256": "d4d13f135c3752774c898af45aebadff8c4490f15d3acd42278539eff44b349d"
 }

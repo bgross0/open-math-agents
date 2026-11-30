@@ -22,18 +22,22 @@ The dependency installation is persistent at `$HOME/.local/share/oma/formal-conj
 
 `KernelSupport.lean` compiles. Its fuel-bounded Jacobi evaluator is proved equal to Mathlib's `jacobiSym` whenever it returns a nonzero result. A list of small divisors screens composite numbers, with a proof that every relevant prime passes the screen. Packed base-79 witness certificates avoid both exhaustive witness search and evaluation of primality. Composite survivors are certified too, so no external primality oracle is trusted.
 
-`generate_kernel.py` emits 500 certificate blocks, containing 119,810 witnesses, and the final stronger theorem. The generated source is 318,014 bytes. Ten representative blocks passed kernel compilation in 30.95 seconds with peak RSS 3,993,112 KiB. The complete four-thread run hit the explicit 6,500 MB Lean memory limit before completion. Therefore the complete finite theorem remains **unverified**. Single-threaded memory behavior is being investigated. No official checker acceptance or upstream submission has occurred.
+The complete finite theorem is now **kernel-verified across 50 cached modules**, each containing ten certificate blocks. All 500 blocks compiled successfully, followed by the assembled theorem in 5.51 seconds. Its axiom audit reports exactly `propext`, `Classical.choice`, and `Quot.sound`. `SHARDED_VERIFICATION.json` records the dependency pins, source and compiled-module hashes, and final audit. Replaying the verifier validated all cached source and output hashes and repeated the audit.
 
-The original direct-primality candidate timed out even on ten numbers. The new evaluator and certificate soundness lemmas compile without holes. The Jacobi correctness lemma's axiom audit reports only `propext`, `Classical.choice`, and `Quot.sound`; this does not substitute for auditing the complete theorem.
+This proves the finite statement for primes from 829 through one million, with parameter at most 78. It does not prove the unbounded conjecture. **It is not yet an eligible submission:** the catalogue requires one proof file, and the single-file certificate attempts exceeded the memory budget. No official checker acceptance or upstream submission has occurred.
 
-From the repository root:
+The baseline generator emits 500 blocks containing 119,810 witnesses. Ten representative blocks passed in 30.95 seconds with peak RSS 3,993,112 KiB. The full single-file run exceeded its 6,500 MB Lean limit; the table-based experiments also exceeded 6,000 MB. The checker currently uses a 6G cgroup limit. Lean's allocation limit and peak RSS are distinct measurements. A bit-mask approach is under development to reduce the single-file cost.
+
+Reproduce the verified modular theorem, preserving dependency and proof caches:
 
 ```sh
-bash research/a344620-finite/check_environment.sh
-bash research/a344620-finite/check_kernel.sh benchmark
-# Expensive, bounded to 30 minutes and 6,500 MB; currently not a successful verification:
-bash research/a344620-finite/check_kernel.sh full
+source research/a344620-finite/env.sh
+python3 research/a344620-finite/generate_lean.py
+cd "$OMA_FC"
+lake env python3 /absolute/path/to/research/a344620-finite/verify_sharded.py
 ```
+
+The default proof cache is `$HOME/.local/share/oma/a344620-shards-v1`; up to four single-threaded Lean processes run concurrently. Each is limited to 5,000 MB of Lean allocations and 180 seconds. Existing successful modules are reused only when their source, dependency pins, and compiled-output hashes match. Use `--workers 1` to reduce concurrent memory demand.
 
 The parent PR remains open at the head recorded above. Several alternative exact steps were checked and found already solved or covered by pending proofs; no duplicate submissions were made.
 

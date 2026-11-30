@@ -1,0 +1,23 @@
+{
+  "prefix_wall_seconds": 94.98,
+  "prefix_user_seconds": 138.42,
+  "prefix_system_seconds": 6.45,
+  "sample_wall_seconds": 80.66,
+  "sample_kernel_seconds": 71.8,
+  "sample_user_seconds": 77.13,
+  "sample_system_seconds": 3.44,
+  "baseline_kernel_seconds": 83.1,
+  "baseline_wall_seconds": 100.135,
+  "kernel_improvement_fraction": 0.1359807460890493,
+  "sample_size": 30,
+  "projected_890_kernel_plus_prefix_seconds": 2225.0466666666666,
+  "decision": "No full retry: modest improvement does not meet 2x gate or projected 30-minute limit",
+  "axioms_powModF_eq": [
+    "propext",
+    "Quot.sound"
+  ],
+  "exit_codes": [
+    0,
+    0
+  ]
+}

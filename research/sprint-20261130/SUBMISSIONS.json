@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T04:44:35.152287+00:00",
+  "recorded_at": "2026-11-30T05:14:38.564160+00:00",
   "proofs": [
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
@@ -56,6 +56,16 @@
         "artifact": 15347069552,
         "verdict": "accepted; standard axioms only"
       }
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R2.H1.R1.H2.R1.H2",
+      "pr": "https://github.com/lefttosolve2/open-math-agents/pull/138597",
+      "status": "submitted; upstream check, merge, and credit pending",
+      "local_checker": "accepted; exact target guard and standard axioms only",
+      "submission_commit": "aa86e2e92945c219d8d1ef9968de03fbe81efb37",
+      "sha256": "2a7498f0287f339440c5a487d5573814c93f14e92be7abe6314cd7abe4145a2c",
+      "credit_eligibility": "Registered exact step; unsolved, unrefuted, unblocked, and no exact pending PR before submission",
+      "potential_points": 1
     }
   ],
   "score_note": "Correction: prior 2/2/3-point estimates were conditional arithmetic, not valid forecasts. Existing scoring paths exclude the fourth ancestor reduction. Confirmed credited total remains 1; no new points are forecast from these four proofs.",

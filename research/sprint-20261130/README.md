@@ -42,3 +42,14 @@ is only a search aid: identical unqualified symbols can denote different definit
 The proposed Erdős 142 counterexample target is not a submission route: reduction-step
 disproofs are currently disabled by the official tooling. Its hypothetical 11 points are
 withdrawn from forecasts. The A344620 parent remains unmerged as of 04:41 UTC.
+
+## Registered pattern-capture child
+
+The exact Erdos101 child ending R1.H2.R1.H2 passed the unmodified official
+checker, including its exact-target guard and standard-axiom audit, and was
+submitted as PR138597. This adapts the accepted parent proof by OfficialProtonDev
+with all original credits retained. Unlike the four earlier unregistered steps,
+this target has a real registration timestamp and was unsolved, unblocked, and
+without an exact competing PR immediately before submission. It is worth one
+point if accepted first. Upstream acceptance, merge, and credit remain pending.
+See e101-pattern-capture-receipt.json and the local verdict for exact hashes.

@@ -1,0 +1,8 @@
+{
+  "target": "Erdos997.erdos_997.variants.irrational.R1.H1.R1.H1",
+  "verdict": "accepted",
+  "sha256": "9d461b360f119577c64b0e099553f1f1b07270006581061d81c05d793e790d85",
+  "registered_points": 4,
+  "submitted": false,
+  "hold": "Wait until direct8pointparent E997.irrational.R1.H1 PR139972 is credited; submittingchildfirstcan trigger parentclosure andforfeit directaward."
+}

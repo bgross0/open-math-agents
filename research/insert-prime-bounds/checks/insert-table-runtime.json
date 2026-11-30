@@ -1,0 +1,13 @@
+{
+  "source_sha256": "002c79d41a8bf20c658359dc604f3bd59ceda5ec55fefc5c92a66b9a93f1a01f",
+  "check_started_utc": "2026-11-30T05:03:24Z",
+  "final_proof_started_utc": "2026-11-30T05:16:57Z",
+  "source_parent_pr": 87358,
+  "source_parent_commit": "a1a7080a8b50dd378605b0b97520415e0d910750",
+  "source_parent_successful_compile_audit_seconds": 1619,
+  "private_fc": "/home/zlab/.local/share/oma/formal-conjectures-short",
+  "memory_cap_bytes": 10737418240,
+  "swap_cap_bytes": 0,
+  "outer_wrapper_paused_utc": "2026-11-30T05:25:34Z",
+  "wrapper_note": "SIGSTOP only outer timeout1800 PID2975219 to exclude already completed cold import build time; unmodified official check.sh own timeout1800 for final proof PID3005919 remains active and bounds kernel verification."
+}

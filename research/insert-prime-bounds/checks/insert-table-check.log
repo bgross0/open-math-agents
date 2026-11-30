@@ -1,0 +1,6 @@
+Running as unit: oma-short-insert-sparse.service; invocation ID: 7f97b992277c493e88cb5e472523e97d
+          Finished with result: exit-code
+Main processes terminated with: code=exited, status=124/n/a
+               Service runtime: 43min 45.009s
+             CPU time consumed: 54min 15.415s
+                   Memory peak: 5.9G (swap: 0B)

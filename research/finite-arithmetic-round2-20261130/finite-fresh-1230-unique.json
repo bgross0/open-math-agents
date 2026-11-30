@@ -1,0 +1,296 @@
+[
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H1",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R3.H3.R2.H1",
+    "body": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, Nat.Coprime (1 + p ^ e) (p ^ e)\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H2.R3.H3.R2.H1",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R1.H1.R2.H1",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R2.H3.R2.H1",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R2.H1",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R3.H1",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H2",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R1.H3.R3.H1",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R2.H3.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H1.R3.H3.R3.H1",
+    "body": "\u2200 p e : \u2115, (p % 3 = 2 \u2227 Odd e \u2192 3 \u2223 1 + p ^ e) \u2227 ((p % 3 = 1 \u2228 (p % 3 = 2 \u2227 Even e)) \u2192 \u00ac 3 \u2223 1 + p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, (p % 3 = 2 \u2227 Odd e \u2192 3 \u2223 1 + p ^ e) \u2227 ((p % 3 = 1 \u2228 (p % 3 = 2 \u2227 Even e)) \u2192 \u00ac 3 \u2223 1 + p ^ e)\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H1.R3.H3.R3.H1",
+    "body": "\u2200 p e : \u2115, (p % 3 = 2 \u2227 Odd e \u2192 3 \u2223 1 + p ^ e) \u2227 ((p % 3 = 1 \u2228 (p % 3 = 2 \u2227 Even e)) \u2192 \u00ac 3 \u2223 1 + p ^ e)",
+    "sourcebody": "\u2200 p e : \u2115, (p % 3 = 2 \u2227 Odd e \u2192 3 \u2223 1 + p ^ e) \u2227 ((p % 3 = 1 \u2228 (p % 3 = 2 \u2227 Even e)) \u2192 \u00ac 3 \u2223 1 + p ^ e)\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H3",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R2.H2",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < n \u2227 \u220f p \u2208 n.primeFactors, (1 + p ^ n.factorization p) = 2 * n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < n \u2227 \u220f p \u2208 n.primeFactors, (1 + p ^ n.factorization p) = 2 * n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R3.H3.R2.H2",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R2.H2",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < n \u2227 \u220f p \u2208 n.primeFactors, (1 + p ^ n.factorization p) = 2 * n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < n \u2227 \u220f p \u2208 n.primeFactors, (1 + p ^ n.factorization p) = 2 * n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R1.H1.R3.H2.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R2.H3.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R3.H2.R2.H3.R2.H3.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R3.H2.R1.H3.R3.H3.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R3.H2.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H1.R1.H1.R2.H1.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R1.H1.R1.H2.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R2.H1.R1.H1.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R2.H2.R1.H2.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    0 < padicValNat 2 n \u2227 2 ^ padicValNat 2 n + 1 \u2223 n / 2 ^ padicValNat 2 n\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R2.H3.R3.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H1.R2.H3.R3.H3",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192 1 \u2264 n.factorization 2 \u2227 2 ^ n.factorization 2 + 1 \u2223 n / 2 ^ n.factorization 2",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192 1 \u2264 n.factorization 2 \u2227 2 ^ n.factorization 2 + 1 \u2223 n / 2 ^ n.factorization 2\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H3",
+    "source": "Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H1.R2.H3.R3.H3",
+    "body": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192 1 \u2264 n.factorization 2 \u2227 2 ^ n.factorization 2 + 1 \u2223 n / 2 ^ n.factorization 2",
+    "sourcebody": "\u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192 1 \u2264 n.factorization 2 \u2227 2 ^ n.factorization 2 + 1 \u2223 n / 2 ^ n.factorization 2\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R2.H3.R3.H2",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R2.H3",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R3.H2",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R2.H3",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115), (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264 (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R3.H2",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R2.H3",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R1.H3.R3.H2",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R2.H3",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R3.H3.R2.H3",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R2.H3",
+    "body": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3",
+    "sourcebody": "\u2200 (P : Finset \u2115) (e : \u2115 \u2192 \u2115),\n    (P.filter (fun p => p % 3 = 2 \u2227 Odd (e p))).card \u2264\n      (\u220f p \u2208 P, (1 + p ^ e p)).factorization 3\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R3.H3",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R3.H3",
+    "body": "\u2200 n : \u2115, 0 < n \u2192 \u220f p \u2208 n.primeFactors, (1 + p ^ n.factorization p) = 2 * n \u2192\n    (n.primeFactors.erase 2).card \u2264 n.factorization 2 + 1",
+    "sourcebody": "\u2200 n : \u2115, 0 < n \u2192 \u220f p \u2208 n.primeFactors, (1 + p ^ n.factorization p) = 2 * n \u2192\n    (n.primeFactors.erase 2).card \u2264 n.factorization 2 + 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R1.H3.R3.H3",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H2.R1.H3.R3.H3",
+    "body": "\u2200 n : \u2115, 0 < n \u2192 \u220f p \u2208 n.primeFactors, (1 + p ^ n.factorization p) = 2 * n \u2192\n    (n.primeFactors.erase 2).card \u2264 n.factorization 2 + 1",
+    "sourcebody": "\u2200 n : \u2115, 0 < n \u2192 \u220f p \u2208 n.primeFactors, (1 + p ^ n.factorization p) = 2 * n \u2192\n    (n.primeFactors.erase 2).card \u2264 n.factorization 2 + 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R2.H4.R1.H4.R2.H3",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H1.R1.H3",
+    "body": "\u2203 A : \u2115, \u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    (\u2200 p, p.Prime \u2227 p \u2260 2 \u2227 p ^ 2 \u2223 n \u2194 p = 3) \u2192\n    padicValNat 2 n % 976 = 488 \u2192 padicValNat 2 n \u2264 A",
+    "sourcebody": "\u2203 A : \u2115, \u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    (\u2200 p, p.Prime \u2227 p \u2260 2 \u2227 p ^ 2 \u2223 n \u2194 p = 3) \u2192\n    padicValNat 2 n % 976 = 488 \u2192 padicValNat 2 n \u2264 A\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R2.H4.R1.H4.R2.H3",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H1.R1.H3",
+    "body": "\u2203 A : \u2115, \u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    (\u2200 p, p.Prime \u2227 p \u2260 2 \u2227 p ^ 2 \u2223 n \u2194 p = 3) \u2192\n    padicValNat 2 n % 976 = 488 \u2192 padicValNat 2 n \u2264 A",
+    "sourcebody": "\u2203 A : \u2115, \u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    (\u2200 p, p.Prime \u2227 p \u2260 2 \u2227 p ^ 2 \u2223 n \u2194 p = 3) \u2192\n    padicValNat 2 n % 976 = 488 \u2192 padicValNat 2 n \u2264 A\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R2.H4.R1.H4.R2.H2",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H1.R1.H4",
+    "body": "\u2203 A : \u2115, \u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    (\u2200 p, p.Prime \u2227 p \u2260 2 \u2227 p ^ 2 \u2223 n \u2194 p = 3) \u2192\n    padicValNat 2 n % 2384 = 1192 \u2192 padicValNat 2 n \u2264 A",
+    "sourcebody": "\u2203 A : \u2115, \u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    (\u2200 p, p.Prime \u2227 p \u2260 2 \u2227 p ^ 2 \u2223 n \u2194 p = 3) \u2192\n    padicValNat 2 n % 2384 = 1192 \u2192 padicValNat 2 n \u2264 A\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R2.H4.R2.H2",
+    "source": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R2.H4.R2.H2",
+    "body": "\u2203 A : \u2115, \u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    (\u2200 p, p.Prime \u2227 p \u2260 2 \u2227 p ^ 2 \u2223 n \u2194 p = 3) \u2192\n    (\u2203 k \u2208 ({383, 397, 409, 419} : Finset \u2115), padicValNat 2 n % (16 * k) = 8 * k) \u2192\n    padicValNat 2 n \u2264 A",
+    "sourcebody": "\u2203 A : \u2115, \u2200 n : \u2115, Erdos1052.IsUnitaryPerfect n \u2192\n    (\u2200 p, p.Prime \u2227 p \u2260 2 \u2227 p ^ 2 \u2223 n \u2194 p = 3) \u2192\n    (\u2203 k \u2208 ({383, 397, 409, 419} : Finset \u2115), padicValNat 2 n % (16 * k) = 8 * k) \u2192\n    padicValNat 2 n \u2264 A\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R2.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R4.H1.R4.H1",
+    "body": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1",
+    "sourcebody": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H1.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R4.H1.R4.H1",
+    "body": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1",
+    "sourcebody": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R2.H1.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R4.H1.R4.H1",
+    "body": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1",
+    "sourcebody": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H2.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R4.H1.R4.H1",
+    "body": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1",
+    "sourcebody": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R3.H2.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R4.H1.R4.H1",
+    "body": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1",
+    "sourcebody": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1\n\n\n",
+    "match": "alpha"
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H1.R1.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R4.H1.R4.H1",
+    "body": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1",
+    "sourcebody": "\u2200 c a : \u2115, \u2200 S : Finset \u2115, Odd c \u2192 1 \u2264 a \u2192 (\u2200 p \u2208 S, p.Prime \u2227 \u00ac p \u2223 2 ^ a * c) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)) * (\u220f p \u2208 S, (1 + p)) =\n      (2 * (2 ^ a * c)) * (\u220f p \u2208 S, p) \u2192\n    (\u220f q \u2208 (2 ^ a * c).primeFactors, (1 + q ^ (2 ^ a * c).factorization q)).factorization 2\n      + \u2211 p \u2208 S, (1 + p).factorization 2 = a + 1\n\n\n",
+    "match": "alpha"
+  }
+]

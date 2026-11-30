@@ -1,0 +1,1 @@
+{"witness": null, "product_limit": 1000000000000000000, "tested": 66061, "max_steps": [9, 15625], "seconds": 16.74928206310142, "stops": {"cycle": 0, "step_cap": 0, "bit_cap": 65825}, "iteration_cap": 30, "intermediate_bit_cap": 2000}

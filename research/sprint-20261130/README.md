@@ -1,9 +1,11 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős 1052 conjecture.
-Three proofs passed the unmodified official local checker and were submitted under bgross0.
+Four proofs passed the unmodified official local checker and were submitted under bgross0.
 The smooth-cube proof also passed upstream CI run 46352613940 (artifact 15346478413).
 The prime-factor-count proof passed upstream CI run 46352870626 (artifact 15347032749).
+The bounded-support proof passed upstream CI run 46353490706 (artifact 15347740024).
+The power-four ratio proof passed upstream CI run 46354098185 (artifact 15347069552).
 All inspected axiom audits report only propext, Classical.choice, and Quot.sound.
 No merge or point credit is claimed by this record. See SUBMISSIONS.json for targets and PRs.
 
@@ -29,3 +31,14 @@ requires a registered step. These exact proofs remain kernel-valid and submitted
 but currently cannot earn points through the existing scoring paths.
 The file-backed problem API fallback is not evidence of scoring eligibility.
 Future points work must check actual registration before proof development.
+
+## Eligibility audit update
+
+A proof of an ancestor is not by itself evidence that a registered child is ineligible.
+Eligibility screening must check the exact registered ID, its current solved/refuted/blocked
+state, exact accepted proof, and credible competing submissions. Normalized statement text
+is only a search aid: identical unqualified symbols can denote different definitions.
+
+The proposed Erdős 142 counterexample target is not a submission route: reduction-step
+disproofs are currently disabled by the official tooling. Its hypothetical 11 points are
+withdrawn from forecasts. The A344620 parent remains unmerged as of 04:41 UTC.

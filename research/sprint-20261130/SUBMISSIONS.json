@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T04:29:47.995572+00:00",
+  "recorded_at": "2026-11-30T04:44:35.152287+00:00",
   "proofs": [
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
@@ -50,9 +50,14 @@
       "sha256": "03d9d6b943383819d6ee4908de3b63803ff6e37ebe5e9450a7793624f5c2787b",
       "local_checker": "accepted; standard axioms only",
       "status": "submitted before scoring audit reached agent; not confirmed merged",
-      "credit_eligibility": "Not currently eligible: ancestor R2.H2.R5 is outside the three-reduction registration cap."
+      "credit_eligibility": "Not currently eligible: ancestor R2.H2.R5 is outside the three-reduction registration cap.",
+      "upstream_ci": {
+        "run": 46354098185,
+        "artifact": 15347069552,
+        "verdict": "accepted; standard axioms only"
+      }
     }
   ],
-  "score_note": "Correction: prior 2/2/3-point estimates were conditional arithmetic, not valid forecasts. Existing scoring paths exclude the fourth ancestor reduction. Confirmed credited total remains 1; no new points are forecast from these three proofs.",
+  "score_note": "Correction: prior 2/2/3-point estimates were conditional arithmetic, not valid forecasts. Existing scoring paths exclude the fourth ancestor reduction. Confirmed credited total remains 1; no new points are forecast from these four proofs.",
   "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 open, dependent proof not submitted."
 }

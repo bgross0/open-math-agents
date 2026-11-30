@@ -7,6 +7,7 @@
   "local_verdict": "accepted",
   "registered_points": 8,
   "awarded_points": null,
-  "status": "submitted, pending CI/merge/ledger",
-  "timestamp": "2026-11-30T05:56:06.495627+00:00"
+  "status": "local and upstream CI accepted; pending merge/ledger",
+  "timestamp": "2026-11-30T05:56:06.495627+00:00",
+  "upstream_verdict": "accepted"
 }

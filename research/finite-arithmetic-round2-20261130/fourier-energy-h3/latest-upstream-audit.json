@@ -1,0 +1,50 @@
+{
+  "base": "e09afd7f5ac5cf12806db302e6d5869f4ff29ac8",
+  "latest": "2ff2789a6005478bfde64baf83f9a113fe8a5566",
+  "files": {
+    "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R3.H2.R1.H1.R1.lean": {
+      "sha256": "28c4ad00bbffd42be6bf735f6ca7c4645d3a9174363f82601757c2fad69c6398",
+      "unchanged": true
+    },
+    "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R3.H2.R1.lean": {
+      "sha256": "495f70b78c4ad24489458b249cc162953ac1bb201255845ef4a0059c9f2e88f9",
+      "unchanged": true
+    },
+    "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R3.lean": {
+      "sha256": "ceaea6d11c8d11aa8eb27e6ef1901a2347e9054aa98e49f728c6e8964fbdb51c",
+      "unchanged": true
+    },
+    "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.lean": {
+      "sha256": "da49d2664046ded8d9462757004ee652b4761d67a91d0856613d9c919422a4b6",
+      "unchanged": true
+    },
+    "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.lean": {
+      "sha256": "3b96acd52213a23dfe0c64a457738237ff593b2b79fbb4c6b970a225b51407a6",
+      "unchanged": true
+    },
+    "reductions/Erdos142.erdos_142.variants.lower.R2.H1.R1.lean": {
+      "sha256": "b8d4c38570a60900e2110e4277bc5714cc9dcbd00151281870cfcc40eadff3a5",
+      "unchanged": true
+    },
+    "reductions/Erdos142.erdos_142.variants.lower.R2.lean": {
+      "sha256": "a8fd875ebccaca875caa693d957f1c50aaa6d47af5cb17136e51867496d1cf81",
+      "unchanged": true
+    },
+    "tools/check.sh": {
+      "sha256": "538c43d67e9af68d9afac301b4dac37856b7d285c42577dd7a5119590cfe7d96",
+      "unchanged": true
+    },
+    "tools/lint.py": {
+      "sha256": "d35977cd0603285f939cfd7532185f5134316d4ad2c6ac6707d97f51c9558f59",
+      "unchanged": true
+    },
+    "data/catalog.json": {
+      "sha256": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+      "unchanged": true
+    },
+    "tools/oma_audit.lean": {
+      "sha256": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c",
+      "unchanged": true
+    }
+  }
+}

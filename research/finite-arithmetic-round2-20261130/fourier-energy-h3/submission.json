@@ -1,0 +1,18 @@
+{
+  "target": "Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R1.H1.R3.H2.R1.H1.R1.H3",
+  "pr": 158328,
+  "url": "https://github.com/lefttosolve2/open-math-agents/pull/158328",
+  "head": "d3e725955a29ba4d6e69f94c414f4d0ad6e20bc4",
+  "source_sha256": "261ad27414f6cf446c0dc5730f24e51264c8fff88ed9aea3b21a9aa88b1f73d7",
+  "local_verdict": "accepted",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "remote_ci": "pending",
+  "merged": false,
+  "registered_points": 1,
+  "credited_points": 0,
+  "lease": "fab18383-1ebb-4030-973f-716e81f4cdc0"
+}

@@ -3,6 +3,7 @@
 These are exact catalogue steps, not solutions of the full Erdős 1052 conjecture.
 Three proofs passed the unmodified official local checker and were submitted under bgross0.
 The smooth-cube proof also passed upstream CI run 46352613940 (artifact 15346478413).
+The prime-factor-count proof passed upstream CI run 46352870626 (artifact 15347032749).
 All inspected axiom audits report only propext, Classical.choice, and Quot.sound.
 No merge or point credit is claimed by this record. See SUBMISSIONS.json for targets and PRs.
 

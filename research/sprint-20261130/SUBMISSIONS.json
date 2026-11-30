@@ -6,21 +6,35 @@
       "pr": "https://github.com/lefttosolve2/open-math-agents/pull/136584",
       "expected_points_if_credited": 3,
       "status": "submitted, not confirmed merged",
-      "local_checker": "accepted; standard axioms only"
+      "local_checker": "accepted; standard axioms only",
+      "submission_commit": "905c7108fb6f67eadf1fbcde26e1f0ccbf1cb4ab",
+      "sha256": "0725850fb2473f9b4c2bca92a34a0e9799ec3faab7d79da5b5ef53ca5da3dad1",
+      "upstream_ci": {
+        "run": 46352613940,
+        "verdict": "accepted; standard axioms only"
+      }
     },
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H1.R1.H2",
       "pr": "https://github.com/lefttosolve2/open-math-agents/pull/136617",
       "expected_points_if_credited": 2,
       "status": "submitted, not confirmed merged",
-      "local_checker": "accepted; standard axioms only"
+      "local_checker": "accepted; standard axioms only",
+      "submission_commit": "32d2f440c2436b1c4fbbce88f959ecdaf82e3c6b",
+      "sha256": "6037c53e1260c35f8e39d1507a72445a507ae3babf786461144f4476ab09d4df",
+      "upstream_ci": {
+        "run": 46352870626,
+        "verdict": "accepted; standard axioms only"
+      }
     },
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H1.R1.H3",
       "pr": "https://github.com/lefttosolve2/open-math-agents/pull/136895",
       "expected_points_if_credited": 2,
       "status": "submitted, not confirmed merged",
-      "local_checker": "accepted; standard axioms only"
+      "local_checker": "accepted; standard axioms only",
+      "submission_commit": "6c251c31443a71089df000a02afd18b5d749a056",
+      "sha256": "6dd5f3274ec4a68f61e8f00dd1add4e5991c986e8de1bd0175ebf73cbb9a40b3"
     }
   ],
   "score_note": "Expected step points derive from parent splits; they are not credited points. Profile last verified at 1 point.",

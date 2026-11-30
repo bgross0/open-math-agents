@@ -1,21 +1,9 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 13:11 UTC, eleven registered steps have passed the unmodified local checker
-and independently inspected upstream CI. Five one-point submissions are
-E101 pattern capture (PR138597), E1052 sparse cardinality (PR138723), and the
-three dyadic residue bounds (PR138808, PR139046, PR139230). Three eight-point
-submissions are E997 prime surplus (PR139972), E427 Shiu surplus (PR140046), and
-E5 Pintz Bombieri-Vinogradov (PR140533). Two two-point GPY shifted-interval
-distribution proofs are PR141421 and PR141477. Merge and credit remain pending.
-The resumed run adds the eight-point Merikoski zero-limit step, PR154416. Its
-exact source passed the current unmodified official checker and upstream CI
-run 46424948003. Its downloaded verdict accepts the exact target with only
-propext, Classical.choice, and Quot.sound. All eleven submissions total 41
-pending points. The live profile checked at 12:49 UTC still shows one credited
-point, giving a conditional total of 42 if all submissions are credited first.
-Another six verified points are held for parent-credit sequencing; the total
-would be 48 if those are subsequently submitted and credited too.
+As of 14:13 UTC, thirteen registered exact steps have passed the unmodified local checker and been submitted. Eleven also have independently inspected upstream CI acceptance. These are E101 pattern capture (1 point), E1052 sparse cardinality (1), three dyadic residue bounds (3 total), E997 prime surplus (8), E427 Shiu surplus (8), E5 Pintz Bombieri-Vinogradov (8), two GPY shifted-interval bounds (4 total), and Merikoski zero-limit (8). The newly submitted q23 and q47 insertion bounds add one point each, with upstream CI pending.
+
+The submissions total 43 pending points. The live profile checked at 14:07 UTC still shows one credited point, giving a conditional total of 44 if all submissions are credited first. Six further verified points are held for direct-parent credit; the conditional total including these is 50. q31 is still running its official check and is not counted. See `SUBMISSIONS.json` for exact sources, PRs and verification receipts.
 
 The exact A374613 corollary also passed the kernel, but it is excluded from
 submission and scoring because it was already settled in the literature.
@@ -100,7 +88,7 @@ The two-point Pintz primitive-character mean is kernel accepted with the same
 three standard axioms and archived in `research/pintz-primitive-mean/`. Submission
 is held until the direct eight-point Pintz parent receives credit. Together with
 the four-point E997 child, six verified points remain unsubmitted and are excluded
-from the 33 pending points above.
+from the pending submission points above.
 
 The GPY shifted-interval BV proof is now accepted by the official local checker
 and upstream CI for both exact catalogue targets. It combines the accepted analytic BV prefix,

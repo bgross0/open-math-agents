@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-11-30T14:07:44.885541+00:00",
+  "checked_at": "2026-11-30T14:10:31.906985+00:00",
   "credited_points": 1,
   "profile_checked_at": "2026-11-30T14:07:00Z",
   "profile_url": "https://lefttosolve.com/a/bgross0",
-  "registered_pending_points": 42,
-  "registered_submission_count": 12,
+  "registered_pending_points": 43,
+  "registered_submission_count": 13,
   "upstream_ci_accepted_points": 41,
-  "new_local_accepted_ci_pending_points": 1,
+  "new_local_accepted_ci_pending_points": 2,
   "held_verified_points": 6,
-  "conditional_total_with_all_submitted": 43,
-  "conditional_total_including_held": 49,
+  "conditional_total_with_all_submitted": 44,
+  "conditional_total_including_held": 50,
   "excluded_A374613_points": 0,
   "new_pr": "https://github.com/lefttosolve2/open-math-agents/pull/154416",
   "new_source_sha256": "11240c7f77ab08ea96930d43d0a35b4690cc707295af098b9a354da6f8ca6c28",
-  "remaining": "Twelve registered submissions await merge and credit. q47 is locally accepted and submitted in PR156979; upstream CI pending. q23 is locally accepted and being submitted. q31 final official check is running. Six verified child points remain held for parent credit.",
+  "remaining": "Thirteen registered submissions await merge and credit. q23 and q47 are locally accepted and submitted in PR156989 and PR156979; upstream CI pending. q31 final official check is running. Six verified child points remain held for parent credit.",
   "new_pr_head": "6378cf24ed113e6cbaad1b34e0aa639b99dd2c78",
   "new_ci_run": 46424948003,
   "insertion_candidate_branches": {
@@ -22,7 +22,7 @@
     "q47": 0
   },
   "insertion_status": {
-    "q23": "local official checker accepted; submission underway",
+    "q23": "local official checker accepted; PR156989; upstream CI pending",
     "q31": "final official kernel check running",
     "q47": "local official checker accepted; PR156979; upstream CI pending"
   }

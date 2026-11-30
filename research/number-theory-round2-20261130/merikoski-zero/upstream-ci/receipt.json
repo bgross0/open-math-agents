@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-30T13:11:00Z",
+  "pr": 154416,
+  "run": 46424948003,
+  "head": "6378cf24ed113e6cbaad1b34e0aa639b99dd2c78",
+  "artifact": 15381086167,
+  "artifact_sha256": "56fc892dd8406f80a7428cf8fc0ad463dc588cddd882efb4043ac6dfc3d2f8bc",
+  "source_sha256": "11240c7f77ab08ea96930d43d0a35b4690cc707295af098b9a354da6f8ca6c28",
+  "verdict": "accepted",
+  "target": "OMA.R_Erdos5_erdos_5_variants_merikoski_R1.H1",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "merge_and_credit": "pending"
+}

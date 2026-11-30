@@ -1,7 +1,7 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 12:55 UTC, ten registered steps have passed the unmodified local checker
+As of 13:11 UTC, eleven registered steps have passed the unmodified local checker
 and independently inspected upstream CI. Five one-point submissions are
 E101 pattern capture (PR138597), E1052 sparse cardinality (PR138723), and the
 three dyadic residue bounds (PR138808, PR139046, PR139230). Three eight-point
@@ -9,8 +9,9 @@ submissions are E997 prime surplus (PR139972), E427 Shiu surplus (PR140046), and
 E5 Pintz Bombieri-Vinogradov (PR140533). Two two-point GPY shifted-interval
 distribution proofs are PR141421 and PR141477. Merge and credit remain pending.
 The resumed run adds the eight-point Merikoski zero-limit step, PR154416. Its
-exact source passed the current unmodified official checker; upstream checks
-had not started at the latest inspection. All eleven submissions total 41
+exact source passed the current unmodified official checker and upstream CI
+run 46424948003. Its downloaded verdict accepts the exact target with only
+propext, Classical.choice, and Quot.sound. All eleven submissions total 41
 pending points. The live profile checked at 12:49 UTC still shows one credited
 point, giving a conditional total of 42 if all submissions are credited first.
 Another six verified points are held for parent-credit sequencing; the total

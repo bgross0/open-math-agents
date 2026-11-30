@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2026-11-30T06:42:32.188785+00:00",
+  "pr": "https://github.com/lefttosolve2/open-math-agents/pull/141421",
+  "head": "f75819bafe47a7b485b82e0a9baa0c744553eb4c",
+  "author": "bgross0",
+  "state": "open",
+  "merged": false,
+  "target": "Erdos5.erdos_5.variants.goldston_pintz_yildirim.R1.H3.R1.H1",
+  "source_sha256": "f7f410f7a14674ef82551c77f3b003bff3f4f61e8c49cb4cdadec9306206bc81",
+  "local_verdict": "accepted",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "checker_exit": 0,
+  "checker_wall_seconds": 162.432,
+  "checker_cpu_seconds": 581.5,
+  "memory_peak_systemd": "2.2G",
+  "resources": {
+    "memory_limit_gib": 6,
+    "swap_limit_bytes": 0,
+    "cpu_quota_percent": 400,
+    "lean_threads": 4,
+    "tasks_max": 1024
+  },
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "potential_points": 2,
+  "credit_status": "pending"
+}

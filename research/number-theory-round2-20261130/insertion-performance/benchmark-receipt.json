@@ -51,6 +51,16 @@
       "system_seconds": 10.5,
       "kernel_seconds": 119,
       "charged_peak_observed_bytes": 3094061056
+    },
+    "balanced_leaf50": {
+      "accepted": true,
+      "wall_seconds": 122.21,
+      "user_seconds": 118.41,
+      "system_seconds": 3.87,
+      "kernel_seconds": 112,
+      "charged_peak_observed_bytes": 1243602944,
+      "core_compile_seconds": 10.26,
+      "core_bytes": 14386
     }
   },
   "archived_source_hashes": {
@@ -61,6 +71,8 @@
     "NumberPrefixProfile.lean": "28c01c42076e55a402d1cb263e1b35e83043b24cec56a927c4972a7ac3f323fb",
     "NumberBranchBatch10.lean": "2f10c884a3a8ebd1bf81c5e8ba2a2061939f72e36c97d4eb31d0ea5a109c2220",
     "NumberBranchBaseline.lean": "52c2d1e45baaed38f7272b3c9eaa8babab7ab9c674f2ef9df013fe23a9e002cf",
-    "NumberBranchCached.lean": "fb30603ad7e22186694fdb84bb96d50da2570f08013f00447ed980dc40b93d66"
+    "NumberBranchCached.lean": "fb30603ad7e22186694fdb84bb96d50da2570f08013f00447ed980dc40b93d66",
+    "NumberBranchLeaf.lean": "af0e0239eb50de0cc30873134cd505d38b8c9138438d4e807b56474fed312c0d",
+    "NumberLeafCore.lean": "4f9b219b94d6c4d4923f1027eb0892871184ccf1032da45216b840afe5798312"
   }
 }

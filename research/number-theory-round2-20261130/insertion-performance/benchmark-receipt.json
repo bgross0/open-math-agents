@@ -61,6 +61,26 @@
       "charged_peak_observed_bytes": 1243602944,
       "core_compile_seconds": 10.26,
       "core_bytes": 14386
+    },
+    "exact_small_divisor_prefilter50": {
+      "accepted": true,
+      "wall_seconds": 126.23,
+      "user_seconds": 122.2,
+      "system_seconds": 3.71,
+      "kernel_seconds": 116,
+      "charged_peak_observed_bytes": 1252376576,
+      "prefix_compile_seconds": 98.2,
+      "note": "Preserves original Fermat test exactly; all literal support tables revalidated."
+    },
+    "async_named_kernel50": {
+      "accepted": true,
+      "wall_seconds": 123.04,
+      "user_seconds": 119.06,
+      "system_seconds": 6.67,
+      "profiler_cumulative_kernel_seconds": 2910,
+      "charged_peak_observed_bytes": 3109437440,
+      "threads_flag": "-j4",
+      "note": "Initial no-j4 run interrupted for thread configuration; restarted with explicit -j4. Async task waiting is counted repeatedly in profiler cumulative time; this is not actual CPU usage."
     }
   },
   "archived_source_hashes": {
@@ -73,6 +93,9 @@
     "NumberBranchBaseline.lean": "52c2d1e45baaed38f7272b3c9eaa8babab7ab9c674f2ef9df013fe23a9e002cf",
     "NumberBranchCached.lean": "fb30603ad7e22186694fdb84bb96d50da2570f08013f00447ed980dc40b93d66",
     "NumberBranchLeaf.lean": "af0e0239eb50de0cc30873134cd505d38b8c9138438d4e807b56474fed312c0d",
-    "NumberLeafCore.lean": "4f9b219b94d6c4d4923f1027eb0892871184ccf1032da45216b840afe5798312"
+    "NumberLeafCore.lean": "4f9b219b94d6c4d4923f1027eb0892871184ccf1032da45216b840afe5798312",
+    "NumberPrefixPrefilter.lean": "74590a25ddded1fd73824d907b82b21bf1bf1ec07d43c3ae36e939c0b936ca72",
+    "NumberBranchPrefilter.lean": "4192d251cb12c32766ba6f9f00df8804ad3594fad74ef42b618aceb05e1fb11d",
+    "NumberBranchAsync.lean": "f521a1c7074232c59ad68213a5d1dd0293c4ebd14a4a0af5f83b1237a4a32587"
   }
 }

@@ -1,0 +1,74 @@
+NumberBranchAsync.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+type checking took 2s
+type checking took 5.05s
+type checking took 7.82s
+type checking took 9.71s
+type checking took 13.3s
+type checking took 15.6s
+type checking took 20s
+type checking took 22.8s
+type checking took 24.7s
+type checking took 26s
+type checking took 28.1s
+type checking took 30.7s
+type checking took 32.4s
+type checking took 34s
+type checking took 36.2s
+type checking took 39s
+type checking took 41.4s
+type checking took 42.6s
+type checking took 43.9s
+type checking took 45.3s
+type checking took 48.3s
+type checking took 51s
+type checking took 52.3s
+type checking took 54s
+type checking took 55.3s
+type checking took 57s
+type checking took 58.2s
+type checking took 60.1s
+type checking took 63.2s
+type checking took 65.5s
+type checking took 67.9s
+type checking took 70.5s
+type checking took 72.9s
+type checking took 76.2s
+type checking took 78.9s
+type checking took 80.8s
+type checking took 83.1s
+type checking took 85.7s
+type checking took 88.1s
+type checking took 90.7s
+type checking took 93.1s
+type checking took 94.8s
+type checking took 96.8s
+type checking took 99.5s
+type checking took 103s
+type checking took 104s
+type checking took 107s
+type checking took 109s
+type checking took 111s
+type checking took 113s
+cumulative profiling times:
+	attribute application 2ms
+	compilation (IR) 3.79ms
+	compilation (LCNF base) 39.9ms
+	compilation (LCNF impure) 24.2ms
+	compilation (LCNF mono) 33.8ms
+	elaboration 629ms
+	fix level params 1.73ms
+	instantiate metavars 2.13ms
+	let-to-have transformation 34.4ms
+	linting 1.08s
+	module linting 0.00135ms
+	overlappingInstancesLinter 35.8ms
+	parsing 51.7ms
+	process pre-definitions 41.4ms
+	share common exprs 9.6ms
+	tactic execution 47.6ms
+	tacticAnalysis 147ms
+	type checking 2.91e+03s
+	typeclass inference 189ms
+wall=123.04 user=119.06 system=6.67 maxRSS_KiB=10147512

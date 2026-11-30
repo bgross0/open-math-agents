@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T14:24:37.898264+00:00",
+  "recorded_at": "2026-11-30T14:30:50.230815+00:00",
   "proofs": [
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
@@ -281,13 +281,15 @@
     {
       "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1.R1.H2",
       "pr": "https://github.com/lefttosolve2/open-math-agents/pull/157144",
-      "submission_commit": "43998703d1c325b5b339b35eb48436d4403b8d71",
+      "submission_commit": "2a4cdf4a9696710939bbeab979ed208a0bcabd1a",
       "sha256": "7d2d47126d00316b16c405a5458a64ad8d042fa25e909741d8d2e7078940cba8",
       "source_path": "research/number-theory-round2-20261130/insertion-specialization/q31-candidate.lean",
       "status": "local official checker accepted; upstream CI, merge and credit pending",
       "local_checker": "accepted; exact target guard and standard axioms only",
       "credit_eligibility": "Registered exact one-point step; fresh lease and exact API and pending-PR checks before submission",
-      "potential_points": 1
+      "potential_points": 1,
+      "initial_submission_commit": "43998703d1c325b5b339b35eb48436d4403b8d71",
+      "source_preserving_refresh": "One audited rebase after15minutes without a visible Actions run; proof/import/checker hashes unchanged. Cached desk queue evidence arrived after push began, so a missing event was not established; no further refresh planned."
     }
   ],
   "score_note": "Profile refreshed at 14:07 UTC shows 1 credited point. Fourteen registered submissions total 44 potential new points: 42 have local and upstream CI acceptance; q31 and q47 have local acceptance with upstream CI pending. Conditional total 45. Six further verified points remain held until direct-parent credit, yielding 51 only if all qualify and are credited first. Four unregistered submissions and the literature-excluded A374613 corollary contribute 0.",

@@ -2,7 +2,7 @@
   "observed_at": "2026-11-30T14:29:37.147153+00:00",
   "snapshot_as_of": "2026-11-30T14:20:18.875Z",
   "source": "https://lefttosolve.com/api/pending?handle=bgross0",
-  "q31": "queued in cached14:20 snapshot; agent received queue evidence after the one authorized audited source-preserving rebase/push had already launched at14:28. Remote confirmation pending; no further refresh planned.",
+  "q31": "One authorized audited source-preserving refresh completed to2a4cdf4a9696710939bbeab979ed208a0bcabd1a. Cached14:20 evidence shows original queued; source refresh was already in flight when this evidence arrived. No further refresh planned.",
   "q47": "submission recorded in snapshot; one subsequent source-preserving refresh performed",
   "q23": "independent exact-head CI artifact accepted; pending API misses PR in its cached list",
   "scope": "Scheduling diagnostics only. Desk list refreshes every 15 minutes and does not supersede immutable GitHub CI verdicts or current profile credit. Its wait estimates concern checking, not merging or credit."

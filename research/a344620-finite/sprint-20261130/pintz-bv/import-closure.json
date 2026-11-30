@@ -1,0 +1,8 @@
+{
+  "base": "cb8ae4a57c410fb82e52efcf153f1a88371f350e",
+  "source": "/home/zlab/GitHub/oma-sprint-finite",
+  "files": {
+    "proofs/Erdos5.erdos_5.variants.pintz.R2.H1.lean": "483bc3ed519ff531a2fac17f9fb0143620772dd3d48eb3fe73dff8c86d0a1626",
+    "reductions/Erdos5.erdos_5.variants.pintz.R2.lean": "fb23856fbcc76b1be1365585df15168afc6ee17befb36083e4f90668d4e547c1"
+  }
+}

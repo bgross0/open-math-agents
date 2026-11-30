@@ -51,5 +51,6 @@ submitted as PR138597. This adapts the accepted parent proof by OfficialProtonDe
 with all original credits retained. Unlike the four earlier unregistered steps,
 this target has a real registration timestamp and was unsolved, unblocked, and
 without an exact competing PR immediately before submission. It is worth one
-point if accepted first. Upstream acceptance, merge, and credit remain pending.
+point if accepted first. Upstream CI run 46358226786 also accepted the exact target (artifact 15349342345),
+independently inspected with the same three permitted axioms. Merge and credit remain pending.
 See e101-pattern-capture-receipt.json and the local verdict for exact hashes.

@@ -1,0 +1,142 @@
+{
+  "checked_at": "2026-11-30T15:15:21.520623+00:00",
+  "scope": "Candidate rows16 through32 of the fresh delta scan. One existing exact proof file is sufficient to exclude a target; grouped searches are not claimed exhaustive.",
+  "records": [
+    {
+      "target": "Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R2.H3.R3.H2",
+      "pr": 154611,
+      "files": [
+        "proofs/Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R2.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R1.H3.R3.H2",
+      "pr": 154568,
+      "files": [
+        "proofs/Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R1.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R2.H3.R3.H2",
+      "pr": 154431,
+      "files": [
+        "proofs/Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R2.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R2.H3.R3.H2",
+      "pr": 154294,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R2.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R1.H3.R3.H2",
+      "pr": 154255,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R1.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R1.H3.R3.H2",
+      "pr": 154159,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R1.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R2.H3.R3.H2",
+      "pr": 154116,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R2.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R2.H3.R3.H2",
+      "pr": 153802,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R2.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R2.H3.R3.H2",
+      "pr": 153679,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R2.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R1.H3.R3.H2",
+      "pr": 153637,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R1.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R3.H3.R3.H2",
+      "pr": 153571,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R3.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R2.H3.R3.H2",
+      "pr": 153520,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R2.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R3.H3.R3.H2",
+      "pr": 153599,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R3.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H3.R3.H2",
+      "pr": 110494,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H1.R3.H2.R1.H2.R2.H3.R3.H2",
+      "pr": 154827,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H1.R3.H2.R1.H2.R2.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R3.H3.R3.H2",
+      "pr": 153259,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R3.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    },
+    {
+      "target": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1.H3.R3.H2",
+      "pr": 110338,
+      "files": [
+        "proofs/Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1.H3.R3.H2.lean"
+      ],
+      "exact_proof_path": true
+    }
+  ]
+}

@@ -16,7 +16,11 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "upstream_ci": "pending",
+  "upstream_ci": {
+    "run": 46447322384,
+    "artifact": 15392577128,
+    "verdict": "accepted"
+  },
   "merged": false,
   "registered_points": 1,
   "source_author": "parker-spec",

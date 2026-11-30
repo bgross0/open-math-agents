@@ -1,0 +1,138 @@
+[
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R2.H2.R2.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R3.H2.R1.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R2.H2.R1.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R3.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R1.H2.R3.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R3.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H2.R1.H2.R2.H1.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H1.R3.H2.R1.H2.R2.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R3.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R1.H3.R3.H2",
+    "source": "Erdos101.erdos_101.R2.H1.R2.H2.R1.H2.R1.H3.R3.H2",
+    "body": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree",
+    "sourcebody": "\u2200 F : MvPolynomial (Fin 2) \u211d, (MvPolynomial.pderiv 1 F).totalDegree \u2264 F.totalDegree\n\n",
+    "match": "alpha",
+    "points": 1
+  }
+]

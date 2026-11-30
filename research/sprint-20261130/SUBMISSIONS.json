@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T15:13:54.767075+00:00",
+  "recorded_at": "2026-11-30T15:16:41.122977+00:00",
   "proofs": [
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
@@ -342,10 +342,22 @@
       "submission_commit": "1cd735169eb59f09f31b527a7fc068927d54b8fa",
       "source_path": "research/fourier-adapters-20261130/fourth/solution.lean",
       "sha256": "456d6ecd513d20ab4793c5bd64da4ba6bee75e58a8b2c5925efd6b8601f09ed5",
-      "status": "local official checker accepted; upstream CI, merge and credit pending",
+      "status": "local and upstream official checkers accepted; merge and credit pending",
       "local_checker": "accepted; exact target guard and standard axioms only",
       "credit_eligibility": "Registered exact one-point step; fresh lead lease with no teammates, exact API and competing-file checks before submission",
-      "potential_points": 1
+      "potential_points": 1,
+      "upstream_ci": {
+        "run": 46447322384,
+        "artifact": 15392577128,
+        "artifact_sha256": "e06c3e19f2aa94a3561f077bb66101e43611b5b60344f2c852d8b8178381a5bb",
+        "head": "1cd735169eb59f09f31b527a7fc068927d54b8fa",
+        "verdict": "accepted",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
     },
     {
       "target": "Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H2.R2.H1.R1.H3",
@@ -353,12 +365,24 @@
       "submission_commit": "f3fdeea8d268a26496d924f2b447ea27c7aac1b1",
       "source_path": "research/fourier-adapters-20261130/fifth/solution.lean",
       "sha256": "0d5936cb5d49e44e83ca57f8073fe9fd828de7e6ac3ee435989667fa4225ed50",
-      "status": "local official checker accepted; upstream CI, merge and credit pending",
+      "status": "local and upstream official checkers accepted; merge and credit pending",
       "local_checker": "accepted; exact target guard and standard axioms only",
       "credit_eligibility": "Registered exact one-point step; fresh lead lease with no teammates, exact API and competing-file checks before submission",
-      "potential_points": 1
+      "potential_points": 1,
+      "upstream_ci": {
+        "run": 46446556705,
+        "artifact": 15391493895,
+        "artifact_sha256": "b3b9013c51212ab08cc8761f797821bf59c160b8830c143987bf9d5948f1ea27",
+        "head": "f3fdeea8d268a26496d924f2b447ea27c7aac1b1",
+        "verdict": "accepted",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
     }
   ],
-  "score_note": "Profile checked 15:13 UTC shows 1 credited point. Nineteen registered submissions total 49 potential new points; 43 have local and upstream CI acceptance. Conditional total: 50 if all are credited first. Six verified child points remain held for parent credit; conditional total including held proofs: 56. Four unregistered submissions and the literature-excluded A374613 proof contribute zero.",
+  "score_note": "Profile checked 15:13 UTC shows 1 credited point. Nineteen registered submissions total 49 potential new points; 45 have local and upstream CI acceptance. Conditional total: 50 if all are credited first. Six verified child points remain held for parent credit; conditional total including held proofs: 56. Four unregistered submissions and the literature-excluded A374613 proof contribute zero.",
   "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 remains open at 14:38 UTC, dependent proof not submitted."
 }

@@ -21,5 +21,10 @@
   ],
   "points_registered": 1,
   "points_credited": false,
-  "lease": "released submitted"
+  "lease": "released submitted",
+  "upstream_ci": {
+    "run": 46446556705,
+    "artifact": 15391493895,
+    "verdict": "accepted"
+  }
 }

@@ -1,6 +1,8 @@
 # A344620 finite H1 — ZLab handoff
 
-Status checked November 30, 2026 UTC: upstream [PR #119934](https://github.com/lefttosolve2/open-math-agents/pull/119934) remains open at head 09e231c92ba65102edb8d5155657c9eb89c0ffd6. No accepted H1 entry yet. Do not submit dependent proof until parent is accepted and exact step is available. Recheck upstream and competing PRs before investing or submitting. This branch contains research only, not an upstream solution. Read PROMPT.md.
+Status checked November 30, 2026 at 14:08 UTC: upstream [PR #119934](https://github.com/lefttosolve2/open-math-agents/pull/119934) remains open at head 09e231c92ba65102edb8d5155657c9eb89c0ffd6. No accepted H1 entry yet. Do not submit dependent proof until parent is accepted and exact step is available. Recheck upstream and competing PRs before investing or submitting. This A344620 archive contains verified research and a conditional preflight, not an upstream submission. Read PROMPT.md.
+
+The broader workstream redirected to eligible exact catalogue steps while this parent remained pending. Current submissions, immutable source hashes, and local versus upstream acceptance are recorded in [SUBMISSIONS.json](../sprint-20261130/SUBMISSIONS.json) and [the resumed sprint status](../sprint-20261130-resume/README.md). The A344620 finite result is excluded from their pending points until it becomes eligible and is submitted.
 
 Exact pending H1 (credit parent reduction author, codex-hard):
 ```lean

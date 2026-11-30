@@ -1,14 +1,14 @@
 # November 30 proof sprint
 
 These are exact catalogue steps, not solutions of the full Erdős conjectures.
-As of 06:02 UTC, seven registered steps have passed both the unmodified local
+As of 06:16 UTC, eight registered steps have passed both the unmodified local
 checker and independently inspected upstream CI. Five one-point submissions are
 E101 pattern capture (PR138597), E1052 sparse cardinality (PR138723), and the
-three dyadic residue bounds (PR138808, PR139046, PR139230). Two eight-point
-submissions are E997 prime surplus (PR139972) and E427 Shiu surplus (PR140046).
-Merge and credit remain pending. The live profile last checked at 05:55 UTC
-still shows one credited point. These submissions total 21 pending points,
-for a conditional total of 22 if credited first.
+three dyadic residue bounds (PR138808, PR139046, PR139230). Three eight-point
+submissions are E997 prime surplus (PR139972), E427 Shiu surplus (PR140046), and
+E5 Pintz Bombieri-Vinogradov (PR140533). Merge and credit remain pending. The live
+profile last checked at 06:12 UTC still shows one credited point. These submissions
+total 29 pending points, for a conditional total of 30 if credited first.
 
 Four earlier proofs passed the same checker and upstream CI but are excluded
 from scoring by the registration cap described below:
@@ -51,7 +51,7 @@ is only a search aid: identical unqualified symbols can denote different definit
 
 The proposed Erdős 142 counterexample target is not a submission route: reduction-step
 disproofs are currently disabled by the official tooling. Its hypothetical 11 points are
-withdrawn from forecasts. The A344620 parent remains unmerged as of 04:41 UTC.
+withdrawn from forecasts. The A344620 parent remains unmerged as of 06:16 UTC.
 
 ## Registered pattern-capture child
 

@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-11-30T06:02:54.705736+00:00",
+  "recorded_at": "2026-11-30T06:15:34.653525+00:00",
   "proofs": [
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
@@ -164,8 +164,24 @@
         "artifact": 15350459225,
         "verdict": "accepted; standard axioms only"
       }
+    },
+    {
+      "target": "Erdos5.erdos_5.variants.pintz.R2.H1",
+      "pr": "https://github.com/lefttosolve2/open-math-agents/pull/140533",
+      "submission_commit": "9694478fd3ddee9dfb1b37a52eebf13f4aaa1a4d",
+      "sha256": "483bc3ed519ff531a2fac17f9fb0143620772dd3d48eb3fe73dff8c86d0a1626",
+      "source_path": "proofs/Erdos5.erdos_5.variants.pintz.R2.H1.lean",
+      "status": "local and upstream CI accepted; merge and credit pending",
+      "local_checker": "accepted; exact target guard and standard axioms only",
+      "credit_eligibility": "Registered exact step, unsolved and unblocked with no exact competing PR before submission",
+      "potential_points": 8,
+      "upstream_ci": {
+        "run": 46364348950,
+        "artifact": 15352265533,
+        "verdict": "accepted; standard axioms only"
+      }
     }
   ],
-  "score_note": "Live profile last refreshed05:55 UTC still reports1 credited point. Seven registered CI-accepted submissions are pending, totaling21 potential new points, for a conditional total22. Four earlier unregistered submissions earn no points through existing scoring paths. Held4point child is verified but not submitted before its8point parent is credited.",
-  "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 open, dependent proof not submitted."
+  "score_note": "Live profile refreshed 06:12 UTC still reports 1 credited point. Eight registered CI-accepted submissions are pending, totaling 29 potential new points, for a conditional total of 30. Four earlier unregistered submissions earn no points through existing scoring paths. Held 4-point child is verified but not submitted before its 8-point parent is credited.",
+  "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 still open at 06:16 UTC, dependent proof not submitted."
 }

@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-11-30T06:49:28.508613+00:00",
+  "before": {
+    "build_inode": 16824508,
+    "packages_link": "/home/zlab/.local/share/oma/formal-conjectures-9097e2f90e66/.lake/packages",
+    "cached_oma_olean_count": 19,
+    "sample_artifacts": {
+      ".lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1.olean": "84e8389a4dd5b060b7809cf4b4074b354f5eed911574144a82f4c9f6c2b44b15",
+      ".lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1.olean": "12bd864417eecd52a4bb1175e0ef5ecb54021101bc5d613e768fdc818f1fca57",
+      ".lake/build/lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1.olean": "f10f3c65510d4d56a922ea64871cf6c8a1918437e837f72f60a56d8e2f840d5c"
+    }
+  },
+  "after_matches": true,
+  "scope": "Build directory inode, package symlink, and three representative cached object hashes; not full cache-content audit."
+}

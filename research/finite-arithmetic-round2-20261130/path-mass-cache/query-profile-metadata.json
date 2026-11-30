@@ -1,0 +1,27 @@
+{
+  "branches_replayed": 1168,
+  "visited_nodes": 211287,
+  "query_count": 1765216,
+  "distinct_keys": 14133,
+  "under_1m_queries": 107342,
+  "missing_row_key_count": 35915,
+  "branch_distinct_total": 118477,
+  "branch_hot_coverages": {
+    "32": 0.14818065953729415,
+    "64": 0.2119989533833571,
+    "96": 0.2567418148670206,
+    "128": 0.2924280662069431,
+    "190": 0.349274542738253,
+    "300": 0.4228837664694413
+  },
+  "first50_hot190_coverage": 0.5403642015131077,
+  "seconds": 40.88909632898867,
+  "hot_coverages": {
+    "32": 0.26143542773235684,
+    "64": 0.3530695393651542,
+    "96": 0.4178043933433642,
+    "128": 0.4661106629443649,
+    "190": 0.5357259394884252
+  },
+  "warning": "Untrusted Python replay used only for profiling. Kernel remains sole certificate authority."
+}

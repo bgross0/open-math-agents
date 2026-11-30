@@ -1,0 +1,23 @@
+{
+  "seconds": 1.5908463499508798,
+  "keys": 14133,
+  "weighting": "distinct branches times sum of squared argument bit lengths for Fermat base checks; heuristic, not kernel measurements",
+  "coverage": [
+    {
+      "k": 190,
+      "estimated_cost_fraction": 0.3834464163424654
+    },
+    {
+      "k": 300,
+      "estimated_cost_fraction": 0.45004502170404426
+    },
+    {
+      "k": 512,
+      "estimated_cost_fraction": 0.5380293608929023
+    },
+    {
+      "k": 1024,
+      "estimated_cost_fraction": 0.6566001050527075
+    }
+  ]
+}

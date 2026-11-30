@@ -1,0 +1,50 @@
+[
+  {
+    "entries": 32,
+    "bytes": 1379,
+    "coverage": 0.14818065953729415,
+    "denominator": "branches"
+  },
+  {
+    "entries": 64,
+    "bytes": 2755,
+    "coverage": 0.2119989533833571,
+    "denominator": "branches"
+  },
+  {
+    "entries": 96,
+    "bytes": 4130,
+    "coverage": 0.2567418148670206,
+    "denominator": "branches"
+  },
+  {
+    "entries": 128,
+    "bytes": 5506,
+    "coverage": 0.2924280662069431,
+    "denominator": "branches"
+  },
+  {
+    "entries": 190,
+    "bytes": 8173,
+    "coverage": 0.349274542738253,
+    "denominator": "branches"
+  },
+  {
+    "entries": 300,
+    "bytes": 12902,
+    "coverage": 0.4228837664694413,
+    "denominator": "branches"
+  },
+  {
+    "entries": 512,
+    "bytes": 22017,
+    "coverage": 0.5186323083805295,
+    "denominator": "branches"
+  },
+  {
+    "entries": 1024,
+    "bytes": 44029,
+    "coverage": 0.64901204453185,
+    "denominator": "branches"
+  }
+]

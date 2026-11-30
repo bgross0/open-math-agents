@@ -1,0 +1,22 @@
+[
+  {
+    "entries": 190,
+    "bytes": 8173,
+    "cold_branch_coverage": 0.349274542738253
+  },
+  {
+    "entries": 300,
+    "bytes": 12902,
+    "cold_branch_coverage": 0.4228837664694413
+  },
+  {
+    "entries": 512,
+    "bytes": 22017,
+    "cold_branch_coverage": 0.5186323083805295
+  },
+  {
+    "entries": 1024,
+    "bytes": 44029,
+    "cold_branch_coverage": 0.64901204453185
+  }
+]

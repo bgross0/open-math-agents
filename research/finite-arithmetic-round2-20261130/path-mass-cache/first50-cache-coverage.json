@@ -1,0 +1,27 @@
+[
+  {
+    "cache": "hot-190",
+    "first50_distinct_branch_coverage": 0.35360060801824056,
+    "first50_calls_coverage": 0.5403642015131077
+  },
+  {
+    "cache": "branch-hot-190",
+    "first50_distinct_branch_coverage": 0.3627208816264488,
+    "first50_calls_coverage": 0.5014955134596212
+  },
+  {
+    "cache": "branch-hot-512",
+    "first50_distinct_branch_coverage": 0.4940148204446133,
+    "first50_calls_coverage": 0.6442584012667879
+  },
+  {
+    "cache": "branch-hot-1024",
+    "first50_distinct_branch_coverage": 0.5945278358350751,
+    "first50_calls_coverage": 0.719561902527711
+  },
+  {
+    "cache": "cost-hot-1024",
+    "first50_distinct_branch_coverage": 0.5437963138894166,
+    "first50_calls_coverage": 0.6851650929564248
+  }
+]

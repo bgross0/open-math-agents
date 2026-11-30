@@ -1,0 +1,18 @@
+{
+  "general": {
+    "error": "not_active"
+  },
+  "q47": {
+    "error": "not_active"
+  },
+  "gpy-H3": {
+    "ok": true
+  },
+  "gpy-H2": {
+    "ok": true
+  },
+  "general_reason": "other",
+  "q47_reason": "other",
+  "gpy_reason": "submitted",
+  "held_primitive_lease_file_preserved": true
+}

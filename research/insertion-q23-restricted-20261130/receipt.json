@@ -1,0 +1,23 @@
+{
+  "status": "official checker accepted; submitted upstream; CI pending",
+  "source_sha256": "7a84dd0914cd2b35e1531eaf11ac3dae80dac22163e6c00c8935b6db57d11e9f",
+  "bytes": 313223,
+  "proof_commit": "8a5be8e0164cb9737a6f79d1e124fa2caaa219a6",
+  "upstream_base": "9ffcbc99054de54967e6eb8c2d1d1b22ad8d93b7",
+  "checker_sha256": "538c43d67e9af68d9afac301b4dac37856b7d285c42577dd7a5119590cfe7d96",
+  "check_elapsed_seconds": 128.832,
+  "check_cpu_seconds": 201.654,
+  "check_memory_peak": "3.4 GiB (systemd journal rounded)",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "points_registered": 1,
+  "points_credited": false,
+  "first_iteration": "rejected: omitted TernarySupport namespace open; source/log preserved; only correction was adding open line",
+  "pr": 156989,
+  "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/156989",
+  "lease_disposition": "released submitted",
+  "upstream_merged": false
+}

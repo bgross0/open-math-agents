@@ -1,0 +1,61 @@
+.olean serialization took 3.54s
+tactic execution of Mathlib.Tactic.nlinarith took 1s
+linting took 559ms
+type checking took 5.28s
+tactic execution of Mathlib.Tactic.nlinarith took 1.03s
+linting took 571ms
+type checking took 4.73s
+linting took 724ms
+tactic execution of Mathlib.Tactic.nlinarith took 1.31s
+linting took 1.72s
+type checking took 12s
+linting took 596ms
+linting took 674ms
+type checking took 937ms
+simp took 714ms
+ring took 894ms
+simp took 866ms
+type checking took 3.99s
+tactic execution of Mathlib.Tactic.Tauto.tauto took 796ms
+NumberPrefixPrefilter.lean:3152:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+tactic execution of Lean.Parser.Tactic.rcases took 1.03s
+type checking took 1.63s
+tactic execution of Mathlib.Tactic.nlinarith took 1.71s
+linting took 934ms
+NumberPrefixPrefilter.lean:4003:40: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+type checking took 9.74s
+type checking took 2.56s
+type checking took 2.51s
+type checking took 33.2s
+cumulative profiling times:
+	.olean serialization 3.54s
+	attribute application 9.29ms
+	compilation (IR) 47.2ms
+	compilation (LCNF base) 690ms
+	compilation (LCNF impure) 346ms
+	compilation (LCNF mono) 588ms
+	congr simp thm 685ms
+	dsimp 71.3ms
+	elaboration 8.09s
+	fix level params 74.1ms
+	instantiate metavars 530ms
+	interpretation 1.58ms
+	let-to-have transformation 79.8ms
+	linting 23.4s
+	module linting 0.00207ms
+	norm_num 4.43s
+	overlappingInstancesLinter 267ms
+	parsing 1.13s
+	process pre-definitions 839ms
+	ring 2.8s
+	share common exprs 1s
+	simp 17.6s
+	tactic execution 52.4s
+	tacticAnalysis 3.51s
+	type checking 88.7s
+	typeclass inference 44.6s
+wall=98.20 user=150.88 system=8.32 maxRSS_KiB=9719424

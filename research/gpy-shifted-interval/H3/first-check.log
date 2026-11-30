@@ -1,0 +1,6 @@
+Running as unit: oma-short-gpy-H3.service; invocation ID: bd47893d2b344db9a6dd6d28017e4101
+          Finished with result: exit-code
+Main processes terminated with: code=exited, status=1/FAILURE
+               Service runtime: 3min 41.258s
+             CPU time consumed: 11min 10.934s
+                   Memory peak: 2.5G (swap: 0B)

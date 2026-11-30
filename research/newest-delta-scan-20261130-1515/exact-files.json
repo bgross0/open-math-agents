@@ -1,0 +1,282 @@
+[
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R1.H2",
+    "pr": 102907,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R1.H2.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R3.H1.R3.H1",
+    "pr": 103651,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R3.H1.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H2.R3.H2.R3.H1",
+    "pr": 156845,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H2.R3.H2.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R2.H1.R3.H1",
+    "pr": 158327,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R2.H1.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H2.R3.H1",
+    "pr": 107170,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H2.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H1.R3.H1",
+    "pr": 158020,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H1.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R2.H1",
+    "pr": 98663,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H3.R2.H1",
+    "pr": 157673,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H3.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R2.H1.R1.H2.R1.H3.R2.H1",
+    "pr": 157835,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H1.R2.H1.R1.H2.R1.H3.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H2.R3.H1",
+    "pr": 128409,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H2.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H2.R3.H1",
+    "pr": 128122,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H2.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H2.R2.H1",
+    "pr": 143305,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H2.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R3.H1",
+    "pr": 134440,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H3.R1.H1.R2.H1",
+    "pr": 140329,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H3.R1.H1.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H2.R2.H1",
+    "pr": 139244,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H2.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H1.R2.H1",
+    "pr": 140148,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H1.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H2.R2.H1",
+    "pr": 140911,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H2.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H1.R2.H1",
+    "pr": 134361,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H1.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R1.H1.R2.H1",
+    "pr": 130707,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R1.H1.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R1.H2.R3.H1",
+    "pr": 134412,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R1.H2.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H2.R1.H2",
+    "pr": 133056,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H2.R1.H2.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H1.R1.H2",
+    "pr": 128691,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H1.R1.H2.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H2.R3.H1",
+    "pr": 128279,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H2.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H1.R3.H1",
+    "pr": 141874,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H1.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H1.R3.H1",
+    "pr": 128037,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H1.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H1.R2.H1",
+    "pr": 143358,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H1.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H2.R3.H1",
+    "pr": 127642,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H2.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R3.H1",
+    "pr": 119937,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R3.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H2",
+    "pr": 119755,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H2.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H2.R3.H3.R2.H1",
+    "pr": 143275,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H2.R3.H3.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H2.R2.H1",
+    "pr": 118605,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H2.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R1.H1.R2.H1",
+    "pr": 118277,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R1.H1.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R2.H3.R2.H1",
+    "pr": 110514,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R2.H3.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R2.H1",
+    "pr": 111920,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R2.H1.lean"
+    ]
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R1.H3.R3.H1",
+    "pr": 116192,
+    "exact": true,
+    "files": [
+      "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R1.H3.R3.H1.lean"
+    ]
+  }
+]

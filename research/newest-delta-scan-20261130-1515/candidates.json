@@ -1,0 +1,298 @@
+[
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R1.H2",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R3.H1.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H2.R3.H2.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R2.H1.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H2.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R2.H1.R1.H1.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R3.H3.R1.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H3.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R2.H1.R1.H2.R1.H3.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H2.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H2.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H3.R1.H1.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R2.H1.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H2.R1.H1.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R1.H1.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R1.H2.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H2.R1.H2",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R2.H1.R1.H2",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H2.R1.H2.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R1.H1.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R2.H1.R1.H1.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R2.H1.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H2.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H1.R2.H2.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R2.H1.R1.H2",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H2.R3.H3.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H2.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H1.R1.H1.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R2.H3.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R2.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192 (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "Erdos1052.erdos_1052.R1.H2.R1.H2.R3.H1.R1.H3.R3.H1",
+    "source": "Erdos1052.erdos_1052.R2.H2.R1.H2.R3.H2.R1.H2.R3.H1",
+    "body": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1",
+    "sourcebody": "\u2200 p e : \u2115, p.Prime \u2192 p \u2260 2 \u2192 (Even e \u2228 p % 4 = 1) \u2192\n    (1 + p ^ e).factorization 2 = 1\n\n\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H4.R1.H2.R1.H4",
+    "source": "RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H2.R1.H3.R1.H4",
+    "body": "\u2200 a : Nat \u2192 Bool,\n    (\u2200 cl \u2208 baseF, cl.1 &&& cl.2 = 0 \u2227 \u2203 v, (cl.1.testBit v = true \u2227 a v = true) \u2228 (cl.2.testBit v = true \u2227 a v = false)) \u2192\n    \u00ac \u2200 cl \u2208 cube4, cl.1 &&& cl.2 = 0 \u2227 \u2203 v, (cl.1.testBit v = true \u2227 a v = true) \u2228 (cl.2.testBit v = true \u2227 a v = false)",
+    "sourcebody": "\u2200 a : Nat \u2192 Bool,\n    (\u2200 cl \u2208 baseF, cl.1 &&& cl.2 = 0 \u2227 \u2203 v, (cl.1.testBit v = true \u2227 a v = true) \u2228 (cl.2.testBit v = true \u2227 a v = false)) \u2192\n    \u00ac \u2200 cl \u2208 cube4, cl.1 &&& cl.2 = 0 \u2227 \u2203 v, (cl.1.testBit v = true \u2227 a v = true) \u2228 (cl.2.testBit v = true \u2227 a v = false)\n",
+    "match": "alpha",
+    "points": 1
+  },
+  {
+    "id": "RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H2.R1.H2.R1.H4",
+    "source": "RamseyNumbers.ramsey_number_four_five.R1.H1.R1.H2.R1.H3.R1.H2.R1.H3.R1.H4",
+    "body": "\u2200 a : Nat \u2192 Bool,\n    (\u2200 cl \u2208 baseF, cl.1 &&& cl.2 = 0 \u2227 \u2203 v, (cl.1.testBit v = true \u2227 a v = true) \u2228 (cl.2.testBit v = true \u2227 a v = false)) \u2192\n    \u00ac \u2200 cl \u2208 cube4, cl.1 &&& cl.2 = 0 \u2227 \u2203 v, (cl.1.testBit v = true \u2227 a v = true) \u2228 (cl.2.testBit v = true \u2227 a v = false)",
+    "sourcebody": "\u2200 a : Nat \u2192 Bool,\n    (\u2200 cl \u2208 baseF, cl.1 &&& cl.2 = 0 \u2227 \u2203 v, (cl.1.testBit v = true \u2227 a v = true) \u2228 (cl.2.testBit v = true \u2227 a v = false)) \u2192\n    \u00ac \u2200 cl \u2208 cube4, cl.1 &&& cl.2 = 0 \u2227 \u2203 v, (cl.1.testBit v = true \u2227 a v = true) \u2228 (cl.2.testBit v = true \u2227 a v = false)\n",
+    "match": "alpha",
+    "points": 1
+  }
+]

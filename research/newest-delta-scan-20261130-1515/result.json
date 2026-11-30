@@ -1,0 +1,11 @@
+{
+  "base": "d4911f201458e3747c624b895ac3ddd317fad77a",
+  "head": "39cb638e400deb5cd1658c6d46593f67c3736570",
+  "new_proofs": 18,
+  "parsed_step_proofs": 9,
+  "skipped_step_proofs": [],
+  "registered_steps": 7608,
+  "open_steps": 5456,
+  "candidate_count": 37,
+  "fresh_open_steps": 6
+}

@@ -4,7 +4,6 @@
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H3.R1.H1",
       "pr": "https://github.com/lefttosolve2/open-math-agents/pull/136584",
-      "expected_points_if_credited": 3,
       "status": "submitted, not confirmed merged",
       "local_checker": "accepted; standard axioms only",
       "submission_commit": "905c7108fb6f67eadf1fbcde26e1f0ccbf1cb4ab",
@@ -12,12 +11,13 @@
       "upstream_ci": {
         "run": 46352613940,
         "verdict": "accepted; standard axioms only"
-      }
+      },
+      "hypothetical_points_if_ancestor_were_registered": 3,
+      "credit_eligibility": "Not currently eligible: common ancestor R2.H1.R4 was merged after three registered reductions; downstream steps absent from scoring registry."
     },
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H1.R1.H2",
       "pr": "https://github.com/lefttosolve2/open-math-agents/pull/136617",
-      "expected_points_if_credited": 2,
       "status": "submitted, not confirmed merged",
       "local_checker": "accepted; standard axioms only",
       "submission_commit": "32d2f440c2436b1c4fbbce88f959ecdaf82e3c6b",
@@ -25,12 +25,13 @@
       "upstream_ci": {
         "run": 46352870626,
         "verdict": "accepted; standard axioms only"
-      }
+      },
+      "hypothetical_points_if_ancestor_were_registered": 2,
+      "credit_eligibility": "Not currently eligible: common ancestor R2.H1.R4 was merged after three registered reductions; downstream steps absent from scoring registry."
     },
     {
       "target": "Erdos1052.erdos_1052.R2.H1.R4.H2.R2.H1.R1.H3",
       "pr": "https://github.com/lefttosolve2/open-math-agents/pull/136895",
-      "expected_points_if_credited": 2,
       "status": "submitted, not confirmed merged",
       "local_checker": "accepted; standard axioms only",
       "submission_commit": "6c251c31443a71089df000a02afd18b5d749a056",
@@ -38,9 +39,20 @@
       "upstream_ci": {
         "run": 46353490706,
         "verdict": "accepted; standard axioms only"
-      }
+      },
+      "hypothetical_points_if_ancestor_were_registered": 2,
+      "credit_eligibility": "Not currently eligible: common ancestor R2.H1.R4 was merged after three registered reductions; downstream steps absent from scoring registry."
+    },
+    {
+      "target": "Erdos1052.erdos_1052.R2.H2.R5.H2.R1.H1.R1.H2",
+      "pr": "https://github.com/lefttosolve2/open-math-agents/pull/137114",
+      "submission_commit": "ab4d885a1863c1b0a4321d9d188759a799f74fa2",
+      "sha256": "03d9d6b943383819d6ee4908de3b63803ff6e37ebe5e9450a7793624f5c2787b",
+      "local_checker": "accepted; standard axioms only",
+      "status": "submitted before scoring audit reached agent; not confirmed merged",
+      "credit_eligibility": "Not currently eligible: ancestor R2.H2.R5 is outside the three-reduction registration cap."
     }
   ],
-  "score_note": "Expected step points derive from parent splits; they are not credited points. Profile last verified at 1 point.",
+  "score_note": "Correction: prior 2/2/3-point estimates were conditional arithmetic, not valid forecasts. Existing scoring paths exclude the fourth ancestor reduction. Confirmed credited total remains 1; no new points are forecast from these three proofs.",
   "a344620": "Finite theorem and conditional exact H1 preflight verified; parent PR119934 open, dependent proof not submitted."
 }

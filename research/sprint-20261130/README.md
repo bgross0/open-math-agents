@@ -18,3 +18,14 @@ under ~/.local/share/oma and were preserved.
 
 A344620 research is on research/a344620-kernel-20261129. Its parent PR119934 remains
 pending; the finite H1 candidate has not been submitted.
+
+## Scoring correction
+
+The prior 2/2/3-point estimates are withdrawn. The common ancestor
+Erdos1052.erdos_1052.R2.H1.R4 was merged after three other reductions of its target
+were already registered. The scoring system caps registration at three reductions
+per target (lib/ledgercore.ts and oma_register_reduction); the proof credit path
+requires a registered step. These exact proofs remain kernel-valid and submitted,
+but currently cannot earn points through the existing scoring paths.
+The file-backed problem API fallback is not evidence of scoring eligibility.
+Future points work must check actual registration before proof development.
